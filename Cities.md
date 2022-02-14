@@ -1,3 +1,3 @@
 * [[Rockton|Rockton (City)]]
-* Driftwood
-* Grebz
+* [[Driftwood|Driftwood (City)]]
+* [[Grebs|Grebs (City)]]
