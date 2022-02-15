@@ -33,6 +33,14 @@ On the way to Grebs to help Vilnius try to find the Goblin Kingsblade.
  * Fly out following morning. Find an fort/village to land at.
    * Ask at local temple of Tyr, paladins there cannot resurrect. Caution us that resurrection in Rockton may cost 100,000gp.
    * I purchase ring of protection and +1 half plate (purchased at the back of the local barracks)
+   * Talking with locals, discover 'generic' goblins and llolth goblins are warring.
+   * We all stay the night at an inn outside the gates.
+* Leave next morning on the carpet headed north. See the remains of a giant goblin battle. Picking over remains, we find:
+   * Heavy Crossbow +2
+   * Lesser Ring of Invisibility
+* Two clans of goblins, there are more non-llolth bodies. A foul smell begins to form, so we get back on the carpet and head north. 
+* Bodies of goblins begin to animate and follow us underneath as the smell grows
+* We see a cavern ahead. Unknown if undead goblins were following us or being called to something in the cavern.  End of session
 
 
 ### Session 6:
