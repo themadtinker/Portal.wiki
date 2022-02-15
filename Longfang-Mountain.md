@@ -1,3 +1,13 @@
-Starflare, gold dragon, has been living in this mountain for 50 years. Starflare is allied with the leader of the city of Rockton.
+A lonely mountain located west of [[Rockton|Rockton (City)]].
 
-Another dragon lived here prior, left a giant horde. 
+## History
+In the past 250 years, no appreciable settlements have existed. Various small mining colonies and farms have been reported by the Deathseeker guild. At times, kobold raiding parties have been reported, as well as anecdotal reports of dragon flyovers.
+
+## Population
+Currently, the only known resident of Longfang Mountain is Starflare, a gold dragon, who moved there within the last 50 years.
+
+## Rumored Treasure
+According to Vilnius of the Rockton Temple of Mystra, the hoard of a previous dragon may be hidden in this mountain, which may contain a complete spellbook of Imperial magic. Vilnius believes the Goblin Kingsblade is required to retrieve this spellbook.
+
+When interviewed by "Speak With Dead," the halfling Swift revealed that the ability to fly was required to access the hoard. 
+
