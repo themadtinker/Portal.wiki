@@ -44,8 +44,9 @@ Further meeting with Vilnius:
  * Swift magically altered her appearance to appear as Gregor when returning to Rockton
  * The actual treasure Vilnius wants is a spellbook within the dragon hoard that contains a complete set of imperial magic. The sword is needed to get it.
  * Jenny (often referred to as Annie) the rogue will join us on our venture to the city of Grebz as Vilnius' agent.
- * Once we arrive in Grebz, Vilnius will meet us, presumably via teleport
+ * Once we arrive in Grebs, Vilnius will meet us, presumably via teleport
 In preparation, Lilja purchases a cart and horse for the journey. Has a cover put on the wagon.
+   * Purchased from Eustace in Rockton. Tried to cheat us, be wary on future visits.
 On the road to Grebz:
  * Lilja points out trees that are supposed to act as some form of gateway to a Fey plane. Says  they grow in both prime material and fey planes.
  * We camp for one night at a campsite with other caravans making their way to Rockton.
@@ -102,6 +103,7 @@ Salient points:
   * 265 yrs ago: Gregor dies, unseen.
   * 100 yrs ago: Last appearance of Peter Slowfoot in any Deathseeker guild hall. Last seen in city of Driftwood
   * 000 yrs ago: Gregor Longtravel's body found in Rockton cesspool.
+* On meeting with the rest of the party, Lilja and Grez have a mental "episode" with a priest that isn't there. They drag us all to the Temple of Tyr nearby to speak with a priest. The priest describes Lilja as "of good nature." I re-iterate the significance of that term, having only ever heard it once, earlier today while learning of kingsblades.
 
 ### Session 3
 Contract 3: 
@@ -139,18 +141,5 @@ Contract 1:
 ### Beginning
 Screw this jewelry shit. I didn't attend artifice school to grind rocks and tap metal all day. This world needs more combustion!
 Need a group to join Deathseekers. Joined with other stragglers with no group: Lilja, half elf ranger; Grez, orc paladin; Reggie, goliath fighter(?)
-
-Background: 
- * Goblin kingsblade is blade of stealth. Allows you to be undetected, even from magic or gods. Last seen in possession of goblin king in Grebs. City of Grebs was destroyed several hundred years prior when one god killed another god. Intended to strike down tyrants. Known as the sword of fear.
- * Kingsblades tend to favor those who can use them to their full effect. Blades must approve of wielder. Questions from the blade determine fitness to wield.  One cannot lie and must be "of good nature" to be accepted by the blade.
-
-Misc World Info:
- * Air travel from Rockton to Driftwood costs 1,000gp/person. Lost city of Grebs is 100 miles north of Rockton, 200 miles south of Driftwood. 
- * Driftwood is something of a smuggler's port. Leviathan hunting for magic parts major business. Ruled by an ancient beholder Kai.
- * Gold dragon currently living at Longfang Mtn named Starflare, moved in 50 years prior.
- * No Deathseeker jobs near Longfang Mtn around 265 yrs ago. No significant settlements, some minor mining communities, farms, all now gone. Some reports of kobold parties in the area in the past. Anecdotes of dragon overflights.
- * Driftwood pays top dollar for magic items, but they are also more expensive there as well.
-Full group visit to temple of Tyr:
- * Priest described Lilja as being "of good nature." Informed Lilja of the phrase's significance.
 
  
