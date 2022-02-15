@@ -8,9 +8,9 @@ When in a city with a guild presence, deathseekers in good standing receive free
 
 ## Groups
 ### #1515: Riiiight
-* [[Grez|Grez (Portal Gone Campaign)]]
-* [[Lilja|Lilja (Portal Gone Campaign)]]
-* [[Reggie|Reggie (Portal Gone Campaign)]]
-* [[Squishy Tom|Squishy Tom (Portal Gone Campaign)]]
-* [[Wreybar Glittergem|Wreybar Glittergem (Portal Gone Campaign)]]
-* [[Jenny|Jenny (Portal Gone Campaign)]] (Deceased, members status uncertain)
+* [[Grez|Grez (Portal Gone Campaign)]] (Orcish Paladin)
+* [[Lilja|Lilja (Portal Gone Campaign)]] (Halfelf Ranger)
+* [[Reggie|Reggie (Portal Gone Campaign)]] (Goliath Fighter?)
+* [[Squishy Tom|Squishy Tom (Portal Gone Campaign)]] (BTFOOM Monk)
+* [[Wreybar Glittergem|Wreybar Glittergem (Portal Gone Campaign)]] (Gnome Artificer)
+* [[Jenny|Jenny (Portal Gone Campaign)]] (Human Rogue, deceased, members status uncertain) 
