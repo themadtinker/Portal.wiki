@@ -1,1 +1,1 @@
-Welcome to the Portal wiki!
+Information on Temple's Portal campaign setting.
