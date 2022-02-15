@@ -1,16 +1,10 @@
+Rockton is a major city, including most typical temples and amenities one would expect in an urban area. 
 
 ## Geography
+Approximately 300 miles from city of [[Driftwood|Driftwood (City)]]. Air travel is available from Rockton to Driftwood for 1,000 gp per person.
 ##  History
+Tyr is a major component of the city, and the Temple of Tyr is a central organization for the city
+
+The dragon Starflare is allied with the Rockton leadership. 
 ##  Rumors
-
-
-
-Sizable city. Approximately 300 miles from city of Driftwood.
-
-Air travel is available to Driftwood (air balloon?) for 1,000 gp per person
-
-
-
-Temple of Tyr
-
-4 tiers, sewer entrances on each tier.
+The city sewer system is particularly dangerous. Various dangers lurk there, including massive swarms of rats, capable of devouring entire parties.
