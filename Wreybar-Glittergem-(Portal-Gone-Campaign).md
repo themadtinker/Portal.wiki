@@ -1,5 +1,5 @@
 ### Quick Summary
-On the way to Grebs to help Vilnius try to find the Goblin Kingsblade.
+On the way to Grebs to help Vilnius try to find the Goblin Kingsblade. Sidetracked by goblin hordes.
 
 ### Session 7 & 8:
  * As we fly, we find a caravan from the Rockton leatherworker guild hit by goblins. No survivors, we continue on.
