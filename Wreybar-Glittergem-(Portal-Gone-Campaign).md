@@ -79,6 +79,7 @@ On the way to Grebs to help Vilnius try to find the Goblin Kingsblade. Sidetrack
    * More tunnels that go down. Goblin leads us around traps.
    * Past rock trap is a room with 100 llolth goblins at an altar. 15 stealth for me, average of 11 for party.
    * Altar is huge black iron statue of a giant spider with braziers on either side with hot coals. Grez's armor scrapes the wall and alerts every goblin in the room to use.
+   * Sneez (our goblin hireling) says "They heard us, run!"
 
 
 
