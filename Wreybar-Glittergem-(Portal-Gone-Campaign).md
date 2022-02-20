@@ -1,6 +1,92 @@
 ### Quick Summary
 On the way to Grebs to help Vilnius try to find the Goblin Kingsblade. Sidetracked by goblin hordes.
 
+### Session 9:
+ * Carpet command word: Dyson
+ * From the carpet, Grez lowers Lilja to the ground near the cavern entrance by grappling hook. Cavern is visible only from the air. From the ground, the entrance is obscured from brush and trees.
+ * Springtime causes storms to come from the south. 
+ * Because the cavern mouth faces south, we're goingto create a bonfire at the mouth and smoke whatever is in the cave out.  Lilja will place caltrops on the ground. We'll remain safely on the carpet above, 50ft above.  Cave is 50 ft wide.
+ * Cave expands inside, likely 80 ft wide. A path is worked in the cave, but no camps. from the entrance, the cave appears to be empty.
+ * Light a bonfire and smoke blows deeper into the cave. 
+ * Light 2nd fire, we circle the hill to see if anything comes out another part of the hill.
+ * No other entrances, light a 3rd fire.
+ * No wildlife heard in this area
+ * Decide to leave Tom at entrance as lookout, rest of us explore cave.
+ * Likely not underdark, as it takes days of travel under the earth to reach it. Also will be heavily trapped.
+ * Lilja tracks blood in the cave.
+ * Cave tunnel dives 60 degrees with carved stairs. After 100 feet, the tunnel switchbacks, and at the landing is a dead goblin, face down.
+ * Order: Lilja, Grez, Wreybar, Little Reggie
+ * Lilja searches goblin. Goblin has a spider tattoo. No weapons, shield is missing. Boot contains one uncut diamond, robin's egg size. This guy lost big at the goblin poker table.
+ * Diamond worth 50 gp uncut, 300 cut.
+ * Continue down 500 feet, find an opening with a larger cavern.
+ * Come to a rope bridge across a chasm with a rope bridge that has been pulled up.
+ * 20 feet chasm.
+ * This could be an entrance to Grebs.
+ * Extract Jenny's Corpse, loot her stone of sending to talk to Vilnius
+   * Moon-touched shortsword ("borrowed" by Lilja)
+   * 5 daggers
+   * 20 crossbow bolts
+   * light crossbow
+   * scimitar. Has Runes
+   * boots of elvenkind ("borrowed" by Wreybar)
+   * Speaking Stone (paired with Vilnius's stone). Requires attunement, 7 charges per day.
+   * Backpack
+     * 2x healing potion ("borrowed" by Lilja)
+   * +1 leather armor
+   * Boot pocket contains 4" long stone knife. Has Runes. Dagger of Adaptation. With command word, dagger will change to various weapons. Spear, javelin, dagger, or short sword
+   * 7 charges: Wreybar Here. Two days north of Lakeside Outpost. Jenny dead. In cavern that may be Grebs entrance. Please advise.
+     * Reply: Jenny's death is disappointing. Contact me again when you are sure you've entered Grebs.
+   * Reggie gets Tom, we cross chasm.
+   * Down 100 ft. Tunnel here seems half natural, half worked, as if it was widened.
+   * Switchbacks become spiral that goes down 400 ft.
+   * Approx. 1,000 ft below ground level.
+   * Reach bottom, stop and listen. 
+   * Exit from spiral is long natural tunnel with spiders carved on the wall.
+   * 30 ft in, another spiral staircase going down.
+   * Hear voices right around the corner. Goblins bragging about how many Grumsh worshippers they killed and the loot they have.
+     * 4 voices
+   * Squishy Tom peeks around corner and mimes that he sees 14 goblins around the corner.
+   * Prepare to jump the goblins
+   * Initiative
+     * 15 Squishy Tom 
+     * 14 Wreybar
+     * 11 Lilja
+     * ?? Reggie
+     * ?? Grez
+     * 08 Goblins
+   * Fire cannon to left of Tom (who killed 3). 3 take half damage, 2 take full damage. 9 dmg. 2 die. Shot one of the burning ones with a gun. (Totals: Tom killed 3, Wreybar killed 3, wounds 2)
+   * Lilja hits 2 (kills 2)
+     * Blink dog kill 1
+     * Obi kills 1
+   * Reggie goes for necromancer on right. kills it
+   * Grez got one goblin to surrender, is tied up and speaks common
+   * Loot
+     * Necromancer
+       * +1 ring of protection (Lilja)
+       * Necromancer Spellbook (Wreybar)
+     * other goblins
+       * 3x +1 ancient magic scimtar (Wreybar)
+       * 1x +1 ancient magic dagger (Wreybar)
+       * +2 crossbow light (Grez)
+       * 20 crossbow bolts
+       * 6 uncut gems
+       * 100 gp
+   * Goblin Interrogation:
+     * Wreybar, using medallion of thoughts (how many goblins are there, where is the entrance to grebs) Thousands of goblins, Grebs is through the exit. Thoughts say tentacle beasts are in the water. Also warns of traps (big rocks, an acid trap, a pit trap, and a snappy springy thing). Captive goblins know where triggers are.
+     * Lilja (are you here by your own choice) rabid worshiper of llolth. (what is this place called) one of the entrances to grebs. this clan controls 3 entrances to grebs on this side. grumsh clans holds 5 entrances. goblin was told they have a secret weapon.
+     * 1gp per day for cowardly goblin to act as guide to grebs and past traps.
+   * Toss two corpses in the river to avoid tentacle beasts
+   * More tunnels that go down. Goblin leads us around traps.
+   * Past rock trap is a room with 100 llolth goblins at an altar. 15 stealth for me, average of 11 for party.
+   * Altar is huge black iron statue of a giant spider with braziers on either side with hot coals. Grez's armor scrapes the wall and alerts every goblin in the room to use.
+
+
+
+
+       
+
+
+
 ### Session 7 & 8:
  * As we fly, we find a caravan from the Rockton leatherworker guild hit by goblins. No survivors, we continue on.
  * As night approaches, we find a clearing with a hill, crowned with 8 5'x5'x10' stones evenly spaced. Excellent defensive area, so we camp there.
