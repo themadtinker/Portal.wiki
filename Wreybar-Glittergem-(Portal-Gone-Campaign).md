@@ -36,7 +36,8 @@ On the way to Grebs to help Vilnius try to find the Goblin Kingsblade. Group was
    * Sneez says the cold is caused by brown mold. 
    * Lilja puts on her ring of warmth and goes to investigate
    * After a few moments, Sneez says he heard a thud. I go look for Lilja and motion for her pets Naica and Obi to follow.
-   * Find her unconscious next to a dead hobgoblin. I cast cure wounds to revive her and retreat. It's too damn cold.
+   * Find her unconscious next to a dead hobgoblin. I cast cure wounds to revive her. Her first thought is did I steal her ring. Is she Gollum?
+   * I move away and retreat. It's too damn cold.
    * Lilja and her animals use a rope to drag the hobgoblin corpse away from the mold. Lilja loots:
      * 1x magic greatsword (identification: frostband greatsword)
      * 1x magic plate armor (identification: +2 plate armor of fire resistance)
