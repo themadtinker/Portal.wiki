@@ -2,7 +2,7 @@
 On the way to Grebs to help Vilnius try to find the Goblin Kingsblade. Group was separated in the goblin tunnel networks.
 
 
-### Session 10:
+### Session 10
  * Sneez yells "through here!" and bangs his head against a wall
  * Lilja uses her dagger to quickly slice Sneez's bonds
  * Sneez presses something and opens a hidden door in the wall which we all rush through
@@ -66,14 +66,7 @@ On the way to Grebs to help Vilnius try to find the Goblin Kingsblade. Group was
  * Lilja searches gibbering mouther, finds magic ring of the ram, which she gives to me.
  * A few moments later, Grez appears in the tunnel where the gibbering mouther entered.
 
-
-
-
-
-
-
-
-### Session 9:
+### Session 9
  * Carpet command word: Dyson
  * From the carpet, Grez lowers Lilja to the ground near the cavern entrance by grappling hook. Cavern is visible only from the air. From the ground, the entrance is obscured from brush and trees.
  * Springtime causes storms to come from the south. 
@@ -153,14 +146,7 @@ On the way to Grebs to help Vilnius try to find the Goblin Kingsblade. Group was
    * Altar is huge black iron statue of a giant spider with braziers on either side with hot coals. Grez's armor scrapes the wall and alerts every goblin in the room to use.
    * Sneez (our goblin hireling) says "They heard us, run!"
 
-
-
-
-       
-
-
-
-### Session 7 & 8:
+### Session 7 & 8
  * As we fly, we find a caravan from the Rockton leatherworker guild hit by goblins. No survivors, we continue on.
  * As night approaches, we find a clearing with a hill, crowned with 8 5'x5'x10' stones evenly spaced. Excellent defensive area, so we camp there.
  * During the night, we're alerted to approaching goblins.
@@ -201,8 +187,7 @@ On the way to Grebs to help Vilnius try to find the Goblin Kingsblade. Group was
 * Bodies of goblins begin to animate and follow us underneath as the smell grows
 * We see a cavern ahead. Unknown if undead goblins were following us or being called to something in the cavern.  End of session
 
-
-### Session 6:
+### Session 6
 Further meeting with Vilnius:
  * Actual Gregor was killed with the rest of the group. 
  * Halfling female called 'Swift' joined Gregor's group as Vilnius' agent.
@@ -227,8 +212,7 @@ On the road to Grebz:
    * Rather than ride a cart and horse through dire wolf infested forests, we leave horse & cart with halflings and continue journey via flying carpet.
       * Leave horse food with halflings, they agree to look after horse without charge if they can use as a draught horse.
 
-
-### Session 5:
+### Session 5
 Visit to temple of Mystra:
  * Cost 100gp just to enter the temple.
  * Red tiefling leads us to Vilnius' office
@@ -258,7 +242,7 @@ Visit to temple of Mystra:
    * option for magical training
  * After agreeing, Vilnius addressed Jenny, who had been hidden in the room during our visit. Human woman, black leather armor.
 
-### Session 4:
+### Session 4
 * Purchased helm of comprehending languages (100gp) so i can understand Tom
 
 * While Lilja, Drez, and Reggie went to do religious stuff, Squishy Tom and I went to the Deathseeker Guild Librarian.
