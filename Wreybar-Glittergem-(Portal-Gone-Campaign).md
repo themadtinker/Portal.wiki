@@ -1,5 +1,76 @@
 ### Quick Summary
-On the way to Grebs to help Vilnius try to find the Goblin Kingsblade. Sidetracked by goblin hordes.
+On the way to Grebs to help Vilnius try to find the Goblin Kingsblade. Group was separated in the goblin tunnel networks.
+
+
+### Session 10:
+ * Sneez yells "through here!" and bangs his head against a wall
+ * Lilja uses her dagger to quickly slice Sneez's bonds
+ * Sneez presses something and opens a hidden door in the wall which we all rush through
+ * Squishy Tom closes the door behind us and bars it.
+ * Inside is a long spiral, slippery slide into the darkness
+ * On the way down a split in the slide causes the party to separate. Lilja, Sneez, and myself on one path and Grez, Squishy Tom, and Reggie on the other.
+ * At the bottom is a pool leading into a small cavern with a campfire and bones in the corner. I find a large uncut emerald, which I pocket, and two blackiron daggers, which are given to Sneez.
+ * Sneez leads us through the underground goblin tunnel network towards Grebs, which he estimates is two days away.
+ * We come to a giant cavern with a forest of mushroom trees. Lilja harvests chunks of a felled mushroom tree for use later.
+ * We come to a crossroads with a stalagmite covered in glowing fungus. Sneez and I take some and wrap around rocks to be used later as a light source. Lilja takes raw strips and stores it. Sneez says the roads lead:
+   * Left to the underdark. A city of grey gnomes and another city of duergar. Also "goes deep, deep with bad things"
+   * Middle to "places." Will eventually take you to Grebs, but also contains "bad things"
+   * Right goes directly to Grebs
+ * Sneez leads us down the path to the right.
+ * We cross a small stream with a stone bridge, with pikes topped by a gnome and dwarf skull. Charming.
+ * Towards the end of the mushroom forest, we enter a tunnel in a collapsed stone wall. As we venture further into the tunnel, the temperature rises
+ * We come to a large cavern carved out of rock with a river of lava and many stone structures here, most in advanced disrepair. This appears to be an abandoned smithing facility, as giant anvils can be seen. Sneez leads us to a structure in the back with a door covered with a large stone.
+ * We camp here in the evening, with Naica the blink dog keeping watch outside while we take turns inside. Sneez uses a broom to disguise our footprints leading to the building.
+ * Twice during the night, Naica quietly alerts us to patrols of hobgoblins that pass through, but none disturb us.
+ * Before leaving, I look around a bit in the building and find a locked ornate wood box with engravings and platinum inlay and fixtures. 
+   * I pick the padlock using Gregor's masterwork lockpicks. I save the lock for future use
+   * Opening the box triggers a poison trap, but the poison had long since degraded to be harmless.
+   * Inside are two antique dueling pistols with accessories for shaping bullets. A horn full of gunpowder is there. This weapon kit is likely 600-700 years old. (If used, guns give a +1 due to master craftsmanship, but are not magical).
+   * I store all of it in my bag of holding.
+ * As we leave, we see an undead bugbear hanging over the lava as some form of torture. It asks to be killed. Lilja asks what did this, bugbear replies "Llolth." Before Lilja cut him down to fall into the lava, his last words were "They caught me. Fear the drow priestess. She was at the altar"
+ * After watching the bugbear disintegrate in lava, we proceed on to Grebs.
+ * Sneez tells us from this point forward, we need to be quiet.
+ * As we proceed, stonework of walls becomes more refined, indicating we are getting closer to the city.
+ * We come to another crossroads. Toward the left is bitterly cold.
+ * Lilja sends Naica to investigate, Naica quickly returns slightly injured with signs of frost.
+   * Sneez says the cold is caused by brown mold. 
+   * Lilja puts on her ring of warmth and goes to investigate
+   * After a few moments, Sneez says he heard a thud. I go look for Lilja and motion for her pets Naica and Obi to follow.
+   * Find her unconscious next to a dead hobgoblin. I cast cure wounds to revive her and retreat. It's too damn cold.
+   * Lilja and her animals use a rope to drag the hobgoblin corpse away from the mold. Lilja loots:
+     * 1x magic greatsword (identification: frostband greatsword)
+     * 1x magic plate armor (identification: +2 plate armor of fire resistance)
+     * 1x magic boots (identification: boots of elvenkind)
+     * 2x magic rings (identification: ring of protection +1 and ring of lesser spell storing)
+       * I snag the spell storing ring and place 1x Cure Wounds in it.
+ * We continue on. Sneez eventually leads us to a building. He picks the lock of the door, lets us inside, then relocks the door. It appears to be an abandoned barracks.
+ * We camp here for the night
+ * On 2nd watch, a thudding against the back wall wakes us up, and as the wall collapses a gibbering mouther enters.
+ * Initiative:
+   * Lilja 21
+   * Gibbering Mouther 16
+   * Wreybar 15
+   * 11 Sneez
+ * Progress: 
+   * 12 pts dmg/ 30ft away - lilja shoots bow
+   * 12 pts dmg/ 20ft away
+   * 20 pts dmg/ 25 ft away - wreybar’s force ballista
+   * 28 pts dmg/ 25 ft away - sneez
+   * 37 pts dmg/ 25 ft away - lilja shoots bow
+   * 43 pts dmg/ 25 ft away - naica
+   * 51 pts dmg/ 25 ft away - obi
+   * 51 pts dmg/ 15 ft away
+   * 57 pts dmg/ 15 ft away - wreybar ballista
+   * gibbering mouther dead
+ * Lilja searches gibbering mouther, finds magic ring of the ram, which she gives to me.
+ * A few moments later, Grez appears in the tunnel where the gibbering mouther entered.
+
+
+
+
+
+
+
 
 ### Session 9:
  * Carpet command word: Dyson
