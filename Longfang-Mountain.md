@@ -7,7 +7,7 @@ In the past 250 years, no appreciable settlements have existed. Various small mi
 Currently, the only known resident of Longfang Mountain is Starflare, a gold dragon, who moved there within the last 50 years.
 
 ## Rumored Treasure
-According to Vilnius of the Rockton Temple of Mystra, the hoard of a previous dragon may be hidden in this mountain, which may contain a complete spellbook of Imperial magic. Vilnius believes the Goblin Kingsblade is required to retrieve this spellbook.
+According to Vilnius of the Rockton Temple of Mystra, the hoard of a previous dragon may be hidden in this mountain, which may contain a complete spellbook of [[Imperial magic|Magic#imperial-magic]]. Vilnius believes the Goblin Kingsblade is required to retrieve this spellbook.
 
 When interviewed by "Speak With Dead," the halfling Swift revealed that the ability to fly was required to access the hoard. 
 
