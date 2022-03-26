@@ -3,5 +3,15 @@ Powerful weapons often wielded by leaders. A kingsblade exists for each major ra
 ## Overview
 Kingsblades require special attunement to those who wield them. When initially taken, the blade with question the new owner to determine their fitness to wield it. One cannot lie in the response and must be "of good nature" to be accepted by the blade. Kingsblades tend to favor those who can wield them to their full effect.
 
+## Elf
+Known as "Leafcutter," grants haste to the wielder and gives 1 extra action per round.
+
+## Gnome
+According to rumor, it is known as the sword of death. Anything killed with this blade dies, including gods.
+
 ## Goblin
 Intended to strike down tyrants, known as the sword of fear. The goblin kingsblade allows an accepted wielder to become completely undetectable. When they wish, they are undetectable by visual, auditory, scent, scrying, or any other methods. Even gods are unable to circumvent this ability.
+
+## Orc
+Known as "Blade of Fury," it is always sharp, and can cleave limbs and other body parts easily. At will, the wielder can convert its appearance to any axe-style weapon, such as a battle axe, bardiche, single axe, etc. This is a +3 weapon.
+
