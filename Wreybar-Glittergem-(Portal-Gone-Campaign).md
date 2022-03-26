@@ -1,5 +1,9 @@
 ### Quick Summary
-On the way to Grebs to help Vilnius try to find the Goblin Kingsblade. Group was separated in the goblin tunnel networks.
+On the way to Grebs to help Vilnius try to find the Goblin Kingsblade.
+ * Lilja renounced Grumsh, cause Obi the displacer beast to abandon the party. Got a pixie companion from Sylvanas
+ * Sneez slips up, causes us to learn that Grez and Sneez are agents of Grumsh, who has plans for Lilja to take the Orc Kingsblade
+ * On our way to city of Grebs to find the Goblin Kingsblade
+   * So Vilnius of the Rockton Temple of Mystra can use it in trying to get an Imperial Spellbook from Longfang Mountain.
 
 ### Session 11
  * Grez shows up and has no weapons. Evidently Reggie, Squishy Tom, and Grez encountered a gelatinous cube that stole his fiery sword. He has one non-magical dagger. Lilja lets Grez borrow her Frostbrand greatsword (despite thinking she should gift it to him).
@@ -29,20 +33,49 @@ On the way to Grebs to help Vilnius try to find the Goblin Kingsblade. Group was
 |1|Grez (??)|Charges through doorway into the hall|Hits hobgoblin twice|Casts spiritual weapon (attacks random goblins)| |Hobgoblin: 29 Goblin1: 11|
 |1|Hobgoblin (15)| |Attacks Squishy Tom, misses| | | |
 |1|Eight Goblins (15)| |Goblin 2 hits Squishy Tom Others shoot bows at Squishy Tom. One hits. Deflected| | |Squishy Tom: 7|
-|1|Hobgoblin Mage(15)| |Casts lightning bolt| |Casts shield|Kills all goblins and hobgoblin Grez: 15 Reggie: 24 Squishy Tom: ??1|Lilja (10)|Moves out into the hall|Shoots longbow twice|Commands Naica| | |
+|1|Hobgoblin Mage(15)| |Casts lightning bolt| |Casts shield|Kills all goblins and hobgoblin Grez: 15 Reggie: 24 Squishy Tom: ??(1 hp left)|Lilja (10)|Moves out into the hall|Shoots longbow twice|Commands Naica| | |
 |1|Naica (10)|Blinks behind hobgoblin mage|Attacks hobgoblin mage, misses| | | |
 |1|Rose (10)|Peeks around the corner|Casts confusion on hobgoblin mage, freezes, can’t react to anything for next round| | | |
 |1|Wreybar (8)|Moves out into the hall|Scorching Ray on hobgoblin mage| | |Hobgoblin Mage: 24 (dead)|
 |1|Sneez (4)|No action. All enemies dead| | | | |
 
  * Loot:
-   * Warhammer with symbol of grumsh, +2
-   * Scimitar +1
+   * Warhammer with symbol of grumsh, +2 (Reggie)
+   * Scimitar +1 (Grez)
    * Ring of lesser spell storing (i take that)
    * Ring of lesser invisibility
    * Hobgoblin plate armor, nonmagical
+   * 5 gold pieces
+ * I pay Sneez 2gp in wages. Rose guilts me into giving her 1 gp.
+ * We take a short rest and Lilja uses her mushroom powder on Squishy Tom.
+ * 
+ * We set off, again, following Sneez towards Grebs
+ * Sneez asks if we're ready to head towards the king
+   * \*record scratch\* No one has mentioned our reason for going to Grebs around Sneez.
+   * Grez says he mentioned it, but I don't really buy that
+   * Use medallion of thoughts and ask Sneez where he first heard about visiting the king.
+     * Sneez thinks _**Good, now he won't know Grumsh told me**_
+   * Turn detect thoughts to Grez. Ask Grez if there's anything he'd like to share with us.
+     * Grez thinks _**Hope he doesn't find out Grumsh told me to keep Sneez under cover**_
+ * Recap for Lilja: She just rejected the god that has two plants in our group. It seems Grez and Sneez have both been instructed to remain close to her and attempt to convert her to back to Grumsh.
+   * That they hid this information is concerning. I suspect we'll never be able to trust anyone we encounter for fear of ulterior motives with some god who wants something from her. I didn't sign on with this outfit so I could help some bumptious god play politics with other gods.
+ * Grez casts Zone of Truth to try to allay our concerns.
+   * Doesn't help since he strongly hedges every response he gives.
+   * Grez does add that Grumsh wants Lilja to retreive the Orc Kingsblade
+ * We agree to continue with them, but Lilja and I will remain dubious of their actions
+ * We come to a cesspool 10ft wide. Grez throws me across, but everyone else can jump it. Later, it occurs to me no one thought to use the flying carpet to cross.
+ * We encounter a skull. Lilja picks it up and shakes it. Everyone except Squishy Tom and I immediately run back the way we came. 
+   * After the cowards come back, Grez tries to smash the skull, but doesn't destroy it.
+   * Grez hits it again, revealing an obsidian cut like a diamond
+   * This is a gem of fear, that cause it to cast fear on everyone in a 60' area whenever it is disturbed by someone not attuned to it.
+   * While entertaining, I don't want to give up my existing attunements, and carrying it will certainly cause it to jostle. We opt to leave it and move on.
+   * Sneez attempts to pocket it as we decide to leave.
+     * All of us wrestle him away from the gem.
+ * We continue on. Later, Sneez tells us we need to be quiet here
+ * We come to a giant trap that's been triggered. Reggie and Grez lift a portion of it for us to pass through. We camp in a small alcove for the night.
+ * Sneez warns us we're sneaking because a manticore lives here. The next morning, we exit and find the manticore.
 
-...there's more, to be continued...
+
 
 
 ### Session 10
