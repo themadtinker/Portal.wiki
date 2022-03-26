@@ -1,6 +1,49 @@
 ### Quick Summary
 On the way to Grebs to help Vilnius try to find the Goblin Kingsblade. Group was separated in the goblin tunnel networks.
 
+### Session 11
+ * Grez shows up and has no weapons. Evidently Reggie, Squishy Tom, and Grez encountered a gelatinous cube that stole his fiery sword. He has one non-magical dagger. Lilja lets Grez borrow her Frostbrand greatsword (despite thinking she should gift it to him).
+ * During the rest, I:
+   * Cast my remaining Cure Wounds into my ring of spell storing
+   * carve sigils into my staff to make an arcane firearm
+   * swapped enhanced arcane focus infusion for replicate magic item (spellwrought tattoo, 1st level)
+   * After our encounter with the brown mold, I see the merits of the frostbite cantrip and prepare it
+     * Current tattoo: Hideous Laughter
+   * Figured out two new spells: Scorching Ray and Shatter. I'm looking forward to the devastation I can wreak.
+ * While Lilja is asleep, Obi growls at her then rushes out of the room.
+ * It seems Lilja had a dream about Sylvanas. She renounced Grumsh, which causes Obi the displacer beast to grumble and leave. In its stead, we have a tiny annoying pixie named Rose.
+   * I don't know what specifically it is about Lilja that has gods falling all over themselves to get her to follow them. I don't know all of the other gods, but we need one that gives her a pet dragon that will be quiet.
+ * Lilja grinds up mushrooms tree parts into powder. Which Rose sprinkles fairy dust into.
+   * Mushroom dust will accelerate healing. A short rest is the same as a long rest for hitpoint regen, spellpoint regen, etc.
+   * 10 doses
+   * Users fall into a deep sleep for the short rest duration and cannot be woken up.
+ * Sneez may be an issue with Rose. When he knows he's being observed, he's all smiles. But when he thinks no one is looking, the snarl on his face when he looks at Rose is concerning. I'm not sure if I should let that go or not. On the one hand, Sneez may cause some problems with this attitude. But on the other hand, if I don't do anything he may solve the annoying pixie problem. What other woodland fey creature could a god send to annoy us? 
+ * I show Lilja the page from my creature book on pixies
+ * We're ready to finally leave the barracks
+ * Sneez unbars the door. Manages to make enough noise to raise the dead. Says there's absolutely no one there. Unfortunately, there was a patrol passing directly in front of the door.
+
+|Turn|Character(Init)|Movement|Action|Bonus|Reaction|Damage Dealt|
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+|1|Tom (20)|Squeezes through doorway into the hallway|Flurry of blows on Hobgoblin| |Deflects arrow|Hobgoblin: 15|
+|1|Reggie (20)|Charges through doorway into the hall|Swing and a miss|Swing and a miss| | |
+|1|Grez (??)|Charges through doorway into the hall|Hits hobgoblin twice|Casts spiritual weapon (attacks random goblins)| |Hobgoblin: 29 Goblin1: 11|
+|1|Hobgoblin (15)| |Attacks Squishy Tom, misses| | | |
+|1|Eight Goblins (15)| |Goblin 2 hits Squishy Tom Others shoot bows at Squishy Tom. One hits. Deflected| | |Squishy Tom: 7|
+|1|Hobgoblin Mage(15)| |Casts lightning bolt| |Casts shield|Kills all goblins and hobgoblin Grez: 15 Reggie: 24 Squishy Tom: ??1|Lilja (10)|Moves out into the hall|Shoots longbow twice|Commands Naica| | |
+|1|Naica (10)|Blinks behind hobgoblin mage|Attacks hobgoblin mage, misses| | | |
+|1|Rose (10)|Peeks around the corner|Casts confusion on hobgoblin mage, freezes, can’t react to anything for next round| | | |
+|1|Wreybar (8)|Moves out into the hall|Scorching Ray on hobgoblin mage| | |Hobgoblin Mage: 24 (dead)|
+|1|Sneez (4)|No action. All enemies dead| | | | |
+
+ * Loot:
+   * Warhammer with symbol of grumsh, +2
+   * Scimitar +1
+   * Ring of lesser spell storing (i take that)
+   * Ring of lesser invisibility
+   * Hobgoblin plate armor, nonmagical
+
+...there's more, to be continued...
+
 
 ### Session 10
  * Sneez yells "through here!" and bangs his head against a wall
