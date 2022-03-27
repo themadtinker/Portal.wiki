@@ -5,6 +5,66 @@ On the way to Grebs to help Vilnius try to find the Goblin Kingsblade.
  * On our way to city of Grebs to find the Goblin Kingsblade
    * So Vilnius of the Rockton Temple of Mystra can use it in trying to get an Imperial Spellbook from Longfang Mountain.
 
+### Session 12 : (notetaking went sideways, braindump follows so i have something to go by to refine later)
+ * Fight - drow is sent for me
+ * drow uses some spell to drop the rock, locking reggie and grez inside
+
+|Turn|Character|Movement|Action|Bonus|Reaction|Damage Dealt|
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+|Surprise|Manticore (16)| |Tail Spike 1: 11 pts | | |Wreybar: 11 pts|
+|Surprise|Drow Woman (12)| |Casts Faerie Fire: Everyone saved Wreybar: 19 Sneez: 22 Tom: 20 Lilja: 20 Rose: 19 forgot naica| | | |
+|Surprise|Wreybar (5)| | | |Shield| |
+| | | | | | | |
+|1|Squishy Tom (27)| |Punch Drow| | |Drow: 4|
+|1|Manticore (16)| |3 tail spikes at Wreybar, miss| | | |
+|1|Sneez (15)| |Psychic Blade at Manticore, 1 misses, 1 hits| | |Manticore: 7|
+|1|Drow Woman (12)| |Casts Faerie Fire: Lilja failed Wreybar: 19 Sneez: 17 Tom: 25 Lilja: 13 Rose: 20 Naica: 20 |Casts Toll the dead on wreybar| |Wreybar: 4|
+|1|Wreybar (5)|Use cannon for cover|Scorching Ray to Drow|Summon Fire Cannon| |Drow: 12|
+|1|Lilja (4)| |Shoots Drow w/ Bow|Hunters mark on Drow| |Drow: 9 Drow: 14|
+|1|Rose (4)| |Polymorph Drow to Toad| | | |
+|1|Naica (4)|Blinks behind Drow|Naica misses| | | |
+| | | | | | | |
+|2|Squishy Tom (27)|Grabs Frog and runs through secret door| | | | |
+|2|Manticore (16)|Runs through door after Squishy Tom| | | | |
+|2|Sneez (15)|Moves to doorway|Throws psychic blades: misses manticore| | | |
+|2|Drow Woman (12)|xxx|xxx|xxx| | |
+|2|Wreybar (5)|Move thorugh doorway|Scorching Ray to Manticore|Cannon moves in front of me for cover|Manticore: Miss|Manticore: 37|
+|2|Lilja (4)| |Shoots at manticore: both hit |Commands Naica| |Manticore: 30 (dead)|
+|2|Rose (4)| | | | | |
+|2|Naica (4)|bamfs between manticore and squishy tom| | |Manticore: Miss| |
+
+
+
+ * tom flees with drow that was polymorphed into toad (w/ imperial magic)
+ * fly down,
+ * pass gemstone stalagmites
+ * search landing, no sign of tom
+ * further down
+ * i rest, lilja fishes fadefish (greater invis, mandatory 24 hours long)
+ * everyone but me eats fish, can't see. 
+ * i use amulet to communicate iwth naica
+ * naica 'talks' about tom's village and ocean god in a wave
+ * realize drow is michigan j frog
+ * give up chase, fly back up
+ * stop off at gemstone stalagmites
+ * it's a creature, not a rock
+
+|Turn|Character|Movement|Action|Bonus|Reaction|Damage Dealt|
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+|Surprise|Monster| |everyone except naica is blinded| | | |
+|1|Wreybar (22)| |Cast Shield| | | |
+|1|Lilja (13)| |flies us out of range by memory| | | |
+|1|Rose (13)| | | | | |
+|1|Naica (13)| | | | | |
+|1|Sneez (6)| | | | | |
+
+
+ * i eat fish to go invis
+ * fly back up to where we left
+ * manticore corpse dragged off, secret door closed
+ * room reggie & grez were in is still closed. bang on rock with hammer, no response.
+ 
+
 ### Session 11
  * Grez shows up and has no weapons. Evidently Reggie, Squishy Tom, and Grez encountered a gelatinous cube that stole his fiery sword. He has one non-magical dagger. Lilja lets Grez borrow her Frostbrand greatsword (despite thinking she should gift it to him).
  * During the rest, I:
