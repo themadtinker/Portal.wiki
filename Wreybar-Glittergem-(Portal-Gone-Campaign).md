@@ -4,7 +4,7 @@ On the way to Grebs to help Vilnius try to find the Goblin Kingsblade.
  * On our way to city of Grebs to find the Goblin Kingsblade
    * So Vilnius of the Rockton Temple of Mystra can use it in trying to get an Imperial Spellbook from Longfang Mountain.
 
-### Session 12 : (notetaking went sideways, braindump follows so i have something to go by to refine later)
+### Session 12 : 
  * As we leave the hidey hole we camped in, a manticore is waiting at the exit.
  * A drow woman steps out of a secret door, uses some spell to drop the rock, locking Reggie and Grez inside.
    * After brief exchange, she says she'd come to kill me. I haven't been doing this adventurer gig long enough to have a nemesis, and it's not like I cheated a drow out of a gem sale; what does she want with me?
