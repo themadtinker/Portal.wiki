@@ -1,13 +1,13 @@
 ### Quick Summary
 On the way to Grebs to help Vilnius try to find the Goblin Kingsblade.
- * Lilja renounced Grumsh, cause Obi the displacer beast to abandon the party. Got a pixie companion from Sylvanas
- * Sneez slips up, causes us to learn that Grez and Sneez are agents of Grumsh, who has plans for Lilja to take the Orc Kingsblade
+ * Chased Squishy Tom into the underdark after he stole our drow.
  * On our way to city of Grebs to find the Goblin Kingsblade
    * So Vilnius of the Rockton Temple of Mystra can use it in trying to get an Imperial Spellbook from Longfang Mountain.
 
 ### Session 12 : (notetaking went sideways, braindump follows so i have something to go by to refine later)
- * Fight - drow is sent for me
- * drow uses some spell to drop the rock, locking reggie and grez inside
+ * As we leave the hidey hole we camped in, a manticore is waiting at the exit.
+ * A drow woman steps out of a secret door, uses some spell to drop the rock, locking Reggie and Grez inside.
+   * After brief exchange, she says she'd come to kill me. I haven't been doing this adventurer gig long enough to have a nemesis, and it's not like I cheated a drow out of a gem sale; what does she want with me?
 
 |Turn|Character|Movement|Action|Bonus|Reaction|Damage Dealt|
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
@@ -33,36 +33,38 @@ On the way to Grebs to help Vilnius try to find the Goblin Kingsblade.
 |2|Rose (4)| | | | | |
 |2|Naica (4)|bamfs between manticore and squishy tom| | |Manticore: Miss| |
 
-
-
- * tom flees with drow that was polymorphed into toad (w/ imperial magic)
- * fly down,
- * pass gemstone stalagmites
- * search landing, no sign of tom
- * further down
- * i rest, lilja fishes fadefish (greater invis, mandatory 24 hours long)
- * everyone but me eats fish, can't see. 
- * i use amulet to communicate iwth naica
- * naica 'talks' about tom's village and ocean god in a wave
- * realize drow is michigan j frog
- * give up chase, fly back up
- * stop off at gemstone stalagmites
- * it's a creature, not a rock
+ * Squishy Tom flees into the underdark with the drow that was polymorphed into toad (w/ imperial magic)
+ * Lilja, Sneez, pets, and myself pursue. We come to a bridge over an endless chasm. 
+ * We use the carpet to pursue, down deep, passing lizardfolk villages and a duergar in the outhouse.
+ * At a landing with a lake, a stalactite and stalagmite appear to be covered in gemstones.
+   * I make a note to stop back by here on the way out.
+ * Come to a second landing, still no sign of Squishy Tom. Continue down.
+ * At another landing. The only remaining ways to go are underwater
+ * I rest, Lilja fishes fadefish, everyone but me eats. On the way up, I'm going to look so powerful, one solitary gnome on a carpet braving the underdark all by himself.
+ * Looking for options to find Tom, I hit upon the idea that Naica might have noticed something.
+   * I use amulet to of thoughts to try to communicate with Naica
+ * Naica 'talks' about tom's village and ocean god in a wave
+   * realize drow is michigan j frog
+   * I set up a system with Naica so she can alert me when she needs to speak again with a weird tail wag.
+ * We give up chasing Tom. I so wanted to loot that armor from that drow.
+   * and find out why she was wanted to kill me.
+ * We pause at gemstone stalagmites on the way up.
+ * It's a trap! 
+   * it's a creature, not a rock. I'm not really interested in killing something that hasn't bothered me just so I can rob it, even if it is kind of asking for it dressed like that.
 
 |Turn|Character|Movement|Action|Bonus|Reaction|Damage Dealt|
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-|Surprise|Monster| |everyone except naica is blinded| | | |
+|Surprise|Monster| |everyone except Naica is blinded| | | |
 |1|Wreybar (22)| |Cast Shield| | | |
 |1|Lilja (13)| |flies us out of range by memory| | | |
 |1|Rose (13)| | | | | |
 |1|Naica (13)| | | | | |
 |1|Sneez (6)| | | | | |
 
-
- * i eat fish to go invis
- * fly back up to where we left
- * manticore corpse dragged off, secret door closed
- * room reggie & grez were in is still closed. bang on rock with hammer, no response.
+ * I eat fish to go invisible so we aren't spotted by whatever this thing is.
+ * We fly back up to the bridge we departed from. 
+   * manticore corpse dragged off, secret door closed
+ * The room Reggie & Grez were in is still closed. I hit the rock with a hammer, no response. Unsure if they got out or if they killed themselves over their failure to get out.
  
 
 ### Session 11
