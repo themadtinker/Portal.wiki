@@ -4,6 +4,33 @@ On the way to Grebs to help Vilnius try to find the Goblin Kingsblade.
  * On our way to city of Grebs to find the Goblin Kingsblade
    * So Vilnius of the Rockton Temple of Mystra can use it in trying to get an Imperial Spellbook from Longfang Mountain.
 
+### Session 13:
+ * At my suggestion, Lilja gets Rose to turn her into an ogre so she can lift the rock to see if Reggie and Grez are in the room we left them in.
+   * They are not. Now Lilja is stuck as an ogre for 24 hrs.
+   * Correction, Rose can dispel and changed her back
+ * We decide to continue on, Sneez leads us toward Grebs
+ * We come to an area with a ladder leading up, but a metal lid covers the top.
+ * Lilja manages to pry the lid off, we go up. Everything is dark. 
+ * We hear the sounds of a bustling city and battle, but a darkness spell is in effect.
+ * We walk toward the sounds and out of the darkness spell, seeing a large underground city.
+ * Directly in front of us is a tavern named 'Goblin Down Food'
+   * We can see humans and dwarves coming and going without issue.
+ * We are at the bottom of a deep cavern, ringed by terraces going all the way to the top.
+ * We find an alleyway to discuss our situation
+   * Lilja suggests we each tailgate someone entering the tavern so a door opening and closing by itself isn't seen as suspicious (we're still invisible)
+   * I suggest we contact Vilnius since we are now in the city
+     * Use speaking stone, and Vilnius appears.
+   * Vilnius seems very sure of himself: "I think this will be easy for me"
+   * After looking through a gem, Vilnius says the area is more magical than it appears and says a lethal spell protects the area around the throne
+   * I suggest we kidnap a goblin and throw it into the dome. Rose volunteers and doesn't come back (after being reminded of where to go). We hear a zap.
+     * Lilja is quite upset about the loss of Rose. 
+   * Lilja gives Vilnius two pieces of fadefish. He eats one, then puts the other away for research. 
+   * Vilnius goes to the dome spell around the throne to investigate himself. When he returns, he says he needs wine to think.
+     * He may be an alcoholic
+   * Inside the tavern, we find Grez and Reggie. The temptation to manipulate an ongoing poker game while invisible is almost irresistible. A chandelier in the shape of a mind flayer, dispels invisibility. 
+   * to be continued
+
+
 ### Session 12 : 
  * As we leave the hidey hole we camped in, a manticore is waiting at the exit.
  * A drow woman steps out of a secret door, uses some spell to drop the rock, locking Reggie and Grez inside.
