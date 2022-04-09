@@ -1,4 +1,10 @@
-Grebs is a destroyed city
+Grebs is a destroyed city being rebuilt
+
+## Description
+Situated in an enormous cavern, with terraces going from the bottom to the top, with buildings on each terrace built into the stone walls. At the bottom, in the center are three terraces going up containing the corpse of the dead goblin king in a throne. Entrances at the bottom of the city have darkness spells to allow underdark species to acclimate to the brightness.
+
+## Goblin War of 891 (Grumsh vs Llolth)
+Near the top, a war is being waged between Llolth and Grumsh followers, presumably for control of the city. At the very top are mortars and cannons firing on lower levels where skirmishes are taking place. Directly below is a terrace where combatants are resting and healing. Near the bottom of the cavern, rocket launchers are firing toward the terraces at the top. 
 
 ## Geography
 Grebs is 100 miles north of [[Rockton|Rockton (City)]] and 200 miles south of [[Driftwood|Driftwood (City)]], and was an underground city. 
