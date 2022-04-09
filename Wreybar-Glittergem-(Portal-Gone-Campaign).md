@@ -27,9 +27,47 @@ On the way to Grebs to help Vilnius try to find the Goblin Kingsblade.
    * Lilja gives Vilnius two pieces of fadefish. He eats one, then puts the other away for research. 
    * Vilnius goes to the dome spell around the throne to investigate himself. When he returns, he says he needs wine to think.
      * He may be an alcoholic
-   * Inside the tavern, we find Grez and Reggie. The temptation to manipulate an ongoing poker game while invisible is almost irresistible. A chandelier in the shape of a mind flayer, dispels invisibility. 
-   * to be continued
-
+ * Inside the tavern, we find Grez and Reggie. The temptation to manipulate an ongoing poker game while invisible is almost irresistible. A chandelier in the shape of a mind flayer, dispels invisibility. 
+   * Vilnius confirms that he cannot resurrect Jenny, but once we return he can have someone at the temple of Mystra resurrect her, at no charge.
+   * Vilnius claims he can disable the field surrounding the throne. Discussion on which of us will claim the sword:
+     * I will only accept Reggie or Lilja. Hard no on Grez or Sneez
+     * At this point, no agreement is made
+   * Vilnius will create a major illusion of Lolth to cause distraction
+   * The dumbass orc thinks he can take everything. 
+     * I'm pretty sure I'm going to laugh over his corpse soon as he charges into a dragon's hoard by himself.
+   * I have no spells, so I pray in an attempt to get spells back through divine intervention. Bless for 24 hrs.
+ * We leave the tavern to go to the throne. 
+   * The throne sits upon three terraces. 
+ * Vilnius uses 9th level dispel magic to remove the dome. The energy from it is palpable throughout the city.
+   * Vilnius uses his detect magic gem and determines the dome is no longer present.
+   * Rose is spotted unconscious on the ground
+ * Lilja begins the climb to get to the sword. Grez launches her up to the next terrace.
+ * After dispelling, Vilnius says "They come" and casts a spell revealing multiple spectres. One at the top next to the throne, two  on the terrace below, and one on the bottom terrace.
+ * Sneez attempts to grab the sword on the king's lap, saying "I do this for you," and takes 38 pts of damage as a spell guarding the sword hits him.
+   * Serves the greedy bastard for trying to get the sword
+ * As I'm ready to react, I feel my spell slots restored by Talos.
+ * Big giant fight (side note: i'm too lazy to transcribe that whole fight). One spectre knocks me out. 
+   * Grez heals me to get me back on my feet.
+ * Vilnius uses lightning bolt to kill the spectre on the bottom terrace.
+ * Reggie kills one of the spectre's on the middle tier
+ * Drow priestess with a black sword appears near the top terraces, casts lightning and roasts Vilnius
+ * Grez heals Sneez & I for 5 hp
+ * Lilja kills middle tier spectre #2
+ * Drow priestess lights up Vilnius' unconscious body with another lightning bolt
+ * Sneez grabs the sword that was on the kings lap and holds it to his chest
+ * I use homonculous to deliver cure wounds to Vilnius
+ * Vilnius displays astonishing hubris by taunting the drow and telling her to come to him when he can barely walk.
+ * After fiddling with the goblin king corpse, Grez is blasted 20 ft away from where he was.
+ * Lilja gives me a healing potion, which i drink. 
+ * Drow knocks Vilnius down _again_
+ * Drow hits Vilnius again while he's down
+ * I run out of my nice safe cover to Vilnius to cast cure wounds on Vilnius and Reggie, who's looking bad.
+ * Reggie delivers severe blows to drow. 
+ * Drow laughs and says "Your squishy friend got the wrong one"
+ * Grez hits her, severs her non-sword arm. Her black sword flares briefly. Drow's face is gruesome, eyeball hanging out, looks like an undead.
+ * Vilnius says "That is just about enough" and grows into an adult gold dragon and breathes fire on her.
+ * Drow priestess screams in agony, but is still standing. Raises sword and commits seppuku.
+  
 
 ### Session 12 : 
  * As we leave the hidey hole we camped in, a manticore is waiting at the exit.
