@@ -1,10 +1,13 @@
 ### Quick Summary
-On the way to Grebs to help Vilnius try to find the Goblin Kingsblade.
- * Chased Squishy Tom into the underdark after he stole our drow.
- * On our way to city of Grebs to find the Goblin Kingsblade
-   * So Vilnius of the Rockton Temple of Mystra can use it in trying to get an Imperial Spellbook from Longfang Mountain.
+* Trying to rescure Grez and Rose from the final drow priestess. If they aren't accidentally stepped on in battle, we're to contact Vilnius for transport back.
 
-### Session 13:
+
+### Session 15 (2022-Apr-23): TODO
+
+### Session 14 (2022-Apr-16): TODO
+
+
+### Session 13 (2022-Apr-02):
  * At my suggestion, Lilja gets Rose to turn her into an ogre so she can lift the rock to see if Reggie and Grez are in the room we left them in.
    * They are not. Now Lilja is stuck as an ogre for 24 hrs.
    * Correction, Rose can dispel and changed her back
