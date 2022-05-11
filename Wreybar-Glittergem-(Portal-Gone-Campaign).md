@@ -1,6 +1,7 @@
 ### Quick Summary
 * Trying to rescure Grez and Rose from the final drow priestess. If they aren't accidentally stepped on in battle, we're to contact Vilnius for transport back.
 
+### Session 16 (2022-May-07): TODO
 
 ### Session 15 (2022-Apr-23): TODO
 
