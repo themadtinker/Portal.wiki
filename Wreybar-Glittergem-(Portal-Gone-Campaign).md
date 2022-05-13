@@ -6,6 +6,25 @@
 ### Session 15 (2022-Apr-23): TODO
 
 ### Session 14 (2022-Apr-16): TODO
+ * Lilja claims [[Goblin kingsblade|Kingsblades#Goblin]]. As she does, she vanishes.
+ * As Lilja acclimates to the sword, of particular interest to me is the scabbard. It seems to be the only thing that interferes with the blade's ability to be undetectable. 
+ * Lilja said to remind her to get a new scabbard and she'll give me the ornate one for the jewels. I'm curious if it's *this* scabbard that disables the sword's abilities, or any scabbard. 
+ * If *this* scabbard is special, I need to test this scabbard on other undetectable things. 
+   * Would a small  object subject to an invisibility spell become visible once place inside? 
+   * Does one of them gems on it cause that effect, or the base of the scabbard itself? 
+   * Could that effect be recreated to make a magic item that dispels all magical effects that mask the senses?
+ * If any scabbard disables the effect, this has interesting implications. 
+   * Does the blade (and not hilt) just need to be completely covered to disable the effect?
+   * Is it only a particular material that disables the effect? Would leather work? Paper? Water? It's always surrounded by air. What's the trigger?
+     * If any material works, would blood and tissue also disable it? If Lilja plunges the blade hilt-deep into an enemy, would she be detected while the blade is buried?
+
+ * I turn to Vilnius the gold dragon and say "I guess now we know why you're the expert on dragons."
+   * He telepathically responds with a chuckle
+   * He doesn't seem to care to safeguard the kingsblade that he needs to get his treasure. Curious lack of greed...
+ * Telepathically, Vilnius tells us he's used his spells up in the fight, and can't port us back to Rockton until he rests.
+   * There are no dragon-sized rooms to rent for him to rest in [[Grebs|Grebs (City)]]. His tiefling form is *badly* wounded.
+   * I use my remaining stored-spells and cast-spells and to cure Vilnius's tiefling-form wounds. I take up healing because the paladin of the group is licking his wounds at getting punted across the room when he tried to sneak the kingsblade during the fight. The laugh I get from that will keep me warm in my old age.
+
 
 
 ### Session 13 (2022-Apr-02):
