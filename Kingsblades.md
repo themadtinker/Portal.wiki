@@ -14,9 +14,10 @@ Intended to strike down tyrants. The goblin kingsblade allows an accepted wielde
 ### Appearance
 To the wielder, it looks like a standard +3 goblin scimitar, with a black steel blade. The hilt is ornate, with three goblin heads, one of which adorns the pommel. To anyone else, the sword is entirely invisible. The scabbard is ornately jeweled, but visible to others.
 ### Abilities
- * When drawn, the bearer is invisible and unable to be detected by magic.
- * No senses can detect the bearer, though the absence of being sensed may allow one to infer location 
-   * for instance, touching the bearer reveals nothing, but a rock tossed at the wielder would drop from midair once it hits them and not pass through.
+ * When borne in any fashion, the bearer is invisible and unable to be detected by magic.
+   * No senses can detect the bearer, though the absence of being sensed may allow one to infer location 
+     * for instance, touching the bearer reveals nothing, but a rock tossed at the wielder would drop from midair once it hits them and not pass through.
+     * The scabbard appears to uniquely hinder the blade's powers. Putting the sword away in a belt causes the bearer to remain undetectable. But placing it in the scabbard causes the bearer to be detected normally.
 ### Names
  * Sword of Fear
  * The Lonely Blade
