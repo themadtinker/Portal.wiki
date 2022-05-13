@@ -10,13 +10,17 @@ Known as "Leafcutter," grants haste to the wielder and gives 1 extra action per 
 According to rumor, it is known as the sword of death. Anything killed with this blade dies, including gods.
 
 ## Goblin
-Intended to strike down tyrants, known as the sword of fear. The goblin kingsblade allows an accepted wielder to become completely undetectable. When they wish, they are undetectable by visual, auditory, scent, scrying, or any other methods. Even gods are unable to circumvent this ability.
+Intended to strike down tyrants. The goblin kingsblade allows an accepted wielder to become completely undetectable. When they wish, they are undetectable by visual, auditory, scent, scrying, or any other methods. Even gods are unable to circumvent this ability.
 ### Appearance
-To the wielder, it looks like a standard +3 goblin scimitar, with a black steel blade. The hilt is ornate, with three goblin heads, one of which adorns the pommel. To anyone else, the sword is entirely invisible.
+To the wielder, it looks like a standard +3 goblin scimitar, with a black steel blade. The hilt is ornate, with three goblin heads, one of which adorns the pommel. To anyone else, the sword is entirely invisible. The scabbard is ornately jeweled, but visible to others.
 ### Abilities
  * When drawn, the bearer is invisible and unable to be detected by magic.
  * No senses can detect the bearer, though the absence of being sensed may allow one to infer location 
    * for instance, touching the bearer reveals nothing, but a rock tossed at the wielder would drop from midair once it hits them and not pass through.
+### Names
+ * Sword of Fear
+ * The Lonely Blade
+ * Pirate(?) Slayer
 ### Questions Three
  * Will you work for the good of all?
  * Will you attempt to destroy the enemies of the empire?
