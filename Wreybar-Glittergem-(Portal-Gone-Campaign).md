@@ -24,7 +24,20 @@
  * Telepathically, Vilnius tells us he's used his spells up in the fight, and can't port us back to Rockton until he rests.
    * There are no dragon-sized rooms to rent for him to rest in [[Grebs|Grebs (City)]]. His tiefling form is *badly* wounded.
    * I use my remaining stored-spells and cast-spells and to cure Vilnius's tiefling-form wounds. I take up healing because the paladin of the group is licking his wounds at getting punted across the room when he tried to sneak the kingsblade during the fight. The laugh I get from that will keep me warm in my old age.
-
+ * Vilnius goes to the tavern, I commence looking the goblin king. I cursorily check for valuables and take 10 unknown magic rings from his fingers and a magic shield. 
+   * The shield has a command word. When I pick it up, my skin turns green. I hope the goblins in this city don't think I'm mocking them with greenface.
+   * The magic spear I leave and offer to Grez and Reggie.
+     * Oh, this is absolutely delightful. The spear was cursed and as soon as Grez picked it up, he shrunk down to the size of Rose: 3 inches tall
+     * Lilja picks up TinyGrez and puts him in a pouch with Rose.
+ * We exit the area before the defensive spells come back, leaving the spear there. The entire city seems to watch us and after a few moments, applause begins. We return to the inn where we've given a surprisingly welcome reception.
+ * At the inn, Lilja tells the innkeeper that tomorrow we'll want to do some shopping and asks if he could make recommendations. He says he'll arrange for shopkeepers to meet us at the inn in the morning.
+ * We ask for a private area and the innkeeper leads us to the bathhouse, where the roar will prevent us from being overheard outside
+   * I remind people we just stole several very powerful magic items in full view of the entire city. We need to be very careful while we're in the city, because we just because prime targets for thieves.
+ * At night, I suggest we take shifts and put TinyGrez on the doorknob so he'll fall off if someone tried to come in. My TinyGrez security idea was vetoed.
+* During my watch during the night, a see a big spider working its way towards Grez. I kill it with a dagger, but others come from a mouse hole in the wall.
+   * Some large spiders and many, many tiny spiders come out. One bites me and I'm paralyzed.
+* and i spend some time alseep. Wake up on the floor afterwards with Rose and TinyGrez missing, and a goblin named Stix in the room helping Vilnius tend to us.
+* Vilnius teleports himself back to Rockton, telling us to use the speaking stone once we've recovered Grez and Rose, and he will teleport us to Rockton.
 
 
 ### Session 13 (2022-Apr-02):
