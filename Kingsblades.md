@@ -12,7 +12,11 @@ According to rumor, it is known as the sword of death. Anything killed with this
 ## Goblin
 Intended to strike down tyrants, known as the sword of fear. The goblin kingsblade allows an accepted wielder to become completely undetectable. When they wish, they are undetectable by visual, auditory, scent, scrying, or any other methods. Even gods are unable to circumvent this ability.
 ### Appearance
-Looks like a standard +3 goblin scimitar, with a black steel blade. The hilt is ornate, with three goblin heads, one of which adorns the pommel.
+To the wielder, it looks like a standard +3 goblin scimitar, with a black steel blade. The hilt is ornate, with three goblin heads, one of which adorns the pommel. To anyone else, the sword is entirely invisible.
+### Abilities
+ * When drawn, the bearer is invisible and unable to be detected by magic.
+ * No senses can detect the bearer, though the absence of being sensed may allow one to infer location 
+   * for instance, touching the bearer reveals nothing, but a rock tossed at the wielder would drop from midair once it hits them and not pass through.
 ### Questions Three
  * Will you work for the good of all?
  * Will you attempt to destroy the enemies of the empire?
