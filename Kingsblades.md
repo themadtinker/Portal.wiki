@@ -11,6 +11,13 @@ According to rumor, it is known as the sword of death. Anything killed with this
 
 ## Goblin
 Intended to strike down tyrants, known as the sword of fear. The goblin kingsblade allows an accepted wielder to become completely undetectable. When they wish, they are undetectable by visual, auditory, scent, scrying, or any other methods. Even gods are unable to circumvent this ability.
+### Appearance
+Looks like a standard +3 goblin scimitar, with a black steel blade. The hilt is ornate, with three goblin heads, one of which adorns the pommel.
+### Questions Three
+ * Will you work for the good of all?
+ * Will you attempt to destroy the enemies of the empire?
+ * Will you put the good of the empire above all else?
+
 
 ## Orc
 Known as "Blade of Fury," it is always sharp, and can cleave limbs and other body parts easily. At will, the wielder can convert its appearance to any axe-style weapon, such as a battle axe, bardiche, single axe, etc. This is a +3 weapon.
