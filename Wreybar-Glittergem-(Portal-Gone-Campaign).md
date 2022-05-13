@@ -38,6 +38,7 @@
    * Some large spiders and many, many tiny spiders come out. One bites me and I'm paralyzed.
 * and i spend some time alseep. Wake up on the floor afterwards with Rose and TinyGrez missing, and a goblin named Stix in the room helping Vilnius tend to us.
 * Vilnius teleports himself back to Rockton, telling us to use the speaking stone once we've recovered Grez and Rose, and he will teleport us to Rockton.
+ * Vilnius provides Lilja with an emerald that he says will point to the person we want to find if we concentrate on them.
 
 
 ### Session 13 (2022-Apr-02):
