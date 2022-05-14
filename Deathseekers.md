@@ -1,4 +1,6 @@
 Deathseekers are a guild of adventurers. Individuals and organizations wanting to offer a bounty for tasks that would require adventurers to combat or investigate.
+## Fees
+Deathseekers require a 10% tithe of all monies you return with. 
 
 ## Structure
 Deathseekers require annual membership dues and each member is required to be in a group. Groups may have one active job from the bounty board at any given time. Jobs may be abandoned for other jobs at will by returning them to the bounty board unless otherwise noted.
