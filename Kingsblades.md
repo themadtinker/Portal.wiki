@@ -2,7 +2,8 @@ Powerful weapons often wielded by leaders. A kingsblade exists for each major ra
 
 ## Overview
 Kingsblades require special attunement to those who wield them. When initially taken, the blade with question the new owner to determine their fitness to wield it. One cannot lie in the response and must be "of good nature" to be accepted by the blade. Kingsblades tend to favor those who can wield them to their full effect.
-
+### Side-Effects
+If the bearer dies and is resurrected, they will acquire traits of the race for whom the blade is named. After 3 deaths and resurrections, the bearer will be wholly that race.
 ## Elf
 Known as "Leafcutter," grants haste to the wielder and gives 1 extra action per round.
 
