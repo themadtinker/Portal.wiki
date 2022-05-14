@@ -7,6 +7,12 @@
  * Lilja goes shopping for flasks, bells, and other miscellany. She may actually be a crow.
  * I purchase 5 item identification scrolls and replace the powder horn I detonated on the specter & Sneez when storming the Goblin king's throne.
  * Eventually, we decide to try to find Rose and Grez. I'm ambivalent. I'm happy to let Grez suffer the fate he chose, but Lilja is fairly insistent that we find Rose.
+ * Lilja and Sneez venture out into the Lolth side of the Grebs to find a spider goblin to kidnap and interrogate.
+ * Some time later, in the inn we receive a telepathic message from Sylvanis that tells us Lilja is dead and vaguely instructs us to locate her body. 
+   * I do kind of owe her for keeping me safe when the spiders paralyzed me
+ * Sylvanis guides us to a vague vicinity. We use our superior reasoning to infer Lilja's location and stuff her corpse in a bag of holding. 
+   * Then artillery from the war shelled the hell out of us. 
+ * TODO: 1:43:55
 
 ### Session 14 (2022-Apr-16): 
  * Lilja claims [[Goblin kingsblade|Kingsblades#Goblin]]. As she does, she vanishes.
