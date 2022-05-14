@@ -4,8 +4,11 @@
 ### Session 16 (2022-May-07): TODO
 
 ### Session 15 (2022-Apr-23): TODO
+ * Lilja goes shopping for flasks, bells, and other miscellany. She may actually be a crow.
+ * I purchase 5 item identification scrolls and replace the powder horn I detonated on the specter & Sneez when storming the Goblin king's throne.
+ * Eventually, we decide to try to find Rose and Grez. I'm ambivalent. I'm happy to let Grez suffer the fate he chose, but Lilja is fairly insistent that we find Rose.
 
-### Session 14 (2022-Apr-16): TODO
+### Session 14 (2022-Apr-16): 
  * Lilja claims [[Goblin kingsblade|Kingsblades#Goblin]]. As she does, she vanishes.
  * As Lilja acclimates to the sword, of particular interest to me is the scabbard. It seems to be the only thing that interferes with the blade's ability to be undetectable. 
  * Lilja said to remind her to get a new scabbard and she'll give me the ornate one for the jewels. I'm curious if it's *this* scabbard that disables the sword's abilities, or any scabbard. 
