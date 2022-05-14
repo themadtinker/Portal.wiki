@@ -1,5 +1,5 @@
 ### Quick Summary
-* Trying to rescue Grez and Rose from the final drow priestess. If they aren't accidentally stepped on in battle, we're to contact Vilnius for transport back.
+* Intermission
 
 ### Session 16 (2022-May-07): 
  * Time to kill the drow priestess. 6 spiders are around TinyGrez and Rose, with the drow priestess asleep on the bed. 
