@@ -12,7 +12,23 @@
  * No one else seems to be interested in the loot, so I snag just about everything from the priestess. Lots of nice magic items and potions!
    * Sneez takes a dagger (later found to be dagger of venom)
  * I use the speaking gem to tell Vilnius we are ready to return. A portal appears that takes us to [[Rockton|Rockton (City)]]. On the way out, TinyGrez blesses the altar, which cracks the altar. In the tunnels, we hear the sound of a woman's scream.
- * todo: 02:06:53
+ * We appear at the Temple of Mystra and follow Vilnius into his office.
+ * TinyGrez pathetically begs Vilnius to remove the curse to restore him to full size.
+ * Vilnius pays the remainder of our agreement. *Money!!*
+   * Still outstanding: 
+     * All questions for the next six months, no fees for entrance to temple
+     * Wizard training for me
+     * Answers any questsions about the job
+ * Vilnius says it will take him approximately two months to get ready.
+ * Time to go shopping and identifying
+ * While Grez is trying to weasel himself into a free weapons from Vilnius, I put my bag of holding on his desk and drag out Jenny's corpse.
+   * He opens a portal and takes her to be resurrected.
+   * When he returns, he admonishes me that I could've handled that better.
+   * I specifically ask if she is alive now, and Vilnius replies she will be soon.
+ * I renegotiate my fee on the trip to find the imperial spellbook. Vilnius agreed to transcribe all 1st level imperial spells into my spellbook (while keeping my share of the dragon's hoard).
+ * After leaving the temple, I go have the magic items identified. I sell the ornate elvish dueling pistols, and pay my tithe to the Deathseekers guild.
+ * Time to go shopping: enduring spellbook, hat of wizardry, gary's gem of magic detection, and wand of identify. 
+
 
 ### Session 15 (2022-Apr-23): 
  * Lilja goes shopping for flasks, bells, and other miscellany. She may actually be a crow.
