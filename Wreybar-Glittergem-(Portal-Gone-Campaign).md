@@ -3,7 +3,7 @@
 
 ### Session 16 (2022-May-07): TODO
 
-### Session 15 (2022-Apr-23): TODO
+### Session 15 (2022-Apr-23): 
  * Lilja goes shopping for flasks, bells, and other miscellany. She may actually be a crow.
  * I purchase 5 item identification scrolls and replace the powder horn I detonated on the specter & Sneez when storming the Goblin king's throne.
  * Eventually, we decide to try to find Rose and Grez. I'm ambivalent. I'm happy to let Grez suffer the fate he chose, but Lilja is fairly insistent that we find Rose.
