@@ -12,7 +12,11 @@
    * I do kind of owe her for keeping me safe when the spiders paralyzed me
  * Sylvanis guides us to a vague vicinity. We use our superior reasoning to infer Lilja's location and stuff her corpse in a bag of holding. 
    * Then artillery from the war shelled the hell out of us. 
- * TODO: 1:43:55
+ * We get back to the inn and try to get the sword out of Lilja's hand, so she can be targeted with spells.
+ * We finally get the sword out of her hand and find an extra goblin she was hanging on to. 
+ * As we discuss how to purchase a raise dead spell, she wakes up, ostensibly Sylvanis raised her
+   * I cast cure wounds to heal her.
+ * Lilja is a foot shorter and has a green tint to her.
 
 ### Session 14 (2022-Apr-16): 
  * Lilja claims [[Goblin kingsblade|Kingsblades#Goblin]]. As she does, she vanishes.
@@ -32,7 +36,7 @@
    * He doesn't seem to care to safeguard the kingsblade that he needs to get his treasure. Curious lack of greed...
  * Telepathically, Vilnius tells us he's used his spells up in the fight, and can't port us back to Rockton until he rests.
    * There are no dragon-sized rooms to rent for him to rest in [[Grebs|Grebs (City)]]. His tiefling form is *badly* wounded.
-   * I use my remaining stored-spells and cast-spells and to cure Vilnius's tiefling-form wounds. I take up healing because the paladin of the group is licking his wounds at getting punted across the room when he tried to sneak the kingsblade during the fight. The laugh I get from that will keep me warm in my old age.
+   * I use my remaining stored-spells and cast-spells and to cure Vilnius's tiefling-form wounds. I take up healing because the paladin of the group is licking his wounds at getting punted across the room when he tried to sneak the kingsblade during the fight. *The laugh I get from that will keep me warm in my old age.*
  * Vilnius goes to the tavern, I commence looking the goblin king. I cursorily check for valuables and take 10 unknown magic rings from his fingers and a magic shield. 
    * The shield has a command word. When I pick it up, my skin turns green. I hope the goblins in this city don't think I'm mocking them with greenface.
    * The magic spear I leave and offer to Grez and Reggie.
