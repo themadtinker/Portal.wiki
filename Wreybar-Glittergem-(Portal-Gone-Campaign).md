@@ -1,7 +1,18 @@
 ### Quick Summary
-* Trying to rescure Grez and Rose from the final drow priestess. If they aren't accidentally stepped on in battle, we're to contact Vilnius for transport back.
+* Trying to rescue Grez and Rose from the final drow priestess. If they aren't accidentally stepped on in battle, we're to contact Vilnius for transport back.
 
 ### Session 16 (2022-May-07): TODO
+ * Time to kill the drow priestess. 6 spiders are around TinyGrez and Rose, with the drow priestess asleep on the bed. 
+ * I take out 5 of the 6 spiders threatening TinyGrez and Rose. and everyone else pummels the sleeping priestess. 
+ * After our opening salvo, she releases the most potent fart you've ever smelled. It was so bad I couldn't even see. 
+ * On my way out the door, I cast cure wounds on Lilja and faerie fire in the room so everyone can see the drow, despite being hidden in the cloud.
+ * Everyone else pummels the priestess. Lilja, Rose, and Naica are knocked unconscious.
+ * After the fight, I heal Lilja, TinyGrez heals Naica and Rose.
+ * Lilja gives me a potion of healing, since I used my last spell on her.
+ * No one else seems to be interested in the loot, so I snag just about everything from the priestess. Lots of nice magic items and potions!
+   * Sneez takes a dagger (later found to be dagger of venom)
+ * I use the speaking gem to tell Vilnius we are ready to return. A portal appears that takes us to [[Rockton|Rockton (City)]]. On the way out, TinyGrez blesses the altar, which cracks the altar. In the tunnels, we hear the sound of a woman's scream.
+ * todo: 02:06:53
 
 ### Session 15 (2022-Apr-23): 
  * Lilja goes shopping for flasks, bells, and other miscellany. She may actually be a crow.
