@@ -17,6 +17,16 @@
  * As we discuss how to purchase a raise dead spell, she wakes up, ostensibly Sylvanis raised her
    * I cast cure wounds to heal her.
  * Lilja is a foot shorter and has a green tint to her.
+ * Sneez suggests we talk to the local government to see if they have captured llolth goblins we could question instead of venturing into a warzone.
+ * We speak to the local magisrate, who'd been asking the innkeeper to speak to us about eliminating the final drow priestess.
+ * We set up in the prison in an interrogation room to intimidate goblins by making the ones waiting thing we've killed the goblin we were questioning.
+ * During the interrogations, Stix summons disgusting, repulsive demons that are very effective at intimidating our victims.
+   * ...and he went to far. It's one thing to threaten torture to get information. But when he actually tortures them by cutting off their ears, I think this guy may not be as good as Vilnius thought.  
+ * One of the goblins tells us of a secret passage where they deposit victims for being sacrificed on the llolth altar. 
+ * After a brief rest, we go down that path.  In the altar room, Lilja dispatches two bugbear guards, but Sneez clumsily falls onto the altar and becomes trapped.
+   * The altar activates and a giant spider above it begins moving down. Its eyes begin glowing red, and if the fangs reach him, it will inject him with poison or acid. 
+  * Collectively we manage to break the manacles (and Sneez's bones) and free him.
+ * In the next room is the 3rd drow priestess, sleeping on a bed. On a web near her is TinyGrez and Rose, guarded by spiders.
 
 ### Session 14 (2022-Apr-16): 
  * Lilja claims [[Goblin kingsblade|Kingsblades#Goblin]]. As she does, she vanishes.
