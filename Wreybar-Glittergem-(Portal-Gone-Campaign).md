@@ -28,6 +28,7 @@
  * I renegotiate my fee on the trip to find the imperial spellbook. Vilnius agreed to transcribe all 1st level imperial spells into my spellbook (while keeping my share of the dragon's hoard).
  * After leaving the temple, I go have the magic items identified. I sell the ornate elvish dueling pistols, and pay my tithe to the Deathseekers guild.
  * Time to go shopping: enduring spellbook, hat of wizardry, gary's gem of magic detection, and wand of identify. 
+ * Mischief idea: decoy, cursed spellbooks
 
 
 ### Session 15 (2022-Apr-23): 
