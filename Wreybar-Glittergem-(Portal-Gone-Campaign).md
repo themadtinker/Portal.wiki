@@ -1,6 +1,39 @@
 ### Quick Summary
 * Intermission
 
+### Session 17 (2022-May-21):
+ * Learned the basics is wizardry
+   * Now have an owl familiar
+   * Got all of the 1st level spells from the spellbooks I've been collecting copied into my own and it's backup.
+   * Still hanging on to them since they have spells higher than level 1 (the drow priestess seems to have every necromantic spell from level 1 to 9)
+ * Researched the Necklace of the Spider Queen and learned the code word: Llollipop
+ * Learned about the Ring of the Goblin King. 
+   * In addition to mind-shielding, if I die, I can put my soul in it rather than pass on. 
+   * It contains a soul with whom I can communicate telepathically. The Goblin king has some interesting tales to tell, I'm sure.
+   * The ring itself is invisible, so none of my companions are aware it exists. 
+
+ * Purchased a magnifying glass that may be handy for starting fires the old-fashioned way
+ * Since my nifty new drow robes provide armor that can also be used with Mage Armor and Shield, I sold the half-plate I'd been wearing (that fell off the back of a wagon) to Beef, the magical weapons and armor dealer in Rockton.
+   * Also purchased some Gauntlets of Ogre Power.
+   * Grez has actually proven useful here. His rapport with Beef has provided us good prices for buying and selling, and introductions to other local favorable merchants.
+ * We go to a wizard's tower that Beef recommended so the others can have enchantments swapped around on their magic items.
+   * Purchased some fun wonderous items:
+     * Wand of Paralysis
+     * Pearl of Power
+     * Amulet of Proof Against Detection and Location (should pair well with the Goblin King's Ring)
+     * Eyes of the Eagle
+     * Grey Bag of Tricks
+     * Necklace of Adaptation
+     * Pot of Awakening (a mobile shrub for hiding in!)
+   * Also had some curses placed
+     * Primary spellbook: cursed at level 4(5, see below) to not be able to be opened without the code word : "Longtravels"
+     * Blank spellbooks (decoys for thieves, general merriement)
+       * Turns skin blue (level 3/5, see below) : "TinyGrez" 
+       * Changes gender (level 35, see below) : "FindTheAdamsApple"
+       * Beat themselves on the head with the spellbook (level 35, see below) : "Dyskinesia"
+       * Compulsion to eat cheese and gives lactose intolerance (level 35, see below), aka the Marcel : "Noqueso"
+ * TODO
+
 ### Session 16 (2022-May-07): 
  * Time to kill the drow priestess. 6 spiders are around TinyGrez and Rose, with the drow priestess asleep on the bed. 
  * I take out 5 of the 6 spiders threatening TinyGrez and Rose. and everyone else pummels the sleeping priestess. 
