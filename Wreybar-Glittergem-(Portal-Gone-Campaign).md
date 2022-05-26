@@ -15,9 +15,10 @@
  * Purchased a magnifying glass that may be handy for starting fires the old-fashioned way
  * Since my nifty new drow robes provide armor that can also be used with Mage Armor and Shield, I sold the half-plate I'd been wearing (that fell off the back of a wagon) to Beef, the magical weapons and armor dealer in Rockton.
    * Also purchased some Gauntlets of Ogre Power.
-   * Grez has actually proven useful here. His rapport with Beef has provided us good prices for buying and selling, and introductions to other local favorable merchants.
+   * Grez has actually proven useful here. I say "actually" because it's such a wild departure from the norm. His rapport with Beef has provided us good prices for buying and selling, and introductions to other local favorable merchants.
+ * Amongst our wheelin-and-dealin, I trade a heavy crossbow +2 and Gregor Longtravels' masterwork thieves tools to Lilja.
  * We go to a wizard's tower that Beef recommended so the others can have enchantments swapped around on their magic items.
-   * Purchased some fun wonderous items:
+   * Purchased some fun wondrous items:
      * Wand of Paralysis
      * Pearl of Power
      * Amulet of Proof Against Detection and Location (should pair well with the Goblin King's Ring)
@@ -26,13 +27,14 @@
      * Necklace of Adaptation
      * Pot of Awakening (a mobile shrub for hiding in!)
    * Also had some curses placed
-     * Primary spellbook: cursed at level 4(5, see below) to not be able to be opened without the code word : "Longtravels"
-     * Blank spellbooks (decoys for thieves, general merriement)
+     * Primary spell-book: cursed at level 4(5, see below) to not be able to be opened without the code word : "Longtravels"
+     * Blank spell-books (decoys for thieves, general merriment)
        * Turns skin blue (level 3/5, see below) : "TinyGrez" 
-       * Changes gender (level 35, see below) : "FindTheAdamsApple"
-       * Beat themselves on the head with the spellbook (level 35, see below) : "Dyskinesia"
-       * Compulsion to eat cheese and gives lactose intolerance (level 35, see below), aka the Marcel : "Noqueso"
- * TODO
+       * Changes gender (level 3/5, see below) : "FindTheAdamsApple"
+       * Beat themselves on the head with the spell-book (level 3/5, see below) : "Dyskinesia"
+       * Compulsion to eat cheese and gives lactose intolerance (level 3/5, see below), aka the Marcel : "Noqueso"
+ * Back at the Deathseeker guild hall, someone is buying drinks to celebrate a completed contract.
+   * TODO: 2:09:06
 
 ### Session 16 (2022-May-07): 
  * Time to kill the drow priestess. 6 spiders are around TinyGrez and Rose, with the drow priestess asleep on the bed. 
