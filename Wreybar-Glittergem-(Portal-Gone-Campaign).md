@@ -17,6 +17,8 @@
    * Also purchased some Gauntlets of Ogre Power.
    * Grez has actually proven useful here. I say "actually" because it's such a wild departure from the norm. His rapport with Beef has provided us good prices for buying and selling, and introductions to other local favorable merchants.
  * Amongst our wheelin-and-dealin, I trade a heavy crossbow +2 and Gregor Longtravels' masterwork thieves tools to Lilja.
+ * At a general goods store, Lilja buys a nice tent for us to use camping.
+   * Pretty sure I got suckered when buying 50 ft of silk rope.
  * We go to a wizard's tower that Beef recommended so the others can have enchantments swapped around on their magic items.
    * Purchased some fun wondrous items:
      * Wand of Paralysis
@@ -34,7 +36,7 @@
        * Beat themselves on the head with the spell-book (level 3/5, see below) : "Dyskinesia"
        * Compulsion to eat cheese and gives lactose intolerance (level 3/5, see below), aka the Marcel : "Noqueso"
  * Back at the Deathseeker guild hall, someone is buying drinks to celebrate a completed contract.
-   * TODO: 2:09:06
+   * TODO: 2:53:06
 
 ### Session 16 (2022-May-07): 
  * Time to kill the drow priestess. 6 spiders are around TinyGrez and Rose, with the drow priestess asleep on the bed. 
