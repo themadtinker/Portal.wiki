@@ -58,7 +58,10 @@
        * Talos will provide information on where the sword is within the temple and the location of the entrance in Rockton.
        * I have received a Bless spell from him that endures until the sword is stolen.
        * A breeze sweeps through and Talos vanishes.  I inform the others that I've been tasked to steal an item from Mask, and they have the option to accompany me, and that they stand to benefit from the item's abilities. I have not yet disclosed that the item is a longsword.
-    * To prepare, it would be a good idea to stock up on distractions. smoke bombs, noisemakers, etc.
+    * To prepare
+      * It would be a good idea to stock up on distractions. smoke bombs, noisemakers, etc.
+      * Also, we need intelligence about the temple of Mask. Since the Temple of Mystra will give us information for free as part of our deal to retrieve the Goblin kingsblade, I'll be exercising that option heavily.
+      * Don't forget to plan an exit strategy. Are there multiple exits, or does the exit take you back to where you entered from? Is this temple some form of transit nexus?
 
 ### Session 16 (2022-May-07): 
  * Time to kill the drow priestess. 6 spiders are around TinyGrez and Rose, with the drow priestess asleep on the bed. 
