@@ -23,6 +23,7 @@
    * We're initially treated suspiciously by the bullywug greeter until we mention that we were sent by Beef.
      * He appears to telepathically verify this with Beef.
      * He introduces himself as Azure the Magnificent (full of himself, but based on this tower, it might be justified).
+       * He has simulacruns, meaning he's a level 20 wizard, with likely multiple versions of himself. 
    * Purchased some fun wondrous items:
      * Wand of Paralysis
      * Pearl of Power
@@ -41,6 +42,7 @@
        * Beat themselves on the head with the spell-book (level 3/5, see below) : "Dyskinesia"
        * Compulsion to eat cheese and gives lactose intolerance (level 3/5, see below), aka the Marcel : "Noqueso"
     * He shows that the curses work by experimenting on a tiny human that the wizard has kept captive. According to the wizard, the test subject was another wizard who attempted to rob him. This is not a wizard to cross.
+   * Azure is a interesting paradox. He has ornate enchanted jewelry to activate an elevator to reach upper levels of the tower. But slobs around in a bath robe and keeps the magic items he sells is miscellaneous containers like pickle jars. He seems very friendly to us, but employs bullywugs and has no issues enslaving and torturing people that wrong him.
  * Back at the Deathseeker guild hall, someone is buying drinks to celebrate a completed contract.
    * TODO: 2:53:06
 
