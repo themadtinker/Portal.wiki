@@ -46,7 +46,19 @@
    * He tells us we are welcome back without Beef's recommendation and are friends of his house. 
      * As we leave, we're told his name is Armand. Is it Azure or Armand?
  * Back at the Deathseeker guild hall, someone is buying drinks to celebrate a completed contract.
-   * TODO: 2:53:06
+   * I overhear that to the west, near the coast, a group of adventurer's discovered the lair of a medusa. One guy there is the only survivor, all of his friends have been turned to stone.
+   * A large man with black wavy hair and lightning where his eyes should be sits down across from me. The others don't seem to see him.
+     * He identifies himself as Talos.
+     * One of the other gods in his pantheon has mocked him, and he wants me to retrieve an item from that god's temple.
+       * The god is Mask, god of thieves.
+       * The item is a longsword of power
+       * Hidden somewhere in his temple. There is only one temple in the world, and it's in a pocket dimension which has entrances in multiple cities.
+       * The sword has 3 abilities that can be used and cannot recharge. Once the sword is taken, Grez, Lilja, and myself are to use one of the abilities of each
+       * He tells me the curses the wizard placed on the spellbooks are augmented by him to level 5.
+       * Talos will provide information on where the sword is within the temple and the location of the entrance in Rockton.
+       * I have received a Bless spell from him that endures until the sword is stolen.
+       * A breeze sweeps through and Talos vanishes.  I inform the others that I've been tasked to steal an item from Mask, and they have the option to accompany me, and that they stand to benefit from the item's abilities. I have not yet disclosed that the item is a longsword.
+    * To prepare, it would be a good idea to stock up on distractions. smoke bombs, noisemakers, etc.
 
 ### Session 16 (2022-May-07): 
  * Time to kill the drow priestess. 6 spiders are around TinyGrez and Rose, with the drow priestess asleep on the bed. 
