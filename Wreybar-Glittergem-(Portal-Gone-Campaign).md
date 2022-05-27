@@ -20,6 +20,9 @@
  * At a general goods store, Lilja buys a nice tent for us to use camping.
    * Pretty sure I got suckered when buying 50 ft of silk rope.
  * We go to a wizard's tower that Beef recommended so the others can have enchantments swapped around on their magic items.
+   * We're initially treated suspiciously by the bullywug greeter until we mention that we were sent by Beef.
+     * He appears to telepathically verify this with Beef.
+     * He introduces himself as Azure the Magnificent (full of himself, but based on this tower, it might be justified).
    * Purchased some fun wondrous items:
      * Wand of Paralysis
      * Pearl of Power
@@ -28,6 +31,8 @@
      * Grey Bag of Tricks
      * Necklace of Adaptation
      * Pot of Awakening (a mobile shrub for hiding in!)
+   * He gives me a gem of targetting to affix to a pistol to improve aim. He says to try it and return it to him when I'm back in town and we can discuss a purchase of it if I like it.
+     * I should probably examine this closer. He seems forthright, but I have to wonder if this may have something enchanted on it to surveil what we're up to.
    * Also had some curses placed
      * Primary spell-book: cursed at level 4(5, see below) to not be able to be opened without the code word : "Longtravels"
      * Blank spell-books (decoys for thieves, general merriment)
@@ -35,6 +40,7 @@
        * Changes gender (level 3/5, see below) : "FindTheAdamsApple"
        * Beat themselves on the head with the spell-book (level 3/5, see below) : "Dyskinesia"
        * Compulsion to eat cheese and gives lactose intolerance (level 3/5, see below), aka the Marcel : "Noqueso"
+    * He shows that the curses work by experimenting on a tiny human that the wizard has kept captive. According to the wizard, the test subject was another wizard who attempted to rob him. This is not a wizard to cross.
  * Back at the Deathseeker guild hall, someone is buying drinks to celebrate a completed contract.
    * TODO: 2:53:06
 
