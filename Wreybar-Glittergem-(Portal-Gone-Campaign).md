@@ -43,6 +43,8 @@
        * Compulsion to eat cheese and gives lactose intolerance (level 3/5, see below), aka the Marcel : "Noqueso"
     * He shows that the curses work by experimenting on a tiny human that the wizard has kept captive. According to the wizard, the test subject was another wizard who attempted assault him. His mouth is a beak and arms are wings, so he can't cast spells. This is not a wizard to cross.
    * Azure is a interesting paradox. He has ornate enchanted jewelry to activate an elevator to reach upper levels of the tower. But slobs around in a bath robe and keeps the magic items he sells is miscellaneous containers like pickle jars. He seems very friendly to us, but employs bullywugs and has no issues enslaving and torturing people that wrong him.
+   * He tells us we are welcome back without Beef's recommendation and are friends of his house. 
+     * As we leave, we're told his name is Armand. Is it Azure or Armand?
  * Back at the Deathseeker guild hall, someone is buying drinks to celebrate a completed contract.
    * TODO: 2:53:06
 
