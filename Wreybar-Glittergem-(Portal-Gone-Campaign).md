@@ -22,7 +22,7 @@
  * We go to a wizard's tower that Beef recommended so the others can have enchantments swapped around on their magic items.
    * We're initially treated suspiciously by the bullywug greeter until we mention that we were sent by Beef.
      * He appears to telepathically verify this with Beef.
-     * He introduces himself as Azure the Magnificent (full of himself, but based on this tower, it might be justified).
+     * He introduces himself as Armand the Magnificent (full of himself, but based on this tower, it might be justified).
        * He has simulacruns, meaning he's a level 20 wizard, with likely multiple versions of himself. 
    * Purchased some fun wondrous items:
      * Wand of Paralysis
@@ -42,9 +42,8 @@
        * Beat themselves on the head with the spell-book (level 3/5, see below) : "Dyskinesia"
        * Compulsion to eat cheese and gives lactose intolerance (level 3/5, see below), aka the Marcel : "Noqueso"
     * He shows that the curses work by experimenting on a tiny human that the wizard has kept captive. According to the wizard, the test subject was another wizard who attempted assault him. His mouth is a beak and arms are wings, so he can't cast spells. This is not a wizard to cross.
-   * Azure is a interesting paradox. He has ornate enchanted jewelry to activate an elevator to reach upper levels of the tower. But slobs around in a bath robe and keeps the magic items he sells is miscellaneous containers like pickle jars. He seems very friendly to us, but employs bullywugs and has no issues enslaving and torturing people that wrong him.
+   * Armand is a interesting paradox. He has ornate enchanted jewelry to activate an elevator to reach upper levels of the tower. But slobs around in a bath robe and keeps the magic items he sells is miscellaneous containers like pickle jars. He seems very friendly to us, but employs bullywugs and has no issues enslaving and torturing people that wrong him.
    * He tells us we are welcome back without Beef's recommendation and are friends of his house. 
-     * As we leave, we're told his name is Armand. Is it Azure or Armand?
  * Back at the Deathseeker guild hall, someone is buying drinks to celebrate a completed contract.
    * I overhear that to the west, near the coast, a group of adventurer's discovered the lair of a medusa. One guy there is the only survivor, all of his friends have been turned to stone.
    * A large man with black wavy hair and lightning where his eyes should be sits down across from me. The others don't seem to see him.
