@@ -2,7 +2,8 @@
 * Intermission
 
 ### Session 18 (2022-June-11) & Session 19 (2022-June-25):
- * 
+ * test
+ * asdf
 ### Session 17 (2022-May-21):
  * Learned the basics is wizardry
    * Now have an owl familiar
