@@ -2,8 +2,50 @@
 * Intermission
 
 ### Session 18 (2022-June-11) & Session 19 (2022-June-25):
- * test
- * asdf
+ * Research on Temple of Mask:
+   * Temple is a series of rapidly changing mazes. Magical rats of unusual size patrol the hallways resetting traps triggered by hapless victims.
+   * Doors exist in multiple places. The doors lead to a single plane where the altar of Mask resides. When the maze shifts, the door leads to a different location.
+     * If we hadn't pissed off Mask, this might be used as a convenient means of locomotion, and would be an ideal way for a thief to escape to another city after commiting a major crime.
+   * I had the idea, since one of the rings from the goblin king had bless spells, was to bless the altar while there. Just to be sure, I prayed to Talos, who was strongly opposed to the idea, saying he didn't want to initiate a war with Mask. Which seems to me like a pretty chaotic thing, I'm not sure why a god of chaos wouldn't want more chaos. 
+   * I purchase 1 lb of glitter
+ * We snuck into the Temple of Mask
+   * I instruct the others that I was told not to initiate a war, so we should avoid lethal means of dispatching anyone in our way unless they attack us. If they try to kill us, we kill them right back.
+   * Trap 1: 'The Hallway of Variable Size: How to Ride Rats For Fun & Profit'
+     * As we travel down the hallway, we shrink more and more
+     * Sneez led us partway down, until he was petrified and turned to stone by a trap. 
+     * We continue on using Lilja's magic carpet, until we slam into a giant grey wall.
+       * It's one of the rats wandering the hall resetting traps. Since we're practically microscopic, we ride it to the end.
+   * Trap 2: 'The Only Way To Have A Friend is to Carry One'
+     * We come to an intersection. I can sense the direction we need to go, left, but trying to travel down the hallway results in getting teleported to the beginning.
+     * Lilja can travel without issue because of the Goblin kingsblade.
+     * We make many attempts, and varying levels of progress for different methods, but none successful. Rose and my owl were able to pass without issue.
+     * At some point in our pondering, a stone golem emerged from the opposite hallway, deadset on me. If it had a mind, it wasn't using it. By the time it got to me, we'd reduced it to rubble. It had some nice gems that I'll rework into something that can be sold.
+     * In one attempt, Rose cast fly on me, which didn't work for the trap, but now I have a permanent fly spell on me, which will be nice.
+     * Grez prayed to Grumsh and was told that one had to be carried across.
+     * I was small enough that Lilja could carry me across.
+     * Grez had the idea of getting into a bag of holding to be carried.
+     * The others went into a bag of holding to also be carried across by Lilja.
+     * I still wonder what Mask was thinking. If someone doesn't have a super-invisibility sword, how do they cross? It seems strange that a god of thieves would require someone bring friends so they could pray at his altar. What if they're an asshole and don't have friends? Do they just not get to visit the altar?
+   * Trap 3" 'The Only Reward of Virtue Is a Dirt Nap'
+      * At the end of the hall, exiting through the ceiling to nakatomi space, we come to the room with the altar. Rose and my owl scout the area. Rose uses the wand of secrets I loaned her to discover a pressure plate at the altar. I jump down into the room and examine the statue above the altar. 
+      * I can sense the sword near the base. A button on the toe opens a slot, at which point excitement begins.
+        * Four assassins emerge, three with the most godawful eyesight they've never seen. Despite having the jump on me, three of them aren't able to hit me.  That fourth one though, he knocked me out with one hit. 
+        * Not being awake for much of the fight, the others piled into the room at some point during my nap and engaged. Grez got me back on my feet.
+        * Rose cast sleep on one, which is a permanent spell until dispelled. 
+        * They tried to kill, so I tried right back. A few scorching rays finished off what the others had started on two of them.
+        * Result: Three assassins now dead, and one sleeping.
+        * As retribution, I take 1/3 of my glitter and give it to Rose, asking her to give the sleeping assassin a complete makeover with glitter. In his ears, on his eyelids, I want him to *shine*. She seems to enjoy that task.
+     * Inside the opening created by the switch on the toe, there appears to be a scimitar. 
+       * The Talos-sense tells me this is the sword, but Talos said it's a longsword.
+       * Grez puts his hand in the opening created by the switch on the toe. 
+       * A blade trap comes out and slices a big chunk out of Grez.
+       * As the blade recedes, Reggie uses a dagger to stop the blade.
+       * Grez tries to grasp the sword, but can't.
+       * I try to grasp the sword and it shimmers and turns into a longsword.
+      * After everyone else is out of the room, I toss the rest of the glitter in the room and use the gust spell to disperse it throughout the altar room.
+      * Traps don't seem to trigger or affect us while going toward the exit.  We return to Rockton (luckily the door hadn't moved to a different city).
+      * Upon identification, the longsword is a Lucky Longsword with three wish spells, which I was instructed to share with Grez and Lilja before beginning this boondoggle. How to use a wish will take some careful consideration.
+
 ### Session 17 (2022-May-21):
  * Learned the basics is wizardry
    * Now have an owl familiar
