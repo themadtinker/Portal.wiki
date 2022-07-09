@@ -1,5 +1,5 @@
 ### Quick Summary
-* Intermission
+* We just returned from robbing the Temple of Mask, during our hiatus while waiting for Vilnius to prepare for the trek to Longfang Mountain.
 
 ### Session 18 (2022-June-11) & Session 19 (2022-June-25):
  * Research on Temple of Mask:
