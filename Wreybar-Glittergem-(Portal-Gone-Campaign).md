@@ -13,7 +13,7 @@
  * A black man is standing in the room. We don't know when or how he entered. He was just there.  
    * He calls himself Ebon, which seems far-fetched to claim to be an famous greatwyrm that hasn't been seen in centuries.
    * I can't not ask questions, so that results in him using a geas on all of us to prevent us from telling anyone who or what is in this mountain, and that he's still alive
-     * Fortunately, my magic ring of mind shielding prevented the geas from working.
+     * Fortunately, my magic ring of mind shielding prevented the geas from working on me.
      * Unfortunately, Ebon was aware of that and threatened to destroy me and the town I was in if I ever revealed that information.
      * Possible outcomes:
        * Go straight the deathseeker's guild and put out a job for the mountain to encourage an unending supply of adventurers to annoy him.
@@ -43,6 +43,7 @@
       * I'll have to downplay the heals we've traded though.
    * All of our non-magical items have been dissolved by the acid. I'll have to inventory everything.
      * Most importantly, I still have my tiger. It may take some time for it to repair itself, but it's still here.
+   * It's a shame that no one else can tell anyone about what happened. If I tell anyone, I'll just be the crazy gnome with crackpot theories. Especially when the people that went with me will be forced to deny it.
 
 
 ### Session 20 (2022-Aug-06):
