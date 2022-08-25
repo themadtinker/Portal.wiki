@@ -1,5 +1,117 @@
 ### Quick Summary
-* We just returned from robbing the Temple of Mask, during our hiatus while waiting for Vilnius to prepare for the trek to Longfang Mountain.
+ * We fought one of the most powerful creatures in the land, and after the dust settled, we're all still walking (or flying). Shame we can't tell anyone about it.
+
+### Session 21 (2022-Aug-20):
+ * During the night, Talos talks to me in a dream.
+    * Talos tells me a mortal is attempting to ascend to godhood and claim the undead portfolio. 
+    * If I learn any information about it, I'm to inform him and help this ascention happen.
+    * Talos has no details. He doesn't know why he knows, where it might be, nothing. "Something bad is happening somewhere. Find it!"  
+      * You'd think gods would be above the petty power plays. 
+ * More looting
+   * Vilnius discards a robe. I snatch it. It's a robe of the arch mage, but for Neutral personalities only. Maybe I need to mug an old lady or bulldoze an orphanage.
+   * I found a sentient, mechanical, drivable tiger!
+ * A black man is standing in the room. We don't know when or how he entered. He was just there.  
+   * He calls himself Ebon, which seems far-fetched to claim to be an famous greatwyrm that hasn't been seen in centuries.
+   * I can't not ask questions, so that results in him using a geas on all of us to prevent us from telling anyone who or what is in this mountain, and that he's still alive
+     * Fortunately, my magic ring of mind shielding prevented the geas from working.
+     * Unfortunately, Ebon was aware of that and threatened to destroy me and the town I was in if I ever revealed that information.
+     * Possible outcomes:
+       * Go straight the deathseeker's guild and put out a job for the mountain to encourage an unending supply of adventurers to annoy him.
+       * Write a will that discloses that information upon my death. 
+       * Travel to Orcholme, or some other city I want to see leveled, and post the deathseeker job there. And have a teleport spell ready.
+   * Ebon graciously tells us we can keep what we've taken, but to depart immediately.
+   * Ebon not-so-graciously levels some insults at Vilnius, at which he bristles.
+   * I ask Vilnius what he wants to do, since we haven't found the item he'd come for.
+   * Vilnius' hands begin to glow as he gets ready to fight.
+     * Everyone else is ready to run like hell.  Everyone but me. That's right, this fiery little gnome is has more bravery than the big bad orc.
+   * I ready myself to engage, and the others find their courage. 
+     * You can practically hear every god followed by people in the room exclaim simultaneously, "are you fucking nuts?!"
+   * I manage to make a glancing blow and escape one attack. But the breath weapon. Oh, the acid. It burns us. It burns!
+   * ...and the next thing I know, we're all outside the mountain where we entered, except Rose and Vilnius.
+   * A short while later, Rose emerges with a friend, a pseudodragon.
+     * After a bit of confusion, Rose tells us that the pseudodragon is Vilnius. The dragon used an imperial polymorph spell.  Which really does kind of seem poetic. 
+     * Since pseudodragons can't speak, he'll have a hard time telling anyone about his condition in hopes of repair.
+     * We discuss what to do with him. The others are, to a degree that cannot be overstated, pissed off.
+     * Grez suggests we just kill him, at which point the pseudodragon flies off into the woods. 
+       * It occurs to me I still have the speaking stone linked to him. I'm not sure if it would still function. Might be worth trying a time or two, though.
+       * I recall Vilnius wanted us to poison a fellow priest of Mystra as payment for something. A poison to turn his skill blue, I think, due to a feud of some kind. When we return to Rockton, paying the high-elf priest that studies the Underdark a visit might be worth our while. 
+         * A detect good/evil spell might be needed before we discuss. Vilnius will likely return to his home, but he definitely needs some time to think about his actions. I have a feeling someone he has a mild feud with might provide the delicate balance between lesson and torture that justice demands.  
+   * I fear my time of offering sage advice to the group may be gone. I'll have to remind them how they've almost gotten me killed in the past.
+      * actually, both at the same time. When Grez jumped into a gaggle of goblins, and moments later when Lilja rescued him and got Jenny killed.
+      * I'll have to downplay the heals we've traded though.
+
+
+### Session 20 (2022-Aug-06):
+ * We can still hear the sounds of a battle being fought further into the cavern. 
+ * Lilja sends Rose to investigate again. She reports back that a group of Erinyes were getting ready to attack another group of people.
+ * I suggest we might could use the fadefish, if Lilja has any left.
+   * She gives us each 12. It lasts 24 hrs, and is greater invisibility, so we can attack without being revealed.
+ * We come across the two tieflings and human, fighting eight erinyes.
+ * At the bottom, we find piles of platinum and gold ores, along with barrels of gems, that haven't been processed. And many dwarven skeletons.
+   * We note the location, but since time is pressing, we move on to try to find the hoard.
+ * There are multiple passageways to other areas. Lilja and I send Rose and my owl to investigate them.
+   * My owl doesn't return from one.  We go there to investigate.
+ * About 500ft down the tunnel, it appears to open into a wide, lit chamber. The chamber is 200ft tall and 500 ft wide, lit by floating, glowy balls of light. At the entrance, I can see a few feathers left of my owl.
+   * I use the homonculous servant to have it enter the room. It reaces the threshold, there's a blue flash and the homonculous is dead.
+   * Grez has the bright idea that Lilja could teleport us across the barrier.
+ * In the room is a 50ft pile of treaure. A substantial amount, but suspiciously small given the size of the room.
+   * Vilnius discards a book saying it's trash. I pocket it, a Tome of Clear Thought (permanent +2 INT after use).
+   * Lilja spots a giant transportation circle on the ceiling, with the destination runes scratched off, so we can't tell where it goes.
+   * Appears to be 30ft wide, 200ft in the air.
+ * Something rises from the piles of treasure.
+   * Insectile, smooth and bulbous, like gleaming jewels, wearing robes. 
+   * 5 arms, with halos of thorns held up by antlers.
+   * They attack and I drop almost immediately.
+     * Grez gets my back on my feet (barely).
+   * Creature is called a Danglegoth(sp?). Also known as a Tear-Licker. Feeds on the fear of other creatures. Fiends that are summoned to guard unholy sites.
+     * and no resistance to fire
+     * They suffer critical failures repeatedly on their fear ability, and it cost them dearly.
+ * More looting
+   * Lilja finds a +3 longbow of force and a quiver full of +1 arrows of dragonslaying (20). 
+   * I find a spellbook with a cover of a creature with a shocked look on it's face. 
+     * It's a magical spellbook of lvl 20 necromancer wizard. 
+     * It's cursed, but I can't tell how. But it looks bad.
+   * Vilnius finds and pockets a short sword of mage slaying.
+   * Grez finds a box with a glowing stone. I identify it as an ioun stone. Grez uses it and discovers that it is an ioun stone of wisdom.
+   * I search again and find a +2 sling.
+   * Lilja finds a wand of fireballs (lvl 5, 10d6, 7 charges) usable by non-magic users. Given to Rose...that's not a recipe for disaster. 
+   * Grez finds a cube of force.
+   * Grez offers the wisdom ioun stone to us, I take it.
+   * I suggest we need to go through the portal on the ceiling, and suggest this is why flight was needed when Gregor Longtravels wrote the diary. (bonus xp!)
+   * We elect to rest here in the cave since we're all invisible, and explore the portal afterwards.
+
+### Session 19 (2022-Jul-30):
+ * Wish spells:
+   * Wreybar: Additional attuned item slot
+   * I mentally commune with the goblin king ring, who suggests that if he was holding the goblin kingsblade, he'd wish for a teleport ability to be able to stab and get away quickly.
+     * I suggest this to Lilja without letting on that I'm in communication with the goblin king and pass the suggestion off as my own.
+     * She wishes for an ring of teleportation, 3 times per day.
+   * Grez: Adds a 3/day haste spell to his axe.
+ * While we're in the mess hall/tavern of the Deathseeker guild, an acolyte of the temple of Mystra comes and hands us a note. Once we open the note, writing appears telling us that complications have arisen and we need to meet - Vilnius.
+ * We go to the temple to see Mystra, he brusquely tells us to sit.
+   * He's learned that 2 tieflings and a human woman questioned him, and he believes they are also searching for the same treasure.
+   * They used a subtlety metamagic zone of truth spell to compel him to answer correctly. 
+  * Vilnius teleports us to cave entrance at Longfang Mountain.
+    * Grez points out there is a "guard" at the cavern entrance. He tells us we are trespassing on Sunflare's lands.  
+    * The guard makes sure to note that *he* will not stop us, but others, including Sunflare, may.
+    * Vilnius and I go to treat with Sunflare for permission, since we are both able to resist being compelled to speak the truth (when he knows its coming).
+      * I come up with the brilliant idea of telling Sunflare that we're tracking a black dragon, and want to examine it's hoard to see if there are any clues on where it's gone. 
+    * Sunflare tells us others have come by, suggesting it's the tieflings and human, but is fairly tight-lipped on any actually useful information. But did let slip that she'd seen more dragons today than she'd seen in years.  And she didn't know Vilnius was a dragon, so we can assume that one or more of the other crew is a dragon. When asked directly if one of them was a dragon, her response was "that is not my story to tell." When I suggested that she feared them, she claimed not to, but did not want to cross their employer.
+  * We enter the the cave.
+    * We come to some dwarven ruins, what looks to be a large mining facility.
+    * Lilja is giving up lip for asking her to track. Rangers!
+    * After traveling for a while, we begin to hear the echoing sounds of an explosion. Naturally we go towards them.
+    * We come to a bridge, where Reggie finds an arrow with a steel arrowhead, red shaft, and black feathers. The tip is poisoned with a sticky substance.
+    * As we're examining the arrow, we hear a louder explosion from the crevasse below.
+      * Lilja sends Rose to reconnoiter.
+      * Reports greasy spots at what looked to be a great battle.
+  * We use the carpet to travel down the crevasse
+    * We see gear and greasy spots, which appears to be the result of dead demons or devils.
+    * We're ambushed by an Erinye. It bobs, it weaves, it hits like a troll, but it still falls down when Reggies hits it. And I miss at every opportunity, except for one mind sliver cantrip.  And a face full of lightning from one of the rings I took from the goblin king.
+      * After it dies, I nab a bottle of the poison, Lilja gets the magic rope 
+      * Infernal plate armor w/ horned hat. I take it for selling in town.
+      * Infernal longsword that deals poison damage (in addition to physical hit). Given to Reggie
+      * Infernal longbow, also deals 3d8 poison damage, and victim must make saving throw or be poisoned. Poisoned status can only be removed by spell and gives victim disadvantage. Given to Lilja.
 
 ### Session 18 (2022-June-11) & Session 19 (2022-June-25):
  * Research on Temple of Mask:
