@@ -26,7 +26,9 @@
      * Everyone else is ready to run like hell.  Everyone but me. That's right, this fiery little gnome is has more bravery than the big bad orc.
    * I ready myself to engage, and the others find their courage. 
      * You can practically hear every god followed by people in the room exclaim simultaneously, "are you fucking nuts?!"
-   * I manage to make a glancing blow and escape one attack. But the breath weapon. Oh, the acid. It burns us. It burns!
+   * I manage to make a few attacks. The human form of Ebon does not react in any way. 
+   * We eventually destroy it. Then he transforms into a giant black dragon. 
+     * The breath weapon. Oh, the acid. It burns us. It burns!
    * ...and the next thing I know, we're all outside the mountain where we entered, except Rose and Vilnius.
    * A short while later, Rose emerges with a friend, a pseudodragon.
      * After a bit of confusion, Rose tells us that the pseudodragon is Vilnius. The dragon used an imperial polymorph spell.  Which really does kind of seem poetic. 
@@ -39,6 +41,8 @@
    * I fear my time of offering sage advice to the group may be gone. I'll have to remind them how they've almost gotten me killed in the past.
       * actually, both at the same time. When Grez jumped into a gaggle of goblins, and moments later when Lilja rescued him and got Jenny killed.
       * I'll have to downplay the heals we've traded though.
+   * All of our non-magical items have been dissolved by the acid. I'll have to inventory everything.
+     * Most importantly, I still have my tiger. It may take some time for it to repair itself, but it's still here.
 
 
 ### Session 20 (2022-Aug-06):
