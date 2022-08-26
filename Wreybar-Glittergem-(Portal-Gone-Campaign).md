@@ -9,7 +9,22 @@
       * You'd think gods would be above the petty power plays. 
  * More looting
    * Vilnius discards a robe. I snatch it. It's a robe of the arch mage, but for Neutral personalities only. Maybe I need to mug an old lady or bulldoze an orphanage.
-   * I found a sentient, mechanical, drivable tiger!
+   * Grez uncovers an ornate wooden box. Inside are 3 potions. Rather than ask Vilnius or I do identify them, he prays to his god for a miracle to learn what they are.
+     * Three potions of supreme healing
+   * I found a sentient, mechanical, drivable tiger! 
+     * medium sized creature, made of dull gray metal. 
+     * two blue gems in it's eyes
+     * pressing a switch on the back causes the back of the tiger, revealing a seat and controls
+     * once inside, the keyword is on the dash, the gnomish word for 'activate'
+     * when i speak the keyword, the hatch closes and the tiger speaks, wanting to know what happened to the previous owner
+     * after learning the tiger was last activated 1,600 years ago, he accepts me as his new operator.
+     * I'm able to communicate with it telepathically and know what the controls do.
+      * A stick on the right controls the +3 heavy crossbow that fires from its mouth.
+        * It has a canister of infinite ammo
+      * Spider climb
+      * 30 ft leap
+      * 50 ft movement / round
+      * Can also submerge
  * A black man is standing in the room. We don't know when or how he entered. He was just there.  
    * He calls himself Ebon, which seems far-fetched to claim to be an famous greatwyrm that hasn't been seen in centuries.
    * I can't not ask questions, so that results in him using a geas on all of us to prevent us from telling anyone who or what is in this mountain, and that he's still alive
