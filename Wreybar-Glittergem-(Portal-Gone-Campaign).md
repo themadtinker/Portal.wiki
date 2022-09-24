@@ -1,6 +1,172 @@
 ### Quick Summary
  * We fought one of the most powerful creatures in the land, and after the dust settled, we're all still walking (or flying). Shame we can't tell anyone about it.
 
+### Session 22 (2022-Sep-03):
+ * Using Lilja's ring of teleportation, we return to Rockton
+ * Lilja and I go to the temple of Mystra
+   * I inquire about locating the high-elf priest that studies the underdark.
+   * The lobby attendant wants to make us pay for entrance. I adamantly refuse to pay to provide them with information. 
+     * Once I mention its regarding revenge against Vilnius, his tune changes.
+   * We're escorted to the high-elf priest. 
+     * Initially he gives false sincerity about Vilnius' wellbeing.
+     * I tell him that at one point, Vilnius had asked us to poison him with a potion that would turn his skin blue, which we declined.
+     * Since it's clear the two of them have some manner of feuding going, but not outright hostility, I tell him that through a series of poor choices, Vilnius needs some justice dispensed, and that he seems adequate for dispensing punishment, but not outright killing.
+     * I inform the priest that Vilnius has become a gold pseudodragon through an imperial polymorph spell. When one of my companions (not present) suggested just killing Vilnius, he fled into the woods. We suspect Vilnius will return to the temple of Mystra in an attempt to find someone to dispel his condition.
+     * My only price for this information is this: If Vilnius ever returns to his original form, I require a letter describing his travails as a pseudodragon.
+       * As we take our leave, we overhear the priest speaking to his assistant: "Charles, get me a medium sized bird cage, I have use for it."
+* I return to the deathseeker guild to inventory my gains and losses.
+* Grez went to see the wizard, which I will visit later to return his targetting gem. 
+  * Grez is really pushing to visit Driftwood to put more enchantments on his axe, since the wizard here has no more wish spells, and using other methods presents significant risk.
+    * I'm pushing hard to wait until we get our wounds licked and inventories straighted out here, since trips like that tend to get us sidetracked, and I'm certain our return would be delayed.
+* I go around shopping to replace the mundane items I lost like waterskins, torches, etc.
+* It might be a longshot, but at some point, I need to try using the speaking stone Vilnius gave us to tell him the temple of Mystra is expecting him. I'm not sure if it will work, but it's worth a shot.
+* Grez visits the temple of Grez to get Sneez resurrected. He had to pull rank on the priest to get it done. 
+* After we pay our tithe to the Deathseeker guild, we are given a notice from the Crown.
+* The offer provides a title and land, for a town, tower, surrounding resource sites. Cost: 50,000gp
+  * For larger fees, more resources are provided (more people, guards, etc) and higher rank.
+  *  50k: Knight
+    * As part of the land grant, these permanent staff are hired. We must provide food, shelter, etc:
+      * Wizard, lvl 3 (veteran status)
+      * Cleric, lvl 3 (veteran status)
+      * Ranger (if appropriate to the location), lvl 3 (veteran status)
+  * 100k: Baronet
+    * More land
+    * Includes more skilled people:
+      * Craftsmen
+  * 150k: Baron
+    * More support from city of Rockton
+    * All craftsmen required for building & maintaining town
+    * Skilled workmen for land resources (lumber camps, mining, etc)
+    * Deathseeker's guild group
+* Reggie kindly agrees to defray costs for the rest of us.
+* Rose will purchase a title with us as well.
+* Shortlist for gods of our town:
+  * Tyr (Grez is very insistent on this. Maybe this would be a good way to drive a wedge in he and Grumsh)
+    * Lilja votes for Tyr as well
+    * Reggie wants him as well
+    * I will go along with it, but I think some variety in gods would be better.
+  * Helm
+* We (Rose, Lilja, Grez, and myself) elect to buy at the Knight title (Reggie pays half of the cost for Grez and I)
+* We go to the boat to travel to the castle and present our writ.
+* Once we arrive, we are taken into the castle and escorted to the office of the chancellor.
+* We are taken to a racist yuan-ti who gives us an overview of the various lands we can choose from and takes our fee.
+  * Lot 15
+    * Recently failed.  This was the group of halflings we encountered on our way to the city of Grebs.
+    * Heavily forested.
+    * Repeated goblin invasions, though that may not be an issue for us since goblins think highly of us since we robbed their dead king.
+    * Fairly defensible
+    * Access to rare creatures
+    * Historical notes indicate a prosperous mine of some kind.
+  * Lot 02
+    * To the north in the plains, near the great forest. 
+    * Orc lands to the north of it
+    * Access to cattle and other herd animals
+    * Potential for logging
+    * Ruined city within the land grant (ruined during the great war)
+    * Adjacent to this holding is a land claimed by a green dragon. Her notes say the dragon is "quite reasonable"
+    * Adjacent, opposite the dragon, is a functioning land grant with a working tower
+  * Lot 03
+    * Between previous two land grants 
+    * Skull river flows through the middle
+    * Large lake 
+    * Logging
+    * "Peculiar wildlife" that would be of value in the city
+      * Fey creatures, sightings of unicorns and pegasi
+      * Potentially a portal to the feywild via a Fey oak.
+      * Grez very opposed to a town with a fey portal
+  * Lot 04 (visit shortlist)
+    * Along the coastline
+    * has a harbor at the base of a cliff. 
+      * Harbor is still clear
+      * No other harbor between Driftwood and Rockton. 
+      * Sheer wall of 150 ft high, would need to build city atop the cliff. 
+      * A tunnel exists from the harbor to the top of the cliff
+      * Warehouses built into the side of the cliff
+    * Old city atop cliff
+      * tunnels that ramp down to the bottom of the cliff
+      * One shaft that goes straight down, would be useful for freight elevator
+    * Ruins of a tower
+    * Logging available 
+    * "Interesting" unfriendly wildlife off the coast
+      * Would need some form of coastal defense for ships
+    * Defensive structures built into the cliff
+    * Chain that was used to keep ships out may still exist
+    * One corner of plat has ancient tomb
+  * Lot 05 (visit shortlist)
+    * Further south along the coast. Ruined city on cliffs 200 ft above sea
+    * Old airship tower in town
+    * City sits on intersection of 3 ley lines (airships must travel along ley lines)
+      * One goes inland to Rockton,
+      * Second goes to the continent of Ost
+      * Third goes to continent of Nord
+    * Potential for trading center using airships,
+    * No easy access to sea, despite being on the coast
+    * Forest is less dense than other
+    * Plains and pastureland is plentiful
+    * Ruined tower at south end of plat. Notes say it was home to a great magician
+      * Yuanti's cousin is at an archeological dig at the tower now. Dig led by famed archeologist Archibald Pelligo, who is based in Rockton.
+  * Lot 06
+    * An island off the south coast of Rockton
+    * Former home of the assassin who may have killed the emperor, "Silent Death Monkey"
+    * Includes fortification and automatons
+    * Sits on two ley lines
+    * Extensive underground works
+    * Has been looted by rock gnomes, but some secret compartments may remain
+    * Extremely aggressive and hostile surface environment
+      * Behemoths and basilisks
+      * Basilisks could be farmed for 'parts' to sell
+    * Seems like a huge undertaking to secure this area for a town
+  * Lot 07
+    * Near dragon's tooth mountain
+    * Former dwarvish mine, city in ruins
+    * Minerals
+    * Forestry
+    * Unique creatures
+    * Duke of region is Sunflare
+  * Lot 08
+    * Marsh
+    * Near city of Lakeside
+      * Ruler of Lakeside is "unpredictable" and "capricious"
+    * Has ingredients for spells there
+    * Large unique beasts, some can be tamed, such as giant crocodiles, ebon lizards, and moarbouners(sp?)
+    * Minor logging potential
+    * Limited area for construction of a tower or city wall
+  * Lot 09 (3:24:25)
+    * Lake Caverns of the Forest
+    * Small series of large hills, covered by forest
+    * Caverns go deep into the earth
+    * Large potential for ores & rare stones
+    * Ancient dam that was destroyed. 
+    * Current inhabitants are hill and stone giants
+  * Lot 10
+    * Mostly forested
+    * Clearing in the middle with herd animals
+    * Agriculture zone
+    * Ruins of a small walled city
+    * Ruins of structures to keep creatures
+    * Notes say unique flying creatures live in the area
+  * Lot 11 (visit shortlist)
+    * In the great forest, tallest of trees
+    * Nexus of 4 ley lines
+    * Firbolg protect land, friendly with Rockton
+    * Many fey oaks in the middle
+    * Logging, provided firbolg aren't angered
+    * Potential for mining "blackrock" (coal?) and gems
+    * Ancient crevasse, that no living person has seen the bottom 
+    * Ruins of a small town on the edge of the crevasse
+  * Lot 12
+    * Inhabited by wood elves
+    * Friendly with Rockton
+      * Ranger General "Pine" came from this community and relied on them for rangers
+    * Forest for logging
+    * Well managed wildlife, taming, warnings and defense from animals
+    * Rangers do not permit the creatures to be captured and sold
+    * Tree city of wood elves already exists
+  * Lot 13
+    * Goblin community that are "quite wild"
+    * Serve Rockton and Grum (leader of Rockton)
+    * ....abrupt end.....DM power loss
+    
 ### Session 21 (2022-Aug-20):
  * During the night, Talos talks to me in a dream.
     * Talos tells me a mortal is attempting to ascend to godhood and claim the undead portfolio. 
