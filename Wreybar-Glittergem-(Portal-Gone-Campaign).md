@@ -1,5 +1,5 @@
 ### Quick Summary
- * We fought one of the most powerful creatures in the land, and after the dust settled, we're all still walking (or flying). Shame we can't tell anyone about it.
+ * Reviewing land grants for our future town
 
 ### Session 22 (2022-Sep-03):
  * Using Lilja's ring of teleportation, we return to Rockton
