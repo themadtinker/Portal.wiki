@@ -1,6 +1,13 @@
 ### Quick Summary
  * Reviewing land grants for our future town
 
+### Session 23 (2022-Oct-15)
+* Lots to visit:
+  * Lot 4
+  * Lot 5
+  * Lot 9
+  * Lot 14
+
 ### Session 22 (2022-Sep-03):
  * Using Lilja's ring of teleportation, we return to Rockton
  * Lilja and I go to the temple of Mystra
@@ -20,7 +27,7 @@
     * I'm pushing hard to wait until we get our wounds licked and inventories straighted out here, since trips like that tend to get us sidetracked, and I'm certain our return would be delayed.
 * I go around shopping to replace the mundane items I lost like waterskins, torches, etc.
 * It might be a longshot, but at some point, I need to try using the speaking stone Vilnius gave us to tell him the temple of Mystra is expecting him. I'm not sure if it will work, but it's worth a shot.
-* Grez visits the temple of Grez to get Sneez resurrected. He had to pull rank on the priest to get it done. 
+* Grez visits the temple of Grumsh to get Sneez resurrected. He had to pull rank on the priest to get it done. 
 * After we pay our tithe to the Deathseeker guild, we are given a notice from the Crown.
 * The offer provides a title and land, for a town, tower, surrounding resource sites. Cost: 50,000gp
   * For larger fees, more resources are provided (more people, guards, etc) and higher rank.
