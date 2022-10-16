@@ -165,7 +165,14 @@
   * Lot 13
     * Goblin community that are "quite wild"
     * Serve Rockton and Grum (leader of Rockton)
-    * ....abrupt end.....DM power loss
+    * Can build black powder
+    * Has active goblin mine for black iron (deals more damage to fey creatures)
+  * Lot 14
+    * Was an ancient ruin before the empire fell
+    * Giant obeslisk with ruined stone buildings all around it
+    * 4 ley lines intersect
+    * No sentient creatures found in survey. Very suspicious
+
     
 ### Session 21 (2022-Aug-20):
  * During the night, Talos talks to me in a dream.
