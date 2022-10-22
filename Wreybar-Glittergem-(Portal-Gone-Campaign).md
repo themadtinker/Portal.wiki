@@ -2,11 +2,23 @@
  * Reviewing land grants for our future town
 
 ### Session 23 (2022-Oct-15)
-* Lots to visit:
+* We visited a shortlist of lots:
+  * Lilja explicity said she had no preference so that when things go south, she can remind us that it wasn't her choice.
   * Lot 4
+    * Not bad. The ley line intersections are narrow, would make an airship tower difficult to manage. Biggest issue is the local gnoll population that's taken over.
   * Lot 5
+    * Excellent guts. Ley lines are plenty wide for airship traffic. The city buildings and walls are still standing, infused with magic. The major issues to make it livable are to re-erect the airship tower, replace city gates, and roofs for all of the buildings. 
+    * Ley lines lead toward Ost (50 ft), Rockton (40 ft), and potentially Driftwood (30 ft).
+    * City buildings and walls were likely due to the emperor's mage, whose flying tower of obsidian lies shattered on the northern coast. An archeologist tells tales of magical octopuses rising from the ocean below and attacking after he'd sent a part into the tower's wreckage to inspect the roof. We'd need to try to pacify the ocean population.
   * Lot 9
+    * Didn't seem that great to me, but I must concede an army of hill and stone giants would be appealing. They just didn't grasp the concept of a symbiotic relationship.
+   * Watching Grez try to explain ratios and math to hill and stone giants was *deeply* amusing.
   * Lot 14
+    * Seems to be ..infused?.. by an old god that blankets the area with peace. Ley line intersections here are wide enough for airship traffic, and a giant ziggurat is centered there. Docks for ship traffic. Ley lines lead to Afar (60 ft), Rockton (20 ft), Orcholme (20 ft), and Stoneforge (20 ft)
+    * A temple to Grez's god may pose a problem for him.  Orcholme attacking is unlikely for some time, but defense would be something to prioritize.
+ * I like Lot 5 and Lot 14. The ease of rebuilding #5 is tempting. But a god that drives evil away in #14 is equally tempting.
+   * Lilja suggests we spend 24 hrs in each location, like some kind of haunted house.
+   * We decide to return to Rockton to research each location's history, what caused them to be destroyed/abandoned, reports of any visitors in the last hundred years or so, flora & fauna, building resources, and divine details about divinity.
 
 ### Session 22 (2022-Sep-03):
  * Using Lilja's ring of teleportation, we return to Rockton
