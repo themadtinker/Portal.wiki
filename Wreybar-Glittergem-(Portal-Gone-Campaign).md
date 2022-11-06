@@ -1,9 +1,34 @@
 ### Quick Summary
  * Reviewing land grants for our future town
 
+### Session 24 (2022-Nov-05)
+* Lot 5 is named City of TrueStone
+  * A demon army the gnomes had summoned marched on Truestone during the Portal Wars. They wanted to use its transport hub to open logistics to Ost.  They summoned a demon prince and the entire city was slaughtered. 
+  * Deathseeker logs indicate the city was completely looted. Some restless spirits and demons remained in the city.
+  * Tower was owned by the imperial high mage. The tower's library had a copy of every book the empire had. It was destroyed at some point after the demon army came through. No books have been noted to be recovered.
+* Lot 14 was ancient even before the Portal war. No name for the city is known.
+  * Fair-sized, roughly the size of Rockton. Has a wall and harbor.
+  * Considered to be picked over by the deathseekers. They have an advisory to know venture underground there.
+    * They state going below basement level is dangerous, but don't specify the reason.
+  * Camps there are used for people looking in ruins. 
+  * There is an old imperial road next to it.
+  * Legends say a primordial, elemental god was slain there, which destroyed the city and killed everyone there. The city's patron god killed this elemental god.
+  * The city's patron god is not identified. 
+  * Halfway between Rockton and Lakeside.
+  * The ziggurat was the temple of the patron god.
+  * The city predates almost all of the gods, and was made before the gods agreed to create an emperor demigod.
+  * Visiting the religious library at the temple of tyr:
+  * City was called Southstone
+  * Primordial god of Earth. Famous for benefitting his worshipers by raising valuable gems from the earth. When active, it was very rich and prosperious. The god was kind and generous.  The god died in a battle with a primordial god of fire.
+* We decide to visit lot 14 first.
+  * We got to the temple of Grumpsh to recruit a cleric.
+  * They're suspiciously nice and offer us brownies.
+  * Novice-ish cleric Jamie agrees to accompany us.
+  * The Hammer of Petra (artifact): +3 great maul. 6 ft handle with huge stone head. runes engraved in stone. handle is wood of some kind, but is actually petrified wood. Ability to shape earth (meld with stone, earthquakes, etc). 
+
 ### Session 23 (2022-Oct-15)
 * We visited a shortlist of lots:
-  * Lilja explicity said she had no preference so that when things go south, she can remind us that it wasn't her choice.
+  * Lilja explicitly said she had no preference so that when things go south, she can remind us that it wasn't her choice.
   * Lot 4
     * Not bad. The ley line intersections are narrow, would make an airship tower difficult to manage. Biggest issue is the local gnoll population that's taken over.
   * Lot 5
