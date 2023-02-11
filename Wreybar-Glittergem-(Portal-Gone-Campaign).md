@@ -66,7 +66,8 @@
    * I offered the speaking stone freely, but in return, Vilnius' rival offers me 3 apprentices, whose artificer master recently died. I accept and will put them to work in the new town.
    * The apprentices are female halfling triplets. (working names are Alice, Carol, and Carroll)
    * Our focus will be setting up unanticipated contraptions all over the city.  (Think Hogan's Heroes meets Archimedes' Claw)
-
+* Grez posts a bounty at the deathseeker guild for our town to hunt the spiders. He lists the bounty at 250 gold, costing 101 gold to post the request. Grez pays 355 gold due to his number problems.
+  * If our city wants a deathseeker guild, it will need a population of a few thousand.
 
 
 ### Session 25 (2022-Dec-??)
