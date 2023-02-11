@@ -47,11 +47,26 @@
 
 * After the ruined tower is deconstructed and the exterior wall is repaired, the new airship tower construction between Clem (the engineer) and the arcane stonemason begins. The foundation will be repaired, and the tower will be slightly wider than the original.
   * Using the fabricate spell to turn raw material into finished products.
+* A woman emerges from the forest in all black, with spiky armor. I notice the armor is made of demon hide.
+  * Says her name is "Red", seeking food, shelder, and supplies. Grez leads her around town. Reggies tails them at a distance.
+  * She asks about bounties and shows Grez a set of 53 ears (an assortment of goblin, bugbear, hobgoblin, etc).
+  * We haven't had issues with goblins or wild animals, and haven't set up a bounty system yet, but its something we should consider.
+  * Normal rate for goblin ears would be 5 silver each. Grez pays a bounty for the ears himself, at 1 gold per ear, then gives a bonus of 2 gold because Grez can't stand numbers that don't end in 5 or 0.
+  * She wanders around town for a bit, then returns to the forest. Grez claims he hears clanky heavy armor that belies the leather armor we see.
+* Weeks pass. Most families have roofs over their heads. Shops are opening, city projects are coming together.
+  * Agents are waiting for the tower to be completed so they can open up offices for trade in our town.
+* Lilja's rangers have found two packs of dire wolves in the forest, but hasn't caused a problems yet. 
+  * To the south, "the jumbles" are large tracts of stone, and large spiders have settled there.
+  * There is another small village about 5 days travel to the southwest. Has no wall, and once had a mine.
+    * Kobolds have taken over the mine, but do not raid the village. There is a tacit agreement that the villagers won't enter the mine, and the kobolds won't venture into the village.
+    * Village is led by a paladain, Leon.
 
 * Grez and I return to Rockton. Grez tempts Beef the magic weapons and armor vendor to relocate to our new town.
   * While there, I stop by the Temple of Mystra to visit Vilnius' rival. I give him the speaking stone Vilnius had given me in case it can be used to locate him. 
-   * I offered the speaking stone freely, but in return, Vilnius' rival offers me 3 apprentices, which I accept and will put to work in the new town.
-   * Our focus will be setting up zany contraptions all over the city.  (Think Hogan's Heroes meets Archimedes' Claw)
+   * I offered the speaking stone freely, but in return, Vilnius' rival offers me 3 apprentices, whose artificer master recently died. I accept and will put them to work in the new town.
+   * Our focus will be setting up unanticipated contraptions all over the city.  (Think Hogan's Heroes meets Archimedes' Claw)
+
+
 
 ### Session 25 (2022-Dec-??)
 * TODO: Transcription still needed. Short version, Grez and I are killed and reincarnated as a frogman and dark elf, respectively. We decide to give the god the middle finger and check out the other towns on our list. 
