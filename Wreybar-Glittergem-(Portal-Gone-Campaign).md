@@ -1,5 +1,5 @@
 ### Quick Summary
-* Reviewing land grants for our future town
+* City coming together.
 ### Session 26 (2023-Feb-04)
 * Rose helps Grez and I out by using imperial polymorph to change us back to our original races. I am no longer a dark elf and Grez is no longer a frog.
 * We stayed the night at Cliffside. Nothing unusual happened.
@@ -64,6 +64,7 @@
 * Grez and I return to Rockton. Grez tempts Beef the magic weapons and armor vendor to relocate to our new town.
   * While there, I stop by the Temple of Mystra to visit Vilnius' rival. I give him the speaking stone Vilnius had given me in case it can be used to locate him. 
    * I offered the speaking stone freely, but in return, Vilnius' rival offers me 3 apprentices, whose artificer master recently died. I accept and will put them to work in the new town.
+   * The apprentices are female halfling triplets. (working names are Alice, Carol, and Carroll)
    * Our focus will be setting up unanticipated contraptions all over the city.  (Think Hogan's Heroes meets Archimedes' Claw)
 
 
