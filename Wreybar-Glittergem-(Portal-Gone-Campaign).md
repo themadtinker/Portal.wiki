@@ -1,8 +1,64 @@
 ### Quick Summary
- * Reviewing land grants for our future town
+* Reviewing land grants for our future town
+### Session 26 (2023-Feb-04)
+* Rose helps Grez and I out by using imperial polymorph to change us back to our original races. I am no longer a dark elf and Grez is no longer a frog.
+* We stayed the night at Cliffside. Nothing unusual happened.
+* We noticed that underneath the city are areas used for storage for buildings. These are likely where the warehouses from the airship businesses stored goods.
+  * The stone of the city seems to be self-healing to a degree. If we can find the correct pieces close enough to each other, some of the destroyed areas might be repaired. (xp bonus!)
+  * The airship tower likely can't be repaired this way due to the foundation, but may be reused to construct another one.
+* At the area underneath the toppled airship tower, we find a puppy. Grez immediately assumes it's a demon (name: Craig), which turns out to actually be correct. 
+  * The demon was there when the town was originally razed. 
+  * He had taken the puppy form to infiltrate the city, and was the one who opened the portal that allowed other demons to enter.
+  * He was left in that form because "the other demons thought it was funny"
+  * He's on a small island, surrounded by fresh water. From his little island, looking directly up he can see the sky. 
+  * Claims fresh water is like acid to him.
+* The demon wants us to kill or banish it so it can return home. Grez is strongly opposed to doing it, simply because it wants it. I'm inclined to agree. Since we know it can open portals, I have every confidence it will go home and come back to kill us.
+  * I used the medallion to read its surface thoughts. They're all focused on creative ways to torture and kill us, despite wanting our help.
+* Grez tries to grapple it to stuff it in a bag of holding. (side note, it claims that it doesn't need to breathe). The puppy is surprisingly dexterous and evades Grez.
+  * I try to convince it to let us teleport it, but won't say where. I think the room in Petra where Sneez was turned to stone would be a good place to leave it. Like a divine version of flaming poop on the doorstep. I'm unconvincing.
+  * I convince it that the collar of control will strangle it, and it allows me to put it on, but it doesn't take control and he slips it off.
+  * We consider just leaving him there, and he creates wailing and moaning throughout the town, telling us it would be hard to settle a town when such sounds are going on all the time.
+  * Grez prays to Grumpsh for rain. A raincloud forms over the hole where the airship tower was, and begins raining on the subterranean island. The rain causes the puppy to sizzle. He's unhappy, and says "Really?"
+  * Finally, I hit upon the idea that someone might want the knowledge this demon has about the fall of the city. We fly to the archeological dig site we previously visisted at the crashed flying tower. 
+    * We ask Archibald Pelago if he would be interested in interrogating a demon that was present at the destruction of the city.
+    * We take Archie with us back to the city, where he uses a spell to trap the puppy in metal bands.
+    * Archie assures us that he'll make sure that if he's ever released he won't be able to come at us. 
+    * Archie teleports away with the puppy.
+
+* We return to Rockton to claim Lot 5.
+  * We are allowed two specialists.
+    * I request an arcane stonemason to handle the deconstruction of the ruined tower and reconstruction of the damaged wall section, and an engineer to assist with the construction of a new airship tower.
+      * The stonemason is able to disassemble sections of the ruined tower, which can be used in the construction of another tower.
+  * 100 families. 50 farmers, 50 basic city services (bakers, smiths, basket weavers, innkeepers, etc)
+  * 20 Guardsmen (19x lvl3 fighters, 1x lvl 5 captain)
+  * 1 magistrate to act as city manager when we aren't there to administer the city.
+  * 20 wagons, pulled by oxen, full of raw materials, tools, and other supplies to be used for the rebuilding.
+  * Rockton has agreed to provide sundries and food for the first year.
+  * All townspeople are given basic bow training so they can aid in city defense by shooting from the city walls.
+  * There are twice as many buildings as there are people.
+  * Barracks is of sufficient size to support 500 troops. Each tower at the corners of the city wall has a ballista mounted to it.
+  * Farmers find stones still present that mark the fields to divide up the acreage amongst them.
+  * Lumberjacks (lvl 1 rangers) set out towards the forest to set up a sawmill.
+  * The city hall has a tower, of which I claim a portion to used as a laboratory. We all retain a room there for when we're in the city.
+  * Grez begins working to erect a temple for Grumpsh. He works with another religious person (lvl2 cleric) for a temple of Tyr supplied by Rockton.
+  * Lilja administers the areas around the town. Wildlife, coppicing, etc.
+    * Lilja writes to her family to invite them to live there.
+  * Reggie helps to train the city guard.
+
+* After the ruined tower is deconstructed and the exterior wall is repaired, the new airship tower construction between Clem (the engineer) and the arcane stonemason begins. The foundation will be repaired, and the tower will be slightly wider than the original.
+  * Using the fabricate spell to turn raw material into finished products.
+
+* Grez and I return to Rockton. Grez tempts Beef the magic weapons and armor vendor to relocate to our new town.
+  * While there, I stop by the Temple of Mystra to visit Vilnius' rival. I give him the speaking stone Vilnius had given me in case it can be used to locate him. 
+   * I offered the speaking stone freely, but in return, Vilnius' rival offers me 3 apprentices, which I accept and will put to work in the new town.
+   * Our focus will be setting up zany contraptions all over the city.  (Think Hogan's Heroes meets Archimedes' Claw)
+
+### Session 25
+* TODO: Transcription still needed. Short version, Grez and I are killed and reincarnated as a frogman and dark elf respectively. We decide to give the god the middle finger and check out the other towns on our list. 
+  * Research on the other town
 
 ### Session 24 (2022-Nov-05)
-* Lot 5 is named City of TrueStone
+* Lot 5 is named City of TrueStone (Cliffside?)
   * A demon army the gnomes had summoned marched on Truestone during the Portal Wars. They wanted to use its transport hub to open logistics to Ost.  They summoned a demon prince and the entire city was slaughtered. 
   * Deathseeker logs indicate the city was completely looted. Some restless spirits and demons remained in the city.
   * Tower was owned by the imperial high mage. The tower's library had a copy of every book the empire had. It was destroyed at some point after the demon army came through. No books have been noted to be recovered.
