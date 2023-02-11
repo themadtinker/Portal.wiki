@@ -53,8 +53,8 @@
    * I offered the speaking stone freely, but in return, Vilnius' rival offers me 3 apprentices, which I accept and will put to work in the new town.
    * Our focus will be setting up zany contraptions all over the city.  (Think Hogan's Heroes meets Archimedes' Claw)
 
-### Session 25
-* TODO: Transcription still needed. Short version, Grez and I are killed and reincarnated as a frogman and dark elf respectively. We decide to give the god the middle finger and check out the other towns on our list. 
+### Session 25 (2022-Dec-??)
+* TODO: Transcription still needed. Short version, Grez and I are killed and reincarnated as a frogman and dark elf, respectively. We decide to give the god the middle finger and check out the other towns on our list. 
   * Research on the other town
 
 ### Session 24 (2022-Nov-05)
