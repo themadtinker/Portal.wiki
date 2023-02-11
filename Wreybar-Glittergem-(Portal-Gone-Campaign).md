@@ -68,7 +68,9 @@
    * Our focus will be setting up unanticipated contraptions all over the city.  (Think Hogan's Heroes meets Archimedes' Claw)
 * Grez posts a bounty at the deathseeker guild for our town to hunt the spiders. He lists the bounty at 250 gold, costing 101 gold to post the request. Grez pays 355 gold due to his number problems.
   * If our city wants a deathseeker guild, it will need a population of a few thousand.
-
+* Beef settles on a smithy building for his new shop. He designs stone shingles with the arcane mason to make slate roofing tiles for his shop. After he has completed the renovations on his shop, its like a small fortress.
+* Wild grapes, once domesticated, are being grown by the farmers. Potential wine production.
+* While clearing rubble, Reggie discovers a rough-cut tunnel in an underground basement. Its clearly not part of the city stonework, and leads deep into the earth.
 
 ### Session 25 (2022-Dec-??)
 * TODO: Transcription still needed. Short version, Grez and I are killed and reincarnated as a frogman and dark elf, respectively. We decide to give the god the middle finger and check out the other towns on our list. 
