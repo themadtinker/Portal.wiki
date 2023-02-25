@@ -1,5 +1,47 @@
 ### Quick Summary
 * City coming together.
+  * Todo: clear out spider den for a quarry
+  * Investigate tunnel under the city
+
+### Session 27 (2023-Feb-11)
+* We've posted an job with the deathseekers for someone to clear out the spider den. 
+  * This would make a good quarry for stone if we can clean it out.
+* Lilja and I fly to the the neighboring village, which we've been told is led by a paladin named Leon.
+  * As we arrive Leon the paladin of Tyr greets us and introduces us to his town, "The Village"
+  * The Village has 150-ish residents.
+  * The kobolds stay in the mine near The Village, and don't serve any dragon.
+  * The Village also has a large community of pixies. Leon said they will compensate us for anything the pixies may steal if we just leave them be and not try to kill them.
+  * Leon warns us that the spider den has "a lot of spiders in there. I mean a lot"
+    * Leon burned out a cask of oil setting it on fire. Apparently the tunnels run deep.
+  * Leon mentioned an artificer that tried to sell them a seed planting device a few years ago, but didn't work well. Maybe I should try to invent something similar that's of better quality.
+  * Lilja suggests a signaling system for our towns to communicate imminent dangers.
+    * Leon thinks this is a good idea, but notes that most creatures in the area leave them be. Even the goblins rarely stray there.
+  * I mention Grez purchasing 53 goblin ears from someone, and Leon correctly guesses she was wearing black demonskin armor that was an illusion over her actual armor.
+    * He cautioned against trusting her, saying her aura was dark.
+    * Also said she isn't particular about which goblin ears she collects. Friendly, aggressive, warrior, child, they are all viable targets for her.
+  * Leon said the god of the undead that killed Orcus ascended not far from our settlement, near the tower that the archeologist was investigating.
+  * Building on Lilja's idea for a signaling system, I suggest a sending stone to send alarms between the town, and each of our towns have something more mundane locally. 
+    * For instance, bonfires to be lit in an emergency around The Village, and someone in the village is tasked with looking for the fires and using the sending stone to notify us.
+  * We return to our town.
+* The next day, Lilja and I teleport to Rockton for some shopping
+  * We go to the magic district to one of the more 'modest' magic shops, Grimlock's Magical Goods. I purchase a ring of telekinesis and two sets of 6 sending stones
+    * One set of 6 sending stones are distributed amongst our group. One each to Lilja, Grez, Reggie, Rose. I keep the final two, one for me to use, and the final one kept in reserve in case we add another member to our merry band of misfits.
+    * The other set of 6 sending stones is for communication between towns for alarms.
+    * The shopkeeper doesn't have a ring, but can purchase one from one of the other magic vendors at cost if I'm willing to wait while his assistant goes to fetch it.
+    * He gives Lilja a twig.  He says its something he invented. It will move brambles and brush slightly aside so you can move easily through the forest.
+* Lilja and I return to our town. I begin attuning the ring and distribute the sending stones amongst our group.
+  * I begin using the stone to help raise the giant stones for the tower. After I've had a chance to play, I loan the ring to the arcane engineer to speed up the tower construction.
+  * I give the other set of sending stones to Lilja to distribute between our town and The Village.
+    * Lilja decides to give two stones to The Village.
+* I begin researching spells that can be self-powered from ley lines.
+* Lilja considers Grez' idea of raising direwolf pups. She's adamantly opposed to killing direwolf parents.
+  * I suggest that some city like Orcholme might have a trade in direwolf pups. Grez would have to be the one to go there and shop for them, though.
+* Lilja and I return to The Village.
+  * Lilja gives two stones to Leon. Leon keeps one and leads us to their local tavern, where he gives the other stone to Ivan, a dwarf.
+  * I ask Ivan if he has surplus ale. He says that he does, and sells most of his extra to Rockton, and is the largest buyer of grain in the region. 
+    * He's very proud of it, claiming its a family recipe from Stoneforge.
+  * I propose a cask swap between taverns in the town, which Ivan seems excited for.
+
 ### Session 26 (2023-Feb-04)
 * Rose helps Grez and I out by using imperial polymorph to change us back to our original races. I am no longer a dark elf and Grez is no longer a frog.
 * We stayed the night at Cliffside. Nothing unusual happened.
