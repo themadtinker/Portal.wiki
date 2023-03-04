@@ -1,7 +1,71 @@
 ### Quick Summary
 * City coming together.
-  * Todo: clear out spider den for a quarry
-  * Investigate tunnel under the city
+  * Todo: 
+    * Clear out spider den for a quarry
+    * Fill the tunnels in
+    * Determine a suitable fate for Pete
+      * Lilja suggests making him a toad for Rosie to use as a battle mount
+
+### Session 28 (2023-Feb-25)
+* We head down into the tunnel that was unearthed beneath the rubble of the old airship tower. We find a large tunnels that look like lava tubes. Water is draining down the tunnel, causing it to be slick.
+* We come to an intersection, and Rosie realizes these tunnels were made by a purple worm.
+  * Consulting my handy monster compendium, we learn the worms are drawn to sound, so I cast thunderwave.  Barely perceptible, we can hear movement.
+  * Lilja throws out caltrops in preparation.
+  * Half an hour later, 3 duergar riding on a carrion crawler wearing armor, running on the ceiling.
+  * We immediately attack. I suggest we keep two of them alive.  
+  * Grez steps up to the edge of the caltrops and carves a chunk out of the crawler while Lilja shoots it with a crossbow.
+  * The crawlers and duergar all beat on Grez.
+  * Reggie steps up beside Grez and cleaves one of the dwarves in twain.
+  * Rosie throws a boomerang at dinks the crawler.
+  * I use my awesome, intimidating presence combined with a fear spell to frighten the two remaining duergar.
+  * Then I finish off the carrion crawler with scorching rays.
+    * It releases its grip on the ceiling, causing the duergar to fall with it.
+    * One does a ninja backflip and lands on his feet in the caltrops.
+    * The other is trapped between the caltrops on the ground and the carrion crawler on top.
+      * Side note, we need to buy a net
+  * Lilja lassos the standing duergar, restraining him.
+  * Grez tries to pull the pinned duergar out, mostly unsuccessful, likely breaking the duergar's legs. This duergar is in great pain and close to death.
+  * Reggie ventures into the caltrops to reach one of duergar, by is stymied by the caltrops.
+  * Rosie polymorphs the lassoed duergar into a turtle to keep it manageable while we interrogate the other.
+  * While Reggie and Grez get the severely injured duergar out of the caltrops, Lilja begins picking up the caltrops and harvesting the carrion crawler for parts to sell.
+    * 4 flasks of carrior crawler poison. Each flask will provide 3 poisoned shots. Save: DC 13 constitution
+    * 6 carrior crawler teeth that can be fashioned into fancy +1 daggers (nonmagical).
+    * Sufficient hide to make 1 medium armor set, or two small armor sets. Dull grey color, which would make good camoflague underground
+    * Carrior crawler barding, mostly likely sold for scrap.
+  * The duergar had:
+    * 136 underdark gold pieces
+    * 3 uncut emeralds, each worth 50gp.
+    * 2 +1 magical dwarven handaxe.
+    * 2 +1 magical dwarven crossbow.
+  * We tie up the duergar, and once bound, I cast cure wounds on him to bring him out of pain, but not fully healed.
+  * We begin interrogating the duergar. He trys to barter information for more healing. I remind him we have another duergar that we can interrogate if he doesn't cooperate:
+    * He's from the duergar city of Greystone, and is part of a scouting party patrolling their territory.
+    * Claims their territory is 100 leagues around the city and everything between the city and the surface.
+    * He gives us the guard schedule and all of the guards names. The tower is roughly two days travel from here.
+    * There are roughly 100 duergar at the outpost (including scouts), which has a ballista mounted on the tower.  The artillerist is named Carl and is an excellent shot.
+    * Does not know where the purple worm is, but another team does track its movements.
+    * Calls the sun "the great heatball"
+    * Pete is the name of the turtle'd duergar. Sam is the name of the duergar we're interrogating. Joe is the one who was cut in half.
+  * Grez restores Sam's health.
+  * We discuss a treating with Greystone, but don't have confidence that they would agree due to a strong distrust of surface dwellers.
+  * Rosie restores Pete (by throwing him on the floor), who prepares to fight, but seeing our position and numbers, hands his axe to Grez almost immediately.
+    * Sam tells him how he argued for Pete's safety.
+    * Grez tells Pete that Sam is the only reason he's still alive.
+  * We instruct them to return to their home and tell them to stop patrols of this area.
+    * We will be filling this area with stone to block off the tunnels here.
+    * If our workers filling the tunnels are attacked, we will retaliate. It's in both of our interests to block these tunnels off and live separately.
+  * Pete asks for their equipment back so they can make the trip back to their outpost.
+  * I use my medallion of thoughts to see what they really think.
+    * Sam: "Oh thank god, I didn't think we'd get out of this alive. We're so lucky."
+    * Pete: "These idiots, they're going to let us live. When we get back to the commander, we can bring a force back and destroy them all!"
+  * I relay what I've heard, and say "Since Pete wants their army to 'destroy us all', Pete will be staying with us."
+  * I tell Pete we'll be visiting the great heatball.
+  * Grez uses a detection spell and tells us Sam is neutral, but Pete is definitely evil.
+    * Grez gives Sam a magical +1 scimitar.
+  * We release Sam to return to his outpost.
+    * He gives us a glowing stone that leaves a glowing mark on the wall. Like glowy chalk.
+  * We return to the surface with Pete to consult with our arcane mason on the best way to fill these tunnels.  I suspect the spider den nearby is also connected to these tunnels.
+
 
 ### Session 27 (2023-Feb-11)
 * We've posted an job with the deathseekers for someone to clear out the spider den. 
