@@ -5,7 +5,52 @@
     * Fill the tunnels in
     * Determine a suitable fate for Pete
       * Lilja suggests making him a toad for Rosie to use as a battle mount
-
+### Session 30
+* TODO
+  * Add cranks to ballista poles to drag the worm up and out of a hole.
+  * Visit Rockton to have 3rd level wizard spells cast into some rings of spell storing that target intelligence
+### Session 29 (2023-Mar-11)
+* Discuss what to do about our captured duergar Pete.
+  * Ultimately, knowing that duergar and svirfneblin are blood enemies, Rosie uses her imperial polymorph to turn him into a deep gnome and keep him in a cell until we can come up with something to do with him more permanently.
+    * Deep gnomes are very long lived, and if he went to his homeland, they'd kill him on sight.
+    * Other ideas included: crows, toads, and earthworms. Issue with all polymorphs is that he will revert to his original form when he dies.
+* Preparations for luring and killing a purple worm.
+  * Lilja teleports us to the goblin city Grebs so we can purchase explosives.
+    * We ask tavern owner, who recognizes Lilja, where to buy explosives
+    * He directs us to Vinnie, his cousin, and tells us to mention him to get a family discount.
+    * We buy a case of Gernades (invented by Vinnie's cousing Gerry), so each of us can have 3.
+    * We arrange to buy a barrel of gunpowder with a pressure activator installed, so it will detonate when the worm swallows it.
+      * Vinnie agrees to have it complete by the end of the day if I will provide a tooth from the worm to him engraved with "If Vinnie's can't kill it, it's immortal"
+    * Total cost: 65,000gp; 50,000 for the barrel, 15,000 for the gernades. We split the cost amongst the four of us.
+    * As we're talking, an artificer we've seen in Rockton, Jimmy Ratfoot, comes in a buys a Gernade, for far less than we paid.
+      * Vinnie says Jimmy provides inventions that help him for discounts on his wares.
+      * I agree to provide him with a land mine planter for future discounts.
+        * I'm going to try to adapt the seed planters Leon (from The Village) mentioned.
+    * While we're in a city, Lilja decides to find a place to buy a net.
+      * Vinnie recommends a hunting and fishing store, Funicello's, and to mention him for a discount.
+        * Based on the huge price we just paid, I'm suspicious, and suggest Lilja go in alone and price out the net while mentioning the discount.
+          * Her price, 500gp for a net
+        * Grez and I go in a bit later and price a net as well
+          * Our full complement of fishing and hunting supplies, with no discount, is a grand total of 100gp.
+      * I'm incensed at his attempt to cheat us, ready to kill this guy and burn down the shop.
+        * Gives some fabricated sob story about a sick kid.
+        * Offers to give the items Grez and I priced for free to get us out.
+        * The town guard enter and are ready to eject us from the city, but notice Lilja's kingsblade and become more diplomatic.
+      * We return with the town guard to Vinnie's and I'm ready to set fire to the whole place.
+        * He calms me and says the guy really does have a ill child and apologizes for what the hunting proprietor did.
+        * To smooth things over, Grez goes and heals the kid, and I apologize to Vinnie and the town guard.
+          * Grez says the goblin kid had blue pox
+          * Funicello's will give us free items because Grez healed him.
+      * Vinnie gets the barrel ready and crated up for us, and Lilja returns us to Vieles.
+  * I invent a self-powered machine that will create deep vibrations in the ground to lure the worm. 
+    * My apprentices and I consult with the arcane mason to determine the best location to lure the worm.
+      * We also consult with Pete, while Grez uses a zone of truth on him while we speak with him.
+  * Around that device, we set all of the city ballistas in a half-circle, focused on the pile driver.  
+    * Next to each ballista is a large log driven into the earth, roughly 2-ft thick
+    * Each ballista is equipped with barbed heads and anchored by rope
+    * Ballista bolts are tethered to the logs.
+    * With this setup, barbed ballista bolts that are anchored should prevent the worm from retreating back into the earth.
+    * Assuming an average wage of 5gp/mo, and 6 ballista sets, with 5 people working for ballistas. I provide an additional month's pay for 30 people (150gp) to incentivize people to quickly build this.
 ### Session 28 (2023-Feb-25)
 * We head down into the tunnel that was unearthed beneath the rubble of the old airship tower. We find a large tunnels that look like lava tubes. Water is draining down the tunnel, causing it to be slick.
 * We come to an intersection, and Rosie realizes these tunnels were made by a purple worm.
