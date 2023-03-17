@@ -6,7 +6,7 @@
     * Kill the purple worm.
 ### Session 30
 * TODO
-  * Add cranks to ballista poles to drag the worm up and out of a hole.
+  * Add cranks/winches to ballista poles to drag the worm up and out of a hole.
   * Visit Rockton to have 3rd level wizard spells cast into some rings of spell storing that target intelligence
 ### Session 29 (2023-Mar-11)
 * Discuss what to do about our captured duergar Pete.
