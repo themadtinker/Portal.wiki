@@ -3,8 +3,7 @@
   * Todo: 
     * Clear out spider den for a quarry
     * Fill the tunnels in
-    * Determine a suitable fate for Pete
-      * Lilja suggests making him a toad for Rosie to use as a battle mount
+    * Kill the purple worm.
 ### Session 30
 * TODO
   * Add cranks to ballista poles to drag the worm up and out of a hole.
