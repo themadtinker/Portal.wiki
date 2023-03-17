@@ -8,8 +8,8 @@ The buildings of the city are formed magically from the same piece of stone, usi
 The city was deeded to five individuals, who currently lead the city:
 * Grez the paladin
 * Lilja the Ranger
-* Reggie the fighter(?)
-* Rosie the ranger(?)
+* Reggie the fighter
+* Rosie the ranger
 * Wreybar the artificer
 
 The city employs a city manager who oversees day-to-day operations.  An arcane stonemason and engineer are employed to assist in restoring the stone infrastructure of the city.
