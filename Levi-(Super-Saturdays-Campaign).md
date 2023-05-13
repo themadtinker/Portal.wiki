@@ -49,4 +49,4 @@
   * We come across four gibbets with dead bodies with a sign in front of them about being deserters.  As we pass by, the bodies begin to move and chatter, trying to get to us.
   * We press on, still rushing, but its taking a hard toll on us both. We won't last much longer.
   * Finally we reach the wall and gate of a small town.  They don't greet us, and seem rather hostile towards us, refusing to open the gate. They ask what our story is, since we are wearing colors of opposing armies. We tell them we don't anything, even know our names. Someone calling herself "The Lady" told us to come here. 
-    * They open the gate and let us in.  They usher us to the biggest building in the town and sit us down with something to drink and soup. Daisy is so exhausted, she slumps face down in her soup.
+    * They open the gate and let us in.  They usher us to the biggest building in the town and sit us down with something to drink and soup. Daisy is so exhausted, she slumps face down in her food. One of the people urgently tells "Margaret" to take Daisy into the other room to heal her.
