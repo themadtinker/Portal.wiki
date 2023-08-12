@@ -2,6 +2,21 @@
 ### Quick Summary
 * Something's coming
 
+### Session 8 (2023-July-29)
+### Session 7 (2023-July-22)
+### Session 6 (2023-July-09)
+### Session 5 (2023-July-01)
+### Session 4 (2023-June-10)
+### Session 3 (2023-May-27)
+### Session 2 (2023-May-13)
+* During the night, I have a dream of the battlefield.  I'm pumping out firebolts at legions of enemies, but one makes it through, and runs a spear through me. He lifts me up with the spear, and drops me to the ground. He's killed shortly before everything goes black.
+* When we wake up, Daisy thanks the people in the inn for helping us, and asks about jobs we could do in the town...completely disregarding the GIANT UNDEAD HOARDE RACING TOWARD THE CITY.  Her priorities are very questionable.
+* They direct us to a preacher, who they say has been waiting for us to arrive.
+* After breakfast, we go to see this preacher, but he comes to see us first. 
+  * He appears to be a 50ish human, wearing simple homespun clothes.
+  * He has a daisy tattoo on his hand.
+  * Hails from Lakeside.
+  * He's had some form of cattle rustling past, but after being trampled, was resurrected by The Lady.
 ### Session 1 (2023-May-06)
 * WTF happened?
 * I woke up on a dead battlefield in mid-afternoon. There's just acres of bodies, and I've got nothing but a dead guy's boot jammed into my back and the pants I'm wearing. Many of the ones around me show obvious signs of burns.
