@@ -7,7 +7,27 @@
 ### Session 6 (2023-July-09)
 ### Session 5 (2023-July-01)
 ### Session 4 (2023-June-10)
+* Before we question Sssteve, Daisy feeds him, being unwilling to unbind his hands. We don't get much information, he's just part of a band of lizardman bandits.
+* We come to a town, Hartstown, which Sssteve has some history with, it seems.
+* We learn the monk's name is Cleotus
+* After selling some supplies and turning in Sssteve to the jailer, then head to the inn.
+* We sleep the night and dream.  The Lady appears in the dream and restores our memories.  She also gives us an image of us fighting in a cave, hiding behind a stalagtite. Something massive, all red with big horns and sharp teeth.  The Lady tells us we must slay that beast, that it is our destiny.  It turns out my name is Levi Quickfoot, and Daisy's name is Melody Overhill.  I remember being pressganged into the dwarven army, ironically containing no dwarves, only other species they could force into service to go to war.
+* We get horses and head out the next day.
+
 ### Session 3 (2023-May-27)
+* I get bored of shooting firebolts and go inside to the inn for a good sleep.
+* The next morning, the zombies are still milling around outside the village. At some point during the night, the zombies have drug up siege weapons, but they aren't aimed at the city. 
+* The zombies are better equipped now, not using the discarded or improvised weapons and armor from yesterday.
+* Zombies aren't using siege weapons, there must be someone intelligent out there guiding their actions.
+* On the south side of village, about 500 feet away, zombies are carrying dirt and building a big mound. Daisy spots someone who actually looks intelligent. It's a man in robes, holding a staff,  with a snake for a head.
+* The mound is beginning to look like a ramp, but not aimed at the village.
+* The snake-headed man begins gesticulating, and a black and green portal appears on the mound. The zombies begin streaming into it, leaving the battlefield and taking their siege weapons with them. He steps in the portal and it vanishes.
+* I go to examine the mound. I use detect magic and realize this mound is placed where three ley lines intersect.
+* I let the town elder know about the ley lines and its potential to bring in mages and commerce.
+* The Preacher meets us with packs of supplies, tells us The Lady told him to accompany us, and asks where we're going.
+* He said about 400-500 miles north is Stoneforge, and 600-700 miles south is the city of Lakeside, and across the continent to the southeast is Rockton and the northeast is Orcholme. To the west about 100 miles is the ocean.
+* We head off on the road to Stoneforge
+* At camp during the night, we're awakened, surrounded by lizardmen. Through great skill, we drive the lizardmen off and take their leader Sssteve captive.
 ### Session 2 (2023-May-13)
 * During the night, I have a dream of the battlefield.  I'm pumping out firebolts at legions of enemies, but one makes it through, and runs a spear through me. He lifts me up with the spear, and drops me to the ground. He's killed shortly before everything goes black.
 * When we wake up, Daisy thanks the people in the inn for helping us, and asks about jobs we could do in the town...completely disregarding the GIANT UNDEAD HOARDE RACING TOWARD THE CITY.  Her priorities are very questionable.
@@ -17,6 +37,24 @@
   * He has a daisy tattoo on his hand.
   * Hails from Lakeside.
   * He's had some form of cattle rustling past, but after being trampled, was resurrected by The Lady.
+  * We learn the combatants from the fields, the dwarven army and the cultists, retreated away. The armies must have been massive to still have troops still alive after the fields of dead we woke up in.
+  * The undead army may not be under control of the cult.  The locals seem to think it's a new god of the undead.
+  * Asked about The Lady, he says she has no major temples, churches, paladins, or clerics, which makes me wonder how she gets power without a lot of followers.
+* We hear a metal sound reverberating across the village, like a makeshift gong.
+* We climb on the palisade walkways and see the army of undead approaching.
+* In the distance, we see a barn with a cart, horse, and people emerging toward the city. About 1/4 of a mile from the barn, a wheel on the cart breaks, dumping the family and the food in the cart out, leaving them on foot, 3/4 of a mile from the city, and an undead army approaching from behind them. 
+* Daisy rushes out the gate to help them. I follow, but think this is a bad idea, but the preacher stays behind.
+* Daisy helps carry their food, the parents each are carrying small children, and the older child is ahead of us, close to the gates.
+* About halfway, its clear some of the zombies are getting close enough that they will catch the parents soon.  I start shooting firebolts to try to slow them down, as I move toward the village.
+* When the father realized they're getting close, the father puts down the child, tells it to run, and turns to face the zombies.
+* The farmer engages 3 zombies, while Daisy and I continue attacking.
+* The zombies overtake the farmer and he dies.
+* As we get closer, Daisy is just outside the gates engaged with a zombie.  The Preacher runs out and kills it in an impressive display of martial arts.
+* We make it inside just as the army arrives. As the zombies surround the village and try to climb the walls, a faint blue glow repels them.
+* Daisy estimates that there are 5,000 undead.
+* Daisy, injured in combat, collapses unconscious.
+* The townsfolk take Daisy to the inn for healing.  I go up on the palisades and take potshots at the zombies. Before they take her away, I wave my hand and cast a spell to mend her armor. Guess I know how to cast that as well. 
+
 ### Session 1 (2023-May-06)
 * WTF happened?
 * I woke up on a dead battlefield in mid-afternoon. There's just acres of bodies, and I've got nothing but a dead guy's boot jammed into my back and the pants I'm wearing. Many of the ones around me show obvious signs of burns.
