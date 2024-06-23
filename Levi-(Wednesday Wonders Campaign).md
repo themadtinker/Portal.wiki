@@ -4,6 +4,38 @@
 
 ### Session 7 (2023-July-29)
 ### Session 6 (2023-July-22)
+* We hear another scream from inside the room
+* Cleotus and Melody emerge from their rooms.
+* I make a lot of noise about people needed to be quiet because people are trying to sleep.
+* There are 4 assassins in the room. One is on fire from the high elf woman, while the high elf man is attacking 3 assassins with a sword.
+	* I launch a chaos bolt at one of the assassins.
+	* After a couple of assassins drop, their teammates stab them to finish them off!
+	* We manage to keep one alive for questioning. 4 of the 5 assassins are dead, as well as the high elf man.
+	* The bartender takes us aside and offers us a deal to not spread the word for free meals and boarding for the future.
+	* The manager takes the high elf woman downstairs while I search the assassins.
+	* Each of the assassins have freshly minted coins from Stoneforge, which suggests that they were paid by dwarves inside the inner city.
+	* Once they were dead, all of the assassins become dark elves.
+	* Downstairs, the high elf woman is being questioned about what happened, when she collapses dead after mentioning that "they shouldn't have followed us this far."
+	* A cleric examines her and says she's been poisoned, and most likely the blades we've collected from the assassins are poisoned.
+	* The "town watch" shows up, and looks like 15 yr old kids.
+	* The assassins have rings of lesser invisibility.
+	* The daggers and rapiers are "+1 of venom" that can magically poison themselves once per day.
+		* They are outlawed in some areas, but not Stoneforge
+		* Their make is obviously elven
+	* I snag a suite of elven chain +1 armor
+* The next morning, we go to the jail to question the drow captive.
+	* He speaks undercommon and spits at my feet when we greet him.
+	* None of us speak undercommon.
+	* The guard directs us next door to Snapper's Sundries as someone that may have something that will let us speak undercommon and translate.
+	* The shopkeep directs us to Old Man Smithers as someone who might speak undercommon.
+	* We meet Old Man Smithers, but can't come to an agreement because I refuse to pay his extortion prices
+* As plan b, we decide to try torturing the dark elf.
+	* Talking to the guard, it seems that the dark elf understands common, even if it won't speak it.
+	* I suggest skinning him before the hanging to get him to talk.
+	* Melody beings telling a story about how she belongs to the Church of the Bright Blade, who believe that if people are sent to the afterlife free of skin, they have a better chance of being forgiven for their sins and stupidity. And it would be a blessing, a courtesy, and a gift from us if Melody could flay him so he can meet his maker in his purest form. '
+	* The guard replies, "Wow, that's one fucked up religion!"
+	* The guard, while shaken, is adamant that the city law requires hanging only. "I respect your right to your religion, but damn, we have kids in this town, we can't have that happening here."
+* The dark elf approaches the bars of his cell, puts his head through them, and whispers in common: "the curse of Shar be upon you all."  Then violently twists his head, snapping his own neck.
 ### Session 5 (2023-July-09)
 * We come across a worn down cabin that's been abandoned. We opt to use that as shelter for a night. I use `mending` to patch up the holes and disrepair of the cabin.
 * During Melody's watch, we hear a loud voice outside demanding food, and a kick at the door.
@@ -12,7 +44,23 @@
 * Cleotus and I attack as well. Cleotus take a beating.
 * Melody uses her daggers like a blender on it's leg, forcing it down.
 * Cleotus and I attack again, while Melody slices his neck though.
-* 1:45:53
+* At daybreak, we tie up the armor and weapons from the dead ogre and head out on the trail again.
+* And run in to another ogre, similarly outfitted, thought he had a club the size of a tree instead of a greataxe.
+	* The ogre demands to know where his friend is.
+	* Melody dives into the woods to hide, and at this, the ogre attacks.
+	* Melody goes for the legs again while the ogre swings on Cleotus.
+	* Cleotus and I take potshots, but Melody slices and dices again and takes out the ogre.
+	* The ogre has a parchment with writing on it we can't read.
+* We press on.
+* As a storm approaches, we find a cave near some standing stones to take shelter in.
+* The next morning, we head back to the road and find the remains of a battle.
+	* They are all dwarves and their ponies, and the bodies are picked over. We recognize their armor as chainmail from Stoneforge. We pick up what was left to sell when we get to town.
+* We come to the outskirts of Outer Stoneforge and go to the Flintside Inn, where human guards are posted outside.
+	* We get a room.  In the tavern, we overhear some adventurers discussing the bandits plaguing the area and the going to explore a tomb.
+	* Only one other room is occupied, by a high elf woman.
+* During the night, we hear "What the bloody hell" and a woman scream.
+	* I go out into the hall to investigate.
+	* A half-orc dressed in black comes out of a room, staggers to the wall and slumps to the floor.
 ### Session 4 (2023-June-10)
 * Before we question Sssteve, Daisy feeds him, being unwilling to unbind his hands. We don't get much information, he's just part of a band of lizardman bandits.
 * We come to a town, Hartstown, which Sssteve has some history with, it seems.
