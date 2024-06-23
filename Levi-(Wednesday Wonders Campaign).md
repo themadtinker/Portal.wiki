@@ -2,16 +2,23 @@
 ### Quick Summary
 * Something's coming
 
-### Session 8 (2023-July-29)
-### Session 7 (2023-July-22)
-### Session 6 (2023-July-09)
-### Session 5 (2023-July-01)
+### Session 7 (2023-July-29)
+### Session 6 (2023-July-22)
+### Session 5 (2023-July-09)
+* We come across a worn down cabin that's been abandoned. We opt to use that as shelter for a night. I use `mending` to patch up the holes and disrepair of the cabin.
+* During Melody's watch, we hear a loud voice outside demanding food, and a kick at the door.
+* A moment later, the door slams open and a well-armored ogre charges in, demanding one of our horses, which we'd brought into the cabin with us.
+* We offer bread, but the ogre demands bloody meat.  Melody slips out the back and goes around the cabin to sneak attack him from behind.
+* Cleotus and I attack as well. Cleotus take a beating.
+* Melody uses her daggers like a blender on it's leg, forcing it down.
+* Cleotus and I attack again, while Melody slices his neck though.
+* 1:45:53
 ### Session 4 (2023-June-10)
 * Before we question Sssteve, Daisy feeds him, being unwilling to unbind his hands. We don't get much information, he's just part of a band of lizardman bandits.
 * We come to a town, Hartstown, which Sssteve has some history with, it seems.
 * We learn the monk's name is Cleotus
 * After selling some supplies and turning in Sssteve to the jailer, then head to the inn.
-* We sleep the night and dream.  The Lady appears in the dream and restores our memories.  She also gives us an image of us fighting in a cave, hiding behind a stalagtite. Something massive, all red with big horns and sharp teeth.  The Lady tells us we must slay that beast, that it is our destiny.  It turns out my name is Levi Quickfoot, and Daisy's name is Melody Overhill.  I remember being pressganged into the dwarven army, ironically containing no dwarves, only other species they could force into service to go to war.
+* We sleep the night and dream.  The Lady appears in the dream and restores our memories.  She also gives us an image of us fighting in a cave, hiding behind a stalactite. Something massive, all red with big horns and sharp teeth.  The Lady tells us we must slay that beast, that it is our destiny.  It turns out my name is Levi Quickfoot, and Daisy's name is Melody Overhill.  I remember being pressganged into the dwarven army, ironically containing no dwarves, only other species they could force into service to go to war.
 * We get horses and head out the next day.
 
 ### Session 3 (2023-May-27)
