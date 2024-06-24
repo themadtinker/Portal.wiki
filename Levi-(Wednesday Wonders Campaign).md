@@ -2,8 +2,31 @@
 ### Quick Summary
 * Something's coming
 
-### Session 9 (2023-August-12)
-### Session 8 (2023-August-05)
+### Session 8 (2023-August-12)
+* We entered Riga's home in the morning, and we left in the evening. But it doesn't feel like that much time had passed. 
+* We head to the Little Old Time Inn.
+* Cleotus hasn't been seen since we went to sell things.
+* We each get a room, and I barricade the door.  Just as I'm drifting off to sleep, I hear creaking floorboards and quiet footsteps.
+* I yell out "Who's making all the damn noise here, people are trying to sleep!?"
+	* And then hear louder footsteps retreating back downstairs.
+* I head to the library to see what I can find out about The Lady or Shar, or how followers of Shar might still be getting spells granted to them.
+	* The Temple of Iune acolyte is obviously fishing for a bribe, but I'm not biting.
+	* He eventually wanders off.
+	* An interesting book tells a story of how Iune and Mystra battled Shar for days on the continent Ost, eventually casting her down and turning her to stone. They took the broken pieces of the stone statue and scattered them around the world. This occurred roughly 800 years ago.
+		* Could the followers of Shar be trying to reassemble the statue?
+		* Title: "Cult of the Dead Goddess" discusses this very thing, and essentially says it can't happen because Iune and Mystra are so good at hiding things.
+		* Mentions of the Cult of Shar have bases in the underdark
+		* There are indications that her followers are granted powers such as daily spell allotments, but no reference as to how.  One theory was that Llolth, an ally of Shar, provided them to Shar's followers.
+		* Why does Shar's followers care, or even know, about us.
+			* We wouldn't even know they existed if they hadn't tried to kill us.
+* Before we set out to find Cult of Shar followers, Melody opines that we need help, someone that can take a hit so we don't.
+	* Melody seems disturbingly intent on recruiting for the Order of the Bright Blade cult.
+* We head to the Deathseekers Guild
+	* Melody recruits a hill dwarf barbarian, Caradoc, who has a flower tattoo of The Lady
+	* The human, Gary,  is a cleric of The Lady
+	* Our group name is called "The Resurrected"
+* At the Deathseeker's Guild, I buy a ring of zone of truth and helm of telepathy, no attunement required for either.
+* As we leave the next morning, Cleotus is waiting just outside town.
 ### Session 7 (2023-July-29)
 * We set off to Outer Stoneforge. We arrive and head to a fence, which apparently Melody also knows.  
 * We sell all of the various items we've accumulated since waking up on the battlefield. At a vintner tasting, we overhear talk of the battle being lost, and undead outside of town.
@@ -12,7 +35,8 @@
 * A teenager answers the door, but doesn't recognize me.
 * I identify myself as Levi and am allowed entrance, along with Melody.
 * The woman is Riga, and is someone who has helped me in arcane matter in the past, particularly when learning to cast some spells.
-* She recognizes the language on the parchment as abyssal, and says it identifies both Melody and I, offering 50 gp for our lives.
+* She recognizes the language on the parchment as abyssal, and says it identifies both Melody and I, offering 50 gp for our lives. 
+	* Speculates its from someone in Cult of Shar.
 	* Based on how it was formed, she speculates it was wrapped around coins, so payment was already included.
 * Melody tells me the teenager looks like an old lady (a hag?).
 * Riga inspects us closely and says "I see it now, you've been dead" and wants to know our story.

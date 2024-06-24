@@ -11,3 +11,6 @@ A primarily dwarven city.
 ## Religion
 
 Moradin is the most worshipped god of the city.
+
+## Commerce
+Little Old Time Inn, located in The Shadow district, caters to small sized creatures. The building blends in with other two-story buildings near it, but is actually a three-story building.
