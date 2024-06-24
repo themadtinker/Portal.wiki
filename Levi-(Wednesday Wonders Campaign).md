@@ -2,7 +2,39 @@
 ### Quick Summary
 * Something's coming
 
+### Session 9 (2023-August-12)
+### Session 8 (2023-August-05)
 ### Session 7 (2023-July-29)
+* We set off to Outer Stoneforge. We arrive and head to a fence, which apparently Melody also knows.  
+* We sell all of the various items we've accumulated since waking up on the battlefield. At a vintner tasting, we overhear talk of the battle being lost, and undead outside of town.
+* I head over to The Shadows section of Outer Stoneforge to meet someone I know who might know how to translate the note we found on the ogre.
+* The door I'm looking for has a white painted hand on the door.
+* A teenager answers the door, but doesn't recognize me.
+* I identify myself as Levi and am allowed entrance, along with Melody.
+* The woman is Riga, and is someone who has helped me in arcane matter in the past, particularly when learning to cast some spells.
+* She recognizes the language on the parchment as abyssal, and says it identifies both Melody and I, offering 50 gp for our lives.
+	* Based on how it was formed, she speculates it was wrapped around coins, so payment was already included.
+* Melody tells me the teenager looks like an old lady (a hag?).
+* Riga inspects us closely and says "I see it now, you've been dead" and wants to know our story.
+* We ask if she knows anything about The Lady.
+* She offers a trade of the translation of the parchment and all she knows of The Lady in exchange for the story of how we came back from the dead.
+* We agree and tell what we know.
+* The Lady is the goddess of redemption
+	* Was human
+	* Found an unusual path to divinity
+	* A new goddess, only around for ~100 years.
+	* Travels the world searching for those who are fated
+		* The Fated are famously destined to be quite powerful and quite doomed
+		* They don't follow the path of fate like others, they carve the path.
+	* If you die in service to The Lady, you go to paradise
+	* Her powers are unknown.  Not a greater god, but not the least  of gods either.
+	* All the creatures of evil are enemies of The Lady. She opposes them by transforming their servants to her side.
+* Riga offers to pay for any additional information we might find.
+* Melody tells about the Order of the Bright Blade, and Riga find it entertaining
+* Melody asks for a talisman or symbol that Riga isn't using for use as part of a Bright Blade costume.
+	* Riga provides a shiny copper bracelet with two intertwined snakes that wrap around the wrist on both sides, each biting the other's tail.
+* Riga says if we give her a few days, she can scry to find out who wrote the abyssal letter.
+* Provided we continue to tell her our story, Riga says there will be no charge for her services in the future.
 ### Session 6 (2023-July-22)
 * We hear another scream from inside the room
 * Cleotus and Melody emerge from their rooms.
