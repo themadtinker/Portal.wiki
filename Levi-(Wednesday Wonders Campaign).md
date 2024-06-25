@@ -2,6 +2,30 @@
 ### Quick Summary
 * Something's coming
 
+### Session 11 (2024-May 09?)
+* We went to Riga in the city to open the chest. Inside was a glowing orb. When I touched it, I appeared in an abandoned castle in the middle of a jungle.
+	* The area is well kept, considering the absence of supplies. Something is holding back the jungle growth.
+	* There are dinosaurs in the jungle.  I seem to be on an island, and this castle may be the only safe place on it.  But no food and a jungle full of monstrous beasts is going to make for a bad time here.
+	* After poking around a bit, I may be forced to dine on rats to get by.
+* In the distance I see two ships approaching.  I gather what kindling I can and haul it to the topmost part of the castle. I light it on fire and try to use smoke signals, in hopes they'll come investigate and get me off this island.
+* One ship appears to dock, followed by the other. A few hours later, a harried gnome emerges from the jungle, racing toward the castle.
+* TODO: continue
+
+### Session 10 (2023-Sep-09)
+* Now we're headed back to Stoneforge for someone that can open the chest for us.
+* We head back to the inn where the assassins struck previously, because who doesn't want free room and meals.
+* I'm awaked by Melody knocking on my door. It's freezing cold in our rooms. It's summer, and we're not in a cold climate.
+* We knock on Cleotis's door and a sheet of ice falls off. We hear a wail from inside.
+* While Caradoc tries to break the door down, I head downstairs to see if the innkeeper has a key.
+* The lock is filled with ice, no pick or key can use it.
+* Melody uses a torch on the lock, and is finally able to pick it as I arrive with the night manager.
+* There's some kind of spectre in the room. Cleotis is swinging at it, but every hit just passes right through it.  
+* The spectre reaches its hand into Cleotis' chest, and he turns grey.
+* The spectre hits Cleotis again, and his eyes roll back in his head as he crumples to the floor.
+* Gary blasts the spectre with light, then moves to Cleotis to try to help him, but Cleotis is dead.
+* The spectre reaches into Caradoc's chest, and he turns grey as well, but doesn't fall to the floor.
+* Melody finishes it off, and the spectre dissolves entirely, and the room begins to warm up immediately.
+* A soft white glow appears near Cleotis. Shortly afterwards, The Lady can be seen reaching toward Cleotis, tells him he's been redeemed, and both vanish.
 ### Session 9 (2023-Aug-26)
 * On our way out, we stay at the same inn where the assassins struck.
 * While in the tavern, we hear a story about a shepherd boy to the southeast.  The ground was said to open up and swallow him whole, but he climbed back out with a gold bracelet. With the bracelet, the family has been buying up land around the area, but has been too scared to go back into the hole.
