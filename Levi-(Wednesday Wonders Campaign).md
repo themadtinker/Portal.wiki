@@ -2,7 +2,32 @@
 ### Quick Summary
 * Something's coming
 
-### Session 8 (2023-August-12)
+### Session 9 (2023-Aug-26)
+* On our way out, we stay at the same inn where the assassins struck.
+* While in the tavern, we hear a story about a shepherd boy to the southeast.  The ground was said to open up and swallow him whole, but he climbed back out with a gold bracelet. With the bracelet, the family has been buying up land around the area, but has been too scared to go back into the hole.
+* We decide it's not too far out of our way to look in to it.
+* We come to the village a few hours before dark, called Sheepshank. It's so small it has no inn or tavern.
+* The resident of a large house offers us a spare room for 2 silver, apologizing for the exorbitant cost.
+* The resident tells us of another townsperson went in to try to get his own fortune, but never came back out.  The other townsfolk are too scared to go in.
+* The next morning, the townsperson leads us to the hole.
+	* By a small grassy knoll, we come to a big sinkhole, roughly 10 ft across.
+	* I use light on a rock to gauge the depth, and the hold appears to be about 20 ft deep.  The walls appear to be cut stone.
+	* There's a slope into the sinkhole, but the mud would make it very difficult to get out.
+	* Luckily Melody has a rope which we use with a stake to make a way to get out.
+* Inside the hole, we see a hallway, which we follow.
+	* We come to a room with some skeletons adorned with jewelry. I'm suspicious of some kind of undead trap
+	* We find some magic weapons and jewels that Melody secrets away in her bag of holding.
+	* I find a magic decanter. I manage to ruin a fine wine by spitting in it to see if it's a decanter of endless volume.  It is.
+	* We move to the hallway on the other end of the room. We see some footprints that are relatively fresh.
+	* Melody finds a room with some chests in a row, and a fresh body cut in half. This must be the person that never came out. Four chests look old and dusty, and one looks brand new.
+	* I immediately think one of them must be a mimic.
+	* Four of us crowd into the room, ready to attack a mimic, while Cleotis watches the hallway.
+	* Turns out it wasn't a mimic.  The ogre skeleton at the end of the hall animates when we touch the chests.
+	* As I cast chaos bolt in the midst of the battle, I turn into a potted plant.
+	* We finally kill the ogre skeleton and commence looting. The chest that looks like new glows brightly magic and can't be opened.
+* We bring back the body of the shepherd.
+	* Melody gives 2,000 copper coins to the shepherd's wife.
+### Session 8 (2023-Aug-12)
 * We entered Riga's home in the morning, and we left in the evening. But it doesn't feel like that much time had passed. 
 * We head to the Little Old Time Inn.
 * Cleotus hasn't been seen since we went to sell things.
