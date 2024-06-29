@@ -1,7 +1,116 @@
-## Super Saturday Campaign, aka Boot Quest
+## Wednesday Wonders Campaign, aka Library Quest
 ### Quick Summary
-* Something's coming
+* Finally some straight answers
 
+### Session 14 (2024-June-27)
+* We question the captain, because I suspect he may have let the rogue go. Issy surreptitiously casts zone of truth, while I use my helmet to detect surface thoughts. We determine that he's got some bit of scallywag in him, but doesn't seem to have intentionally conspired with Issy's brother to allow him to escape.
+* We arrive at the dock, and no one is waiting for us. Not the wizard that had hired the rogue, nor the kings of Rockton or Stoneforge.
+* Issy rounds up her neophyte Tony and the children of the king of Rockton who'd stowed away on her pursuit ship and head to the island castle of the king.
+* Knowing that if the king of Stoneforge is there, I will be unable to keep my mouth shut and berate him in public, get directions from Issy to the library that Auster works at. I'd rather try doing some research on things that have been happening that shoot my mouth off and get tossed in jail or get my head separated from my shoulders.
+* On the 3rd tier, there's a small  library; it's very tucked away, at the end of a small alleyway between an inn and a stonemason. 
+	* I intend to seek out a librarian, but a high elf librarian meets me at the door. Surprisingly, she doesn't ask for payment or a bribe. This town might be alright after all. Every soul offering any kind of service in Stoneforge is out to make a gold piece.
+	* I tell her that I want to find information on how gods receive their power, and she leads me to the back of the library, past the shelves of books and scrolls, even further, past the ancient stone tablets. 
+	* In a dark recess, she pulls out a leather bag containing a green gem, a roughly 4-5cm round emerald, and says this is very ancient, and the knowledge contained within it was gathered from the old empire (presumably before the city of Portal was destroyed). 
+	* She stresses that it's very important to consider what I ask before I ask it, as some answers may destroy the questioner, and that when I touch it, I will have access to it's knowledge.
+	* It is a "Gem Library" or "Stone Library", and this one contains all of the imperial knowledge of the gods that had been gathered at the time it was created.
+	* I pick up the gem and the world fades away. I appear to be standing in front of a podium, with a tall, severe-looking elf looking at me over his glasses, and asks how he may assist me.
+	* I ask him how gods get their powers, and explain that it seems most gods get power from massive numbers of followers. However, The Lady doesn't have churches or massive numbers of followers, yet still exercises godlike powers. I want to understand how she wields powers without followers like the other gods.
+		* I have to explain to him who The Lady is and her role as the god of Redemption, as he has no knowledge of such a god.
+		* The librarian explains that while gods derive power from prayers and worshippers, they also derive power from the concepts they embody. So a god of Redemption would gain power from people who have been redeemed from something. He posits that many people pray for redemption, even if not to her specifically, and she may derive power from that.
+		* It's possible for gods to have passive followers, so a redeemed person need not be an active worshipper for her to still gain power from them.
+	* I ask about how gods can die, and how they might still provide boons to their followers, such as spells to clerics, if they are dead. 
+		* I explain about how Mystra and Iune killed Shar by turning her into a statue, and scattering pieces of the statue in hiding places around the world.
+		* The librarian explains that there are different tiers of death for god, and unless a god died in their own plane, it may not be a permanent death. Typically, if a god dies on our plane, they would reappear in their own celestial plane that they control.
+		* He points out that gods who die in their own plane, the abyssal plane, or hell plane. There are some handful of powers or magic items that will contravene that, but largely, a god that dies on the prime material plane does not die permanently.
+		* He posits that Shar is not dead, and the pieces reassembled, or even just the head, being restored would allow Shar to "wish" to be whole and be resurrected.
+		* I ask why, since gods would presumably know these limitations on death, did Mystra and Iune not kill their sister Shar in her home plane, rather than simply disabling her here?
+		* The librarian opines that there is power in thirds, and that it's possible the three sisters are powerful *because* there are three of them, and actually destroying Shar might've stripped Mystra and Iune of their own powers.
+		* Since Shar may only be trapped as a petrified statue, she isn't actually dead, and may be able to grant power to her followers
+		* I asked about the rumor that Llolth is granting Shar's followers powers, and the librarian says it's possible, since they are allied, but their alliance isn't trusted alliance, so it's unlikely this is the case.  Although it may amuse Llolth to have recruited away a god from Tyr's pantheon.
+	* I ask about locations of the pieces of the statue of Shar, and if they might be recorded anywhere, since Iune, as a god of knowledge, would not want to destroy knowledge of the locations. 
+		* The librarians seems skeptical, saying that if the locations were recorded, it would be guarded in their celestial palace.
+			* Iune doesn't reside in a celestial palace, but has a large palace in a swamp that she calls home. 
+	* I ask about what The Fated are
+		* The librarian explains that before the gods arrived on this plane, there were primordial titans of elements. 
+		* Because this plane touched all other planes, the gods desired it for themselves, killed or drove away the primordial titans. Those that survived are hidden.
+			* Earth was gravely injured
+			* Fire escaped
+			* Water escaped
+			* Air was utterly obliterated
+			* Cold as utterly obliterated
+		* The Fated are a final curse left by the primordial titans. They work outside of the will of the gods. The fates even affect gods, and The Fated carve the lines that fate follows, whereas others, even gods, follow fate.
+			* They are guided by their nature to the things they need to accomplish, what they're meant to do, but he stressed, not fated to do.
+			* The Fated may have the potential to destroy gods, or to raise them up.
+			* They are effectively wildcards in the plans of the gods that they cannot account for. 
+		* All fated are not "doomed" per-se. A few have survived the destiny they wrought. 
+			* Some were changed into other creatures
+			* Others left this realm and went to other planes of existence
+			* "There is no happily ever after for The Fated"
+		* There are requirements for someone to become Fated:
+			* They must have been resurrected
+			* Before resurrection, they must have been people of no real consequence, having no significant ability to alter or shape the world. No Fated were kings or powerful wizards prior to their resurrection, only lesser members of society.
+	* I ask why The Lady, a god, would be seeking out The Fated intentionally, when they are specifically something that is seemingly a punishment for the gods by the titans.
+		* The librarian can't say, but opines that it must somehow fit into The Lady's plans in some way.
+		* He also suggests that, if I am a follower of The Lady, I could simply pray and ask her directly.
+			* I may resort to this, but gods have earned a reputation for answering questions evasively or cryptically, if at all.
+		* I also ask if it's possible The Lady is attempting to help the surviving primordial titans, but the librarian discounts this, saying "the primordial titans bear a mighty hate for the gods," and almost certainly would not align with any god.
+	* I ask if the librarian can see my thoughts, so I can ask about an image that Melody and I had in a dream. He tells me to hold out my hand and picture the image in my mind's eye, and its representation will appear in my hand.
+		* I summon the image of us fighting the red skinned creature with sharp horns and teeth hunting us as we hid behind stalactites, and tell the librarian I was told this was our destiny.
+		* The librarian tells me this is a powerful goal that I've been given. The creature is Asmodeus, great god of the hells and all devil-kind.
+	* I ask if the librarian has any idea what the interplay might be between the new god of the undead, Shar, The Lady, Asmodeus, and whomever wants me dead that writes in Abyssal.
+		* The librarian explains that many/most gods will want to either control or destroy me to prevent me altering the fate of their plans.
+		* I don't have to run into them, unless I choose to do so.
+		* I ask if all gods will try to kill me, and he replies that not necessarily all gods will, but most will. As an example, attempting to kill someone who might get in his way would run counter to justice, so Tyr would likely not try to end me, but a god like Sylvanus, who is nonetheless 'good', might because I could be a threat to his domain.
+		* It would appear my one ally among the gods is The Lady.
+	* As we conclude, the librarian tells me that as a Fated, I am one of the few(two??) people who can add knowledge to the Stone Libraries, and that I should tell this to the librarians in the facility the Stone Library is kept in.
+	* The librarian in the Stone Library is "The Great Librarian Versagax", and the stone has existed for 3,000 years.
+		* There are other stones that contain different specialized knowledge
+		* The librarian suggests that a locate object spell may be able to find other Stone Libraries, though some additional research may be needed.
+	* Information I told to the librarian, in addition to the information gained from my questions:
+		* The Emperor is dead
+		* Portal is destroyed by the detonation of a god, and that event happened almost 1,000 years ago.
+		* Imperial magic is a lost art
+		* The stone libraries have been scattered
+		* Iune suffered a severe headwound and is considered mad
+		* A yaun-ti has recently become the god of the undead
+			* She asked what happened to Orcus, but I didn't have the answer.
+		* The Lady is roughly 100 years old
+* I release the stone, look at the librarian and tell her that the librarian of the stone instructed me to tell her that I was able to add new knowledge of the stone.
+	* Her eyes go wide, she reaches for the stone, and releases it a few moments later.
+	* She tells me I'm Fated, and that I must speak with The Great Librarian, and bids me follow her immediately.
+* Future questions to ask:
+	* If gods dislike the fated, and know who they are, why don't they just "wish" them dead? I've encountered assassins and hitmen, have had visions of the king of hell hunting me. Why do they delay, or act through agents.  It seems their wiser course would be just intervene directly and kill me.
+	* If fated have no power, how do they gain power to survive the constant attacks from gods?
+### Session 13 (2024-June 06?)
+* We make it back up to the castle. The ship they pursued the rogue isn't fit for sail, and the dwarf king's ship must be returned, so Issy takes the tiara, binds the rogue, with the intent to sail it back to Rockton. The others use a magical map of some kind to teleport to Rockton. I elect to return via ship.
+	* I loan the rogue one of my rings of invisibility and use the staff to cast invisibility on Issy, and we all set out through the jungle for the ship at the docks.
+	* We make it to the docks without incident, which is surprising considering the dinosaurs and basilisks that inhabit it.
+* Issy's crew, her paladin trainee, stowaway royalty, and brother all board the ship.
+* The rogue is sequestered in one of the guest rooms. This ship is interesting.  It's bigger on the inside than it is on the outside.
+* We later find that the rogue has escaped his confinement. We head up to the ship and ask the captain if he's been seen, and the captain said he came up on deck, then used a cape or wings of some kind and flew toward the shore. 
+* Looking back over the room, we can spot the scuffmarks where the door to his room was jimmied. The other rooms had a gem of fireball in the nightstand, but his did not, so its likely he took that with him.
+* I'm increasingly concerned about returning to the docks of Rockton. 
+	* The wizard who is powerful enough to track these enormously powerful items learns we've returned, he's likely going to meet us at the docks, and be ready to take what he believes to be his.
+	* The king of Rockton, who's charged Issy with returning the boat, is likely to be angry when he learns that the thief that conveniently escaped happens to be a close relative of the very person sent to pursue him.
+	* The king of Stoneforge is likely to also be there, and there's no chance I meet him without saying something to earn a trip to the gallows.
+* Issy seems certain that this is all fine, but she seems like not the brightest candle if she can't identify these risks. I'm convinced making for the shore now is a better idea.
+### Session 12 (2024-May 23?)
+* The other have suggested that this may be the castle of Silent Death Monkey, a noted assassin that had many powerful magic items
+* We follow the secret path I'd found and come to an underground dock. The previous owner must have had some form of submersible to be able to use it.
+* After considerable searching, we find a false, illusory wall behind a tapestry. The leads to a hallway with some truly epic traps.
+* Issy releases her brother to identify and remove traps, while she follows him closely.
+* They make great progress, disabling many potent traps, until near the end of the hallway, they're both turned into puppies by a badly disarmed trap. I'm too close as well, but luckily managed to dodge the effect.
+* After some amusement, the dwarf cleric manages to restore them and we all manage to press on.
+* We come to a room with chests in a row and one that glows brightly magical. So very similar to one that's contents sent me here. In the middle of the room is an angry sorrowsworn inside some kind of cone that appears to be sleeping. 
+* We begin trying to sneak past it to get to the chests. The rogue and I both make it easily.
+	* Shockingly, the paladin with all the heavy armor can't sneak well.  She awakens the beast
+* The fight is brutal, but luckily it is the only casualty. 
+* We heal up as best we can, then begin going through the chests. A spellbook of imperial spells goes to Auster. Issy claims a magical set of armor that expands from a broach so it can be worn and removed almost instantly.  And I claim a gnomish Staff of the Magi, that collapses into a smaller stick.
+* We're unable to open the brightly magical chest.
+* We spend a long rest in the room, while I attune myself to my new staff.
+* After the rest, I attempt to use the staff to cast Knock to open the chest, but I'm unsuccessful.  The chest is put into a bag of holding to prevent it being seen by prying eyes and begin making our way out.
+* Due to our rest, all of the traps in the hallway have reset. The rogue sets about redoing his work on them from the day before.
+	* Once again, Issy is turned into a puppy. This time, the cleric isn't able to reverse her form.  I make one attempt to dispel with the staff, but am unsuccessful.  Kurst kills the puppy with a relatively light strike, restoring Issy's form. 
 ### Session 11 (2024-May 09?)
 * We went to Riga in the city to open the chest. Inside was a glowing orb. When I touched it, I appeared in an abandoned castle in the middle of a jungle.
 	* The area is well kept, considering the absence of supplies. Something is holding back the jungle growth.
@@ -9,8 +118,21 @@
 	* After poking around a bit, I may be forced to dine on rats to get by.
 * In the distance I see two ships approaching.  I gather what kindling I can and haul it to the topmost part of the castle. I light it on fire and try to use smoke signals, in hopes they'll come investigate and get me off this island.
 * One ship appears to dock, followed by the other. A few hours later, a harried gnome emerges from the jungle, racing toward the castle.
-* TODO: continue
-
+* We barely exchange pleasantries before another gnome, a paladin, charges up. The two have some kind of disagreement
+* I stealthily cast detect thoughts to see if I can make sense of these two arguing gnomes.
+* It seems the rogue has stolen the king of Stoneforge's ship, which had been visiting Rockton, and sailed it here using a magical tiara that allowed him to control the ship.
+* The paladin was sent to pursue and reclaim the ship from the rogue, who is also her brother. 
+* The paladin, Issy, beats the snot out of the rogue, then binds him. 
+	* I suggest that she consider breaking his fingers to prevent him doing anything, as rogues are notoriously clever at escaping confinement. That seems to shock everyone involved, but just seems like good precaution to me.
+* He claims that a wizard had hired him to find an object of great magical power, and had given him a stone to direct him to it, like a compass.
+* The compass is curious, because it has several options of things to search for. One of them points directly at my heart, no matter how it's held.  I wonder if this is related to the orb that sent me here.
+* A while later, we are joined by the rest of the paladin's group:
+	* a bugbear cleric named Kurst, who I later learn worships The Lady. The contradictions about with this ... creature?
+	* a human wizard named Auster, who's a librarian, which seems odd.  Librarians aren't typically found in ship chases to abandoned castles on remote island jungles.
+	* a dwarf cleric named Dergan
+* We find a container that produces unlimited soups, and use it for supper as we all prepare to camp for the night.
+* Before turning in, I use the gem to scour the basement for where this item similar to the orb might be. I find a hidden passage way that leads into the ground, then return upstairs to camp for the night.
+### _Moved to Wednesday Wonders Campaign_
 ### Session 10 (2023-Sep-09)
 * Now we're headed back to Stoneforge for someone that can open the chest for us.
 * We head back to the inn where the assassins struck previously, because who doesn't want free room and meals.
