@@ -7,7 +7,7 @@ A god of Justice
 ##### Mystra
 A goddess of magic
 ##### Iune
-A goddess of knowledge. After a headwound, went insane and is now know as The Mad God
+A goddess of knowledge. After a headwound, went insane and is now know as The Mad God. Stays on the hill where her temple is situated in the city of Lakeside. Iune's has made her home plane this plane, unlike other gods.
 ##### The Lady
 A goddess of redemption
 

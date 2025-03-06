@@ -2,6 +2,104 @@
 ### Quick Summary
 * Finally some straight answers
 
+### Session 16 (2025-Feb-06)
+* After returning to the Deathseeker guild, I ask the crew if they know where the main Rockton library is.
+* The library itself on Rockton's 3rd tier, in a relatively posh area. The door is tucked away in an alley, curiously positioned directly behind a rare book store with six guard surrounding it. I have to wonder if someone in the library is feeding things to the bookstore on the sly for some gold.
+* We enter and are greeted by an aarakocra librarian.  As we walk in, a spell is cast on us that detects intention, presumably for people that are trying to steal. We tell the librarian that Versagax told me to speak to the head librarian.
+* The librarian goes into some kind of trance, and a few moments later, a yellow portal opens, and we step through.
+* We emerge from the portal over a lake of lava. A moment later, we appear in an office with books on every wall. 
+* The head librarian laughs at his joke illusion. His sense of humor doesn't set the best tone.
+* I fill him in on why I've come there. He pauses, and his eyes glow green, then he confirms that I am fated, but doesn't seem to be all that surprised...more mildly interested.
+* He says that was one of the elemental titans last jokes on the gods, and that fated don't show up much anymore because the gods tend to hunt us down and kill us.  Which does seem to be my experience.
+* I ask why the gods don't just "wish" me out of existence. He says this reality belonged to the titans before the gods showed up. Even though they don't control it, but they can protect their own from higher magic. And why I won't get a meteor swarm on my head or great wyrms falling from the sky.
+* I ask about the other gem libraries.
+	* Two are missing
+	* Rockton has one
+	* Lakeside has one, but Iune guards access to it. 
+	* Greenstone, the elf city. 
+		* Greenstone's current ruler is "quite evil" and only controls the tower in the center of the city, but that tower is where the library lives. The rest of the city was conquered by the orcs, after the chromatic dragons crushed Greenstone. 
+		* Those who control the city have enough power to keep the queen in the tower, but not enough to take it from her. The librarian says getting that gem would require breaking in to one of the most secure towers in the world.
+	* Both cities of the dragons have one.
+		* He suggested the chromatic dragons might be more amenable to letting me use their gem library, provided I can provide some service that they can't do themselves.
+		* Because the metallic dragons are ruled by a brass dragon, they're less likely to share access to their gem library.
+* The gem libraries specialties are:
+	* The gods and their realms
+	* All of the explored planes the empire have intervened in
+	* Fiendish planes and their domains, demons, devils, and their gods.
+	* The original planes and great races of this world
+	* Planes that don't have rulers or gods, like shadowfell, limbo, or pocket universes
+	* The other two are unknown, they were lost before the creation of the empire.
+* The librarian has only "been around" since the creation of the empire. I'm not sure what he is, but it isn't the human he appears to be.
+	* The empire was created almost 3,000 years ago according to him.
+* Orcus is killed and gone, Set is the name of the yuan-ti that is the new god of the undead.
+* The head librarian is able to update the gems as well. He says he usually waits a couple of centuries before updating the stones.
+* I ask about The Lady
+	* I ask about the dichotomy of a god intentionally seeking out fated, when fated are specifically made to foil the plans of the gods
+	* She has gained power by setting many fated on a path, but he doesn't know for sure.
+	* Only been around for a couple of hundred years, and is in the pantheon of Tyr.
+* I ask about the titans that escaped
+	* The fire titan went back to the star, but it can return in a thought.
+	* The water titan is in the ocean, and is responsible for the leviathans in the ocean.
+	* He also volunteers that the earth titan is alive in the ruins beneath his ancient city along the coast, halfway between Rockton and Lakeside.
+* I ask about Iune, and he warns me that she's very erratic.
+* The Lady gains power from both redeeming people and from the act of redemption. She also gains power from the fated based on how they may change reality. He says fated are also called 'reality carvers'. Gratitude directed toward the fated she redeemed is transferred to her as power.
+	* I ask what kind of boost would she get if she redeemed a god.  He said that would be a massive boost, she would become a greater god instantly. Doing so, however, would be difficult since her current power isn't quite up to even lesser gods. 
+* I ask about locating the missing gem libraries. I ask about the locator we picked up that pointed to the crown jewels.
+	* He asked if that's how we found the one in my chest.  I'm rather surprised he knows something's there.
+	* I tell him briefly how I went to someone that helps me with magic and when she opened the chest and I touched what was inside, I woke up on an island half a world away.
+	* He asks if the woman was Riga.
+		* He says to tell Riga he said hi. I ask what his name actually is, and he poses a riddle to us before he'll tell us his name.
+		* Issy asks him if he knows why her brother was banned from the library. He tells her, then Issy asks if he knows what her brother tells others what got him banned from the library. Which he doesn't know.
+		* His name is Naptha
+	* The crown jewels reappeared when the emperor died.
+		* The crown jewels all resided inside the emperor before he died. When he died, they were cast out into the world. There are as many people looking for the crown jewels as there are looking for the fated.
+		* The jewels are not physical jewels, but adding and removing them from a person is a magical feat.
+		* The one in my chest, "the gray orb," gives me the ability to be unaffected by the special abilities of the undead (though not the spells they may cast or abilities granted by gods)
+	* He tells us the detector can be used to find the gems as well as the crown jewels. It can be calibrated to find whatever we want. We just have to think about it. But it only works on items of power.
+	* I ask about how he knows Riga
+		* He says "they go way back"
+		* He also knows I've seen her true form, but not to be concerned. "She does a lot of good in this world," and that she'll offer a fair game of chess.
+		* He says she has a great deal of knowledge about very powerful things.
+			* She may have known I was to be fated, before I was actually fated.
+			* In a discussion about how we acquired it, he pays Issy's brother a compliment, saying he may be a liar, rogue, thief, and a conman, but he does have a good heart, unlike her older brother.
+		* I ask if there are others like Riga. He says he does, but doesn't think they'd be of use to us yet.
+		* I ask why the jewel sent me to a remote island when I touched it. He said he doesn't know, but its better to ask Riga. 
+		* She was an enchantress once, and used to make "things like that"
+		* She was involved in the creation of the kingsblades for the Emperor
+		* The Emperor was created by the gods. Originally, the gods fought constantly, so they all granted a portion of their power to a mortal that was fair and just. He was able to call upon that power to keep gods in check, as a balance point.
+			* In doing so, he kept the peace between the gods
+			* The power of the gods is in the scepter, whomever wields it has a fraction of the power of all of the gods as well as immortality.
+			* The gods can't touch the scepter, so they want a follower to get it so they can sway everything to their way.
+* I ask how he updates the gems.
+	* He says he summons them to him
+	* The title "Grand Librarian" isn't a Rockton title, it's an Imperial title. The disaster happened 1,000 years ago, and he's at least 3,000. Meaning he was Grand Librarian for the empire for 2,000 years.
+	* He's not able to summon the lost gems.
+	* He says "Lets say I have a lot in common with other immortal beings"
+	* I ask, since he's old enough to have lived during the empire, and clearly knows magic, why is imperial magic considered lost and rare?
+		* There are libraries that aren't sitting on the streets in the city.
+		* There's an implication the rare bookstore in front of the library is actually a front. They buy imperial magic spellbooks and such, then give it to Naptha to secret away.
+	* He makes an offhand comment that there are magics more powerful than imperial.
+* Before we leave, he tells us to give his regards to Grum, the emperor of Rockton, and it may produce more cooperation from him.
+* On the way back  to the Deathseekers Guild, Issy stops off at the temple of Tyr to give her report. I'm surprised I'm not shaken down for a donation to enter.
+	* While there, Issy has been granted a new rank, and is given a letter. The letter states she is discuss this with no one except the writer (signed by Grum) or the empress.  She is to travel with me, try to gain my favor, help him to have a favorable opinion of Tyr, Issy, and the city of Rockton, and help him in every task that does not directly threaten the above three.
+		* She probably shouldn't have read that aloud to me.
+* We return to the Deathseeker's guild to find Durgan. 
+	* Durgan has acquired a sack that produces an endless amount of whatever item is placed into it.
+	* We use his magic map to teleport to Outer Stoneforge.
+* 
+* Future Questions:
+	* If Riga knew I was to be fated before I was resurrected, how did she know?  If there's a way to detect, why doesn't The Lady do the same thing?
+* Future Goals:
+	* Ally myself with the earth titan
+	* Redeem Iune
+	* Seek out the two lost gem libraries
+	* Seek out the other crown jewels
+### Session 15 (2025-Jan-23)
+* After returning from the library, met with the others I accompanied to Rockton.
+* Issy and I head out for some shopping. We separated, and I found a merchant that responded to a subtle thieves cant, who in a roundabout fashion directed me to the local thieves guild.
+* Close to the docks, at a bar with surprisingly good ale, the bartender suggests I might enjoy the beverage more in the back room (after another cant sign). 
+* Did some shopping of my own, picking up some thieves kit, particularly a good disguise kit. With all the interest in me lately, and evidently gods putting out assassination contracts on me, the need to blend in without my own face is increasing.
+
 ### Session 14 (2024-June-27)
 * We question the captain, because I suspect he may have let the rogue go. Issy surreptitiously casts zone of truth, while I use my helmet to detect surface thoughts. We determine that he's got some bit of scallywag in him, but doesn't seem to have intentionally conspired with Issy's brother to allow him to escape.
 * We arrive at the dock, and no one is waiting for us. Not the wizard that had hired the rogue, nor the kings of Rockton or Stoneforge.
