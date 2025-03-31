@@ -1,0 +1,1 @@
+A copper dragon who was the head librarian of the Imperial Empire. Now resides in Rockton.

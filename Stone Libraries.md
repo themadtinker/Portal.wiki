@@ -4,3 +4,20 @@ Once created, stone libraries are only able to be updated by a few individuals. 
 ### Religion (Emerald)
 The librarian that resides within this gem refers to himself as "The Great Librarian Versagax", a bespectacled male elf with a severe countenance,  and claims the stone has existed for 3,000 years.  This may actually be longer, as it is unclear when he made the claim if he was aware that Portal had been destroyed almost 1,000 years prior.
 
+This stone library contains knowledge of the religions of the Imperial Empire, and resides in the library of Rockton.
+
+### Remaining Stone Libraries
+Other stone libraries exist. The following locations have a stone library, though which stone library is in each location is unknown.
+* Greenstone Tower, guarded by the Queen of the Tower
+* City of Lakeside, guarded by Iune
+* City of the metallic dragons
+* City of the chromatic dragons
+
+ The remaining stone libraries cover the following topics:
+* Gods and their Realms
+* Explored Planes in which the Empire has intervened 
+* Fiendish Planes, gods thereof, demons, devils
+* The Original Planes
+* Planes without Rulers
+* Missing Stone Libraries
+

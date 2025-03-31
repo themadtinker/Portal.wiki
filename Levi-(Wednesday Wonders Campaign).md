@@ -2,6 +2,54 @@
 ### Quick Summary
 * Finally some straight answers
 
+### Session 18 (2025-Apr-03)
+### Session 17 (2025-Mar-06)
+* We arrive at the teleportation ring in Outer Stoneforge
+* As we move toward the city, we spot an army being formed.  We also saw an army in Rockton before we left. Something's brewing. There are troops from Afar and Vermillion (on Ost) as well.
+* I lead us to Riga's home.  Before we go in, I warn the others that Riga isn't what she appears to be, whatever they may see, Riga should be considered an ally.
+* A table and refreshments are prepared for us already.  Issy notices that this home is hallowed ground, and that Riga is undead.
+* I tell Riga the story of what's happened to me since I last saw her, which is her price for help.  She confirms my suspicion that Naptha is a dragon.
+* I asked if she made the crown jewels, but she says she only lent expertise to others who crafted them, and that she designed the boxes.
+	* She won't reveal how many jewels there are. She says that only someone with the scepter of the Emperor can safely wield all of the jewels.
+* I ask how she knew I was fated before I died and became fated, even when gods don't know.  Her reply is "blind spots." The titans curse actively prevent the gods from learning that. 
+	* The gods aren't able to see me by magical means. When a fated is created, a pulse of energy alerts them, but they aren't able to detect my location (aside from mundane means).  Riga is unsure how The Lady knows.
+* Riga opens the chest for us by seeming to turn invisible tumblers.
+* It's the crown jewel of defense. I convince Issy to take it.
+* In payment, Riga asks me to relay to the Lady that she would like to invite her for tea.
+* I notice the chest is gone.
+* I lay out four possible directions to go from here:
+	* Find gem libraries, hoping they have some information that will help
+	* Find other crown jewels, for protection against most gods trying to kill me
+	* Try to heal Iune and make her sane again, a redemption which would massively power The Lady, who presumably would be able to offer more protection.
+	* Find the earth titan to ally myself with it, since my condition is partly its doing, maybe it will have some ideas. 
+* We use the detector gem, on a lark, to try to detect the scepter.  And it points to the east, which is roughly where the city of Portal was.
+	* Issy is strongly against the plan to go to Portal for the scepter.
+	* Riga concurs, saying there are demons and devils are still there, and a magical barrier that keeps them from escaping. The explosion from Orcus's death freed a tarrasque, which roams the ruins of Portal.
+* The earth titan city of halfway between Rockton and Lakeside, where Iune resides.
+* Riga mentions that if the Emperor's Council was around, they might be able to devise a way to heal a god, in a manner similar to how they created the gnomish kingsblade that can kill a god. There were 10 on the council, only two remain.
+	* The great wizard, passed "a few years ago" and had some part in creating the new god of the undead, Set
+	* Riga
+	* Naptha 
+* Riga speculates that to heal a god, a similar sacrifice would need to be made as was done for the gnomish kingsblade, suggesting the greatest mortal healer in the empire would need to sacrifice their soul, becoming immortal within the item.
+* We decide to attune the finding gem to the stone libraries, hoping they have some information that may lead us to healing a god.
+* Regardless of the success of that, we'll then go to the earth titan's city to speak to him. 
+* We'll then move on to Lakeside to speak with Iune, and hopefully get permission to use her stone library.
+* As we attune the finding stone, it spins and indicates the following stone libraries, all from Stoneforge
+	* Due north (One of the dragon cities)
+	* Almost due north, just a few degrees off (One of the dragon cities)
+	* Northeast (Greenstone Tower)
+	* Due east (Driftwood)
+	* Southeast (Rockton)
+	* Due south (Lakeside or Afar)
+	* Known locations are Greenstone Tower, the dragon cities, Rockton, and Lakeside.
+	* Afar and Driftwood may be the location of the missing stone libraries
+* We opt to go to Afar first, as it will likely be less dangerous. 
+* Durgan's map is able to take us to Afar.
+* We appear in the courtyard in front of the great palace in Afar.
+
+Future Questions:
+* How does The Lady know things about fated that she shouldn't be able to know as a god?
+* 
 ### Session 16 (2025-Feb-06)
 * After returning to the Deathseeker guild, I ask the crew if they know where the main Rockton library is.
 * The library itself on Rockton's 3rd tier, in a relatively posh area. The door is tucked away in an alley, curiously positioned directly behind a rare book store with six guard surrounding it. I have to wonder if someone in the library is feeding things to the bookstore on the sly for some gold.
@@ -94,6 +142,7 @@
 	* Redeem Iune
 	* Seek out the two lost gem libraries
 	* Seek out the other crown jewels
+	* Find the scepter
 ### Session 15 (2025-Jan-23)
 * After returning from the library, met with the others I accompanied to Rockton.
 * Issy and I head out for some shopping. We separated, and I found a merchant that responded to a subtle thieves cant, who in a roundabout fashion directed me to the local thieves guild.
