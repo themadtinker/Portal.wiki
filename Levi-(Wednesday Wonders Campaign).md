@@ -3,6 +3,31 @@
 * Finally some straight answers
 
 ### Session 18 (2025-Apr-03)
+* We visited the temple of Tyr so Issy could check in and inform them of her presence
+* We're led to the head priest of Tyr, a silver dragonborn, who asks what we're doing in Afar.
+* I play it fairly close, telling him we're looking for a lost stone library, but decline to answer his question on why. 
+* He uses some form of portal in his office window to request that someone come to guide us to the Afar library vault.  About half an hour later, a human inspector librarian named Kyra arrives to lead us there.
+	* The library is about four blocks away. She explains that she is part of some kind of exchange program with librarians between Rockton and Afar. 
+	* I ask about what an investigator librarian is, her answer makes me think of some kind of adventuring archaeologist focusing on books.
+* We arrive at the library, and there's a minor disagreement between Kyra and the receptionist, who tries to pry into what we're doing and shake us down for coin (of course).
+* In the center of the large room, there's a glowing orb, with 8(?) wizards and sorcerers concentrating on it. I ask what that is, but Kyra continues leading us further into the library
+	* She uses gems in the wall to open a staircase that leads fairly far down into the earth. At the bottom, we come to a set of gems on the wall that look like a star.  She presses 3 of them and unlocks a door.
+	* Once inside, she explains the orb is "the disturbance".
+		* A follower of demigorgon tried to open a portal to its plane, but several dragons happened to be there at the time and disrupted him. As a result, the orb didn't go to the expected destination, and horrific beings from another universe came out. 
+		* From the sound of it, it took some time to get it contained, and now 8 mages man it at all times to prevent anything from passing through, and that the orb is a permanent portal.
+* In the vault, there is a large hole in the floor that leads to the underdark.  Centuries ago, the hole was formed  and the stone library stolen from it. They don't know who did it, why they took it, or why they left other magic items and spellbooks of my greater power.
+	* She mentioned that rumors say the stone library held the knowledge of how Grumpsh formed the planet.
+	* She also speculates that, since the walls were formed from the same Imperial stone we've seen in the rest of the city, that an orb of destruction was used to form the hole in the floor.
+* We go down the hole, which has had stairs built, and at the bottom is a wall with various defensive weapons and warforged guarding the new entrance. 
+* We approach the door, and a warforge guard unbars the door and allows us to pass
+	* Outside the door, we follow until the wall is just out of sight and see the path splits into 8 different directions.
+	* All but one of the directions has old footprints.
+	* The locating gem, which is still attuned to all of the stone gems, points down the tunnel with no footprints.
+* We go down the tunnel not taken, and find a cave-in. It appears at some point someone attempted to clear it, but made little progress.
+* I opine that the magi staff's passwall spell might assist.
+
+
+
 ### Session 17 (2025-Mar-06)
 * We arrive at the teleportation ring in Outer Stoneforge
 * As we move toward the city, we spot an army being formed.  We also saw an army in Rockton before we left. Something's brewing. There are troops from Afar and Vermillion (on Ost) as well.
