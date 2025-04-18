@@ -2,6 +2,29 @@
 ### Quick Summary
 * Finally some straight answers
 
+### Session 19 (2025-Apr-17)
+* I use the passwall spell from my Staff of the Magi to try to pass through the collapsed rubble.
+* After two passwalls, we come to a permanent wall of force.  Durgan is able to dispel it and we continue down.
+* After about 150 ft, we come to a 30x30 cavern, which continues on in a tunnel.
+	* There is a campsite established here that has been abandoned for a long time.
+	* There's a skeleton against the wall. According to Issy, it appears to have been a drow. A magic dagger and shortsword lay beside him, made of a black metal, both being +2 magic weapons. An arrow is in it's spine.  The runes on the arrowhead indicated it's a +3 arrow (would require reshafting) and arrow of spellstoring, which can contain up to one level 5 spell (instant duration).
+	* 
+	* Durgan uses speak with dead
+		* What was he doing here?
+			* Tracking the traitors
+		* Who stole the gem library?
+			* Traitors to Llolth
+		* Why did the traitors steal the gem library?
+			* For information to kill Llolth
+		* Who were leaders of the traitors?
+			* Just one, the heartseeker Onyx
+		* Kyra asks: What is a heartseeker
+			* A ranger of the highest order of drow. They can fire a weapon unerringly into the heart of a living target.
+* We press on through the tunnel and it spirals deeper.
+* We long rest at a small room with a pool of water. Around the pool are six large mushrooms and evidence of camping.
+	* We refill our waterskins from the pool
+* * 
+
 ### Session 18 (2025-Apr-03)
 * We visited the temple of Tyr so Issy could check in and inform them of her presence
 * We're led to the head priest of Tyr, a silver dragonborn, who asks what we're doing in Afar.
