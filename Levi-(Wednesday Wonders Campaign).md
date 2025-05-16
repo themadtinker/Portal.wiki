@@ -2,13 +2,35 @@
 ### Quick Summary
 * Finally some straight answers
 
+### Session 20 (2025-May-15)
+
+* I spot a glint of gold at the bottom of the pool. Once I get in, the pool is deeper than I expected, but not much. I bring the gold thing back to the surface.
+	* Gary's gem says its magic (actually an artifact)
+	* Durgan says it's a ring of invisibility, with no charges needed, but requires attunement
+		* After attuning, I find it's cursed.
+		* I find it 'precious' and don't want to give it to anyone for further analysis
+		* I decide to put it on the necklace of the amulet of proof against detection, since I have two lesser rings of invisibility.
+* We head down the tunnel, probably dropping in elevation by 50 ft.
+	* The tunnel levels off, then goes back up.
+	* Durgan feels a tremor and tells us to run
+	* A bulette dives out of the wall, but misses us. 
+	* We continue running, roughly 700 ft.
+	* Another 500 ft and the bullet dives out of the wall again, but misses.
+	* The bulette takes a big bite from Durgan, and I get a scorching ray to hit it.
+	* We keep running. It took durgan's foot, so Issy dismounted and put Durgan on her war horse.
+	* We continue another 800 ft.
+	* We see an opening ahead into a cavern with a village.
+		* The village is made of black basalt and slate gray.
+		* At the entrance, we pass a magical barrier, which the bulette can't seem to cross.
+		* Issy sees a transparent image of people emerging from the village surrounding us, all invisible. 
+		* She tells us we're surrounded by drow.
+
 ### Session 19 (2025-Apr-17)
 * I use the passwall spell from my Staff of the Magi to try to pass through the collapsed rubble.
 * After two passwalls, we come to a permanent wall of force.  Durgan is able to dispel it and we continue down.
 * After about 150 ft, we come to a 30x30 cavern, which continues on in a tunnel.
 	* There is a campsite established here that has been abandoned for a long time.
 	* There's a skeleton against the wall. According to Issy, it appears to have been a drow. A magic dagger and shortsword lay beside him, made of a black metal, both being +2 magic weapons. An arrow is in it's spine.  The runes on the arrowhead indicated it's a +3 arrow (would require reshafting) and arrow of spellstoring, which can contain up to one level 5 spell (instant duration).
-	* 
 	* Durgan uses speak with dead
 		* What was he doing here?
 			* Tracking the traitors
@@ -23,7 +45,7 @@
 * We press on through the tunnel and it spirals deeper.
 * We long rest at a small room with a pool of water. Around the pool are six large mushrooms and evidence of camping.
 	* We refill our waterskins from the pool
-* * 
+	* 
 
 ### Session 18 (2025-Apr-03)
 * We visited the temple of Tyr so Issy could check in and inform them of her presence
