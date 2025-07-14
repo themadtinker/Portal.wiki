@@ -12,7 +12,7 @@ A goddess of knowledge and sister of Shar and Mystra. After a headwound, went in
 A goddess of redemption. Was previously a mortal and rose to godhood by her own power. The specific method is unknown to even her, as gods lose memory of their mortal lives when they ascend.
 
 ### Other Gods
-##### [[Shar-(Diety)|Shar]]
+##### [[Shar (Diety)|Shar]]
 ##### Set
 A god of the undead, replacing Orcus
 ##### Grumpsh
@@ -21,3 +21,5 @@ A god of orcs
 ##### Orcus
 Former god of the undead. Was permanently killed by the Gnomish kingsblade, which created an explosion that destroyed the city of Portal.
 
+##### Moradin
+Got of Knowledge

@@ -1,0 +1,2 @@
+A drow village that operates as a haven for drow fleeing the worship of Llolth.  The head priestess of the village, Onyx, is a follower of the Lady. 
+The city is situated in a cave near the charred wasteland where the fire titan was slain.

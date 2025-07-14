@@ -6,6 +6,12 @@ The librarian that resides within this gem refers to himself as "The Great Libra
 
 This stone library contains knowledge of the religions of the Imperial Empire, and resides in the library of Rockton.
 
+### Celestial Beings (Emerald)
+In a hidden location, stolen from the city of Afar.
+>Resides in the ashland wastes where the fire titan was defeated. It was stolen by the residents of the city of Pyra from Afar.
+
+The library contains information on celestial beings, both gods and primordial titans.
+
 ### Remaining Stone Libraries
 Other stone libraries exist. The following locations have a stone library, though which stone library is in each location is unknown.
 * Greenstone Tower, guarded by the Queen of the Tower
@@ -20,4 +26,6 @@ Other stone libraries exist. The following locations have a stone library, thoug
 * The Original Planes
 * Planes without Rulers
 * Missing Stone Libraries
+
+
 

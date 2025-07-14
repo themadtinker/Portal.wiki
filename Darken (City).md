@@ -1,0 +1,1 @@
+The main drow city for followers of Llolth, and capital of the drow empire. Llolth herself resides here.

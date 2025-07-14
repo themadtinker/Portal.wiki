@@ -1,7 +1,150 @@
 ## Wednesday Wonders Campaign, aka Library Quest
 ### Quick Summary
-* Finally some straight answers
+* The titans are alive
+* * Questions:
+	* Why can I hear the fire titan when others, even fated or crown jewel holders, cannot?
+	* Are religion and celetial gem libraries really both emeralds?
+	* How did the Lady see the village of Pyra to redeem them with all of the protective magic it has.
+	* How does the Lady see the fated?
+	* How does the Lady identify a fated before they die?
+	* Was the Lady fated before she ascended?
+		* Does the Lady remember her mortal life?
+	* Why don't I feel the loss of a connection to a god when I visit the elemental planes?
+	* What is the Lady's connection to the titans?
 
+
+### Session 22 (2025-June-26)
+
+* The library gem is mounted on the primordial communication crystal.
+* A gem mounted in the black crystal holds the stone library of the celestial beings.
+* Issy touches the library stone to see what the experience is like.
+	* She asks about a map of Portal, and is shown a world map, with the city existing on Ost, Nord, and Westin simultaneously. 
+	* Then she is shown an image of the portals that connect the cities, with armies and commerce traversing the portals. 
+	* The scepter and the city of portal seems to exist in 3 places at once.
+	* The portal can also allow travel to other planes, and Issy is shown the emperor leading armies to other worlds and demanding surrender. Those who don't surrender, including gods, are destroyed. The who do surrender are brought back to Portal.
+	* Something from another world emerged through the Portal and killed the emperor. It destroyed the city, but never left it. No one knows how it was able to enter Portal from another world, or why after conquering the city and destroying the emperor, it didn't try to conquer the rest of the world. 
+	* The librarian tells Issy that there was a rumor that the world's greatest assassin killed the emperor, but also said that was patently false and ridiculous. Wizards charged with the protection of the emperor survived and were able to relay what happened and that a being from another plane had invaded.
+	* When Orcus was killed in the ruins of Portal, the explosion released a creature that had been captured and used to power the portals, and presumably still roams the area.
+* Issy exits the gem, and I enter.
+* The librarian appears to be a human woman. 
+* I ask if she knows of a way to heal a god.
+	* She says normally a god will return to their home plane to heal.
+	* She knows of a few ways mortals can invoke healing for gods, but they are unpleasant.
+		* Demonic gods can be restored through the sacrifice of innocents.
+	* I tell her I'm specifically inquiring about Iune. She tells me the would Iune has doesn't heal due to the manner in which it was inflicted. 
+	* The sword  of the god Tempest (lesser god of war and storm in the human pantheon) caused the wound. Any wound it inflicts is magically prevented from healing.
+	* The librarian does not believe destroying the weapon will restore the wound, as Iune and Mystra would have tried this.
+	* The librarian tells me a story of how Shar convinced her sisters Mystra and Iune that another god was going to conquer Portal, while also convincing Llolth to attack Portal from the underdark. Tyr battled Llolth while Tempest stood guard over Portal, fending off the attacks of Mystra and Iune. 
+	* By the time Tyr figured out what has happening, Tempest had already dealt the would to Iune.
+* I speculate that perhaps I'm better off trying to trick Llolth and Shar into healing Iune. Let them do the grunt work of figuring out how to get that to happen. 
+	* Since I'm fated, and therefore unseen to the gods and a wildcard to their plans, I could find some ruse to make them think they need something only Iune knows, but the insanity cloaks it.
+* I switch over to asking about the titans.
+	* the librarian is aware all of them are alive. She says titans can't truly be killed, only wounded to the point that they can no longer manifest.
+	* I tell her that each of the titans told me I needed three scepters.  She said the emperor's scepter was also known as the scepter of the three intersections.
+		* This name comes from the fact that there are 8 ley lines that intersect in the world at 3 locations.  And those locations would be the cities of Portal on each continent.
+	* After some discussion, the librarian admits that the scepter might heal Iune, since they titans believe it will restore Pyra.
+* Discussing the Lady, the librarian is puzzled that she is able to see the fated, and suggests she is something more than a goddess. I ask if she could have been fated before she ascending to godhood.
+* She also lets slip that there are fated in the village of Pyra.
+* I ask about fated who are clerics or paladins, and how their god would see them if they can't see fated. She said it would be unlikely that they would be granted spells in such a case.
+* Librarian's name is 'Knowledge'
+* I exit the library and immediately ask Onyx if any of the fated in the village have touch the crystal.
+	* All of them have, and none have heard the voice. Onyx reveals that she is also fated.
+	* I can only thing of two things that make me unusual, the crown jewel I have, and my status as a fated.
+	* Issy also has a crown jewel, but didn't hear the voice.
+	* Other fated don't hear the voice.
+### Session 21 (2025-June-12)
+* The drow that appears to be in charge addresses us, but I don't understand the language. Durgan seems to be the only one of us that does. He replies in undercommon and begins translating for us.
+* They want to know why we're here, and I respond that we are looking to consult a gem that passed this way.
+* She looks at me with a raised eyebrow and begins speaking in common, asking 'How do you know of this gem?'
+	* As a bit of levity, now that I realize the drow priestess can speak common, I respond with "Oh, you speak common, 'Hey, how ya doin buddy?'"
+	* Stick-in-the-mud-Issy does not approve
+* The priestess asks if we're working for the servants of Llolth and she stamps her staff on the floor
+	* Issy replies no, and shows a symbol of Tyr
+	* The priestess asks us all to answer.
+	* All of is reply no as well.
+	* When Kyra the librarian replies, a red glow appears around the librarian.
+	* The many drow fill her with crossbow bolts immediately.
+	* Issy shoots an arrow in her too afterwards, just because?
+* I turn to Issy and suggest she needs to have some words with Tyr's church in Afar, since they assigned us a Llolth worshipper as a guide.
+* Several drow take her body away, and we're assured her belongings will be returned to us, but they need to interrogate the body, but it will take some time to prepare.
+	* I ask if we can be present, because I have some questions of my own.
+* We're asked if all of us are worshippers of Tyr.
+	* Durgan opens his cloak to display the symbol of Moradin, god of knowledge.
+	* I hem and haw, and say the closest answer to that would be the Lady
+		* Both of her eyebrows go up this time.
+* They lead us to guest quarters in the village.
+	* The streets are lit with hooded lanterns, making the streets visible, but the city itself is only dimly lit.
+	* In the center of town is a large common building that may be a religious center.
+	* Once we reach the building, we find it to be unique in the town. All of the other buildings are hewn from black basalt, but this building is made of white marble.
+	* At the top of the building is an outline of a white daisy, indicating it's a religious building dedicated to the Lady.
+	* She instructs us to rest and they will come for us when it's time to interrogate the librarian.
+	* When I ask about how many people here know of the Lady, Issy replies that probably more people here know about her than in the city above.
+	* Once Durgan is on a bed, the priestess heals him and casts regeneration to begin restoring the foot that was lost to the bulette.
+	* I can't decide if I'm more surprised to find a building dedicated to the Lady, or that a very high level priestess cast a very high level spell, and didn't try to charge us through the nose for it.
+* The priestess tells us that we're no longer beneath the city of Afar, that we've left the island of Afar some time ago. 
+	* We conjecture that the point where we began going up in the long tunnels is likely where the "teleport" happened.
+	* The priestess says the magic is very subtle, and they cannot detect it.
+* While resting
+	* After some experimentation, I find the ring applies invisibility at all times when worn. I decide to remove it from the necklace and put it in my pocket so I can reach it more easily.
+	* I use remaining spell slots to refill the staff of the magi.
+* When we awake the next morning(?), there is a crutch sized for Durgan.  Inscribed in it is 'community crutch, property of the village of Pyra'
+* As we exit the building, a drow is waiting for us to lead us to the interrogation.
+* We arrive to find a ritual circle set up, and are told that speak with dead will be active as well as zone of truth. While the dead cannot lie and cannot be compelled to answer, it is possible to ask questions and be assured any answer we get will be truthful. We'll be able to ask as many questions as we like.
+	* The priestess must ask the questions, so we direct all questions to her.
+	* Kyra had direct contact with Llolth, and was not associated with any other Llolth worshippers.
+	* Had not reported our location to Llolth
+	* There are no other Llolth worshippers in the library of Afar
+	* Kyra has 'always been a follower of Llolth'
+* I postulate that we could take the skull to a temple of Tyr so they could question how Kyra infiltrated them.
+* In the discussion on how bad that idea is, we learn that the cavern is protected from scrying, even from gods.
+	* the priestess burns the corpse to ash, and a page sweeps it up and carries it away
+* They have a feast
+	* I ask about the heartseeker Onyx. The priestess tells us that she killed him.
+		* She claims Onyx was overcome with a cursed item that changed him into an ally of Llolth. The item was his lucky coin that somehow became cursed.
+	* They have been here almost 700 years.
+* A drow brings in a chest, containing Kyra's belongings.
+	* a device for charming others was cursed and destroyed.
+	* others are well made and the magic is "quite well shielded"
+	* using detect magic, none of the items appear to be magical, and on close inspection, only seem faintly magical.
+		* Ring of lesser spell storing (1 fireball spell)
+		* +2 dagger of returning
+		* scroll case made of ivory, empty. there is some form of enchantment with evocation.  on closer inspection, there is a rune that says "light". Durgan suggests the word might be the trigger word.
+* Conversation turns to the library stone.
+	* I ask how they came to have it
+	* They stole it to hide a secret from Llolth. A secret that "will undo Llolth" someday.
+	* I ask who they followed before the Lady, and she smiles and says "you will see"
+		* The lady redeemed them and gave them a place to go in afterlife
+		* The "being" they worshipped before had no afterlife, and they would be reborn as something else.
+		* With all of the protective magic to keep this place hidden, I ask how the Lady found them.
+			* The priestess says that's something the Lady has refused to answer.
+* The priestess leads us out of the cavern 
+	* An illusion is dispelled that appears to be a solid rock wall.
+	* On the other side is a small woodland leading to an ashy wasteland. 
+	* She explains that this area is the "resting place" the fire titan.
+	* We are in the southern part of the continent of Westin, where no city-state claims.
+	* In the distance is a large black crystal that pulses, rising from the earth, roughly the size of a 10 story building, with a red glow that pulses.
+		* She says "May I introduce you to the titan Pyra"
+		* When I say that I thought the fire titan went back to the star, she says "that is as they wished"
+		* Pyra is dead, but her essence remains. This is where Llolth slew her, but dares not return there.
+		* I ask how she knows Pyra is dead.  She replies that that is easy to find, and instructs me to touch the black crystal.
+		* When I touch the crystal, I find myself in a plane of fire. On the ground before me is a female humanoid shape composed of fire.
+			* I hear in my mind a beseeching voice saying "Return me".  
+		* A moment later, I'm back where I was.
+		* I ask Onyx what she experiences when touching the crystal. She describes everything I did, except the voice.
+		* Onyx claims none of the others who have touch the crystal have heard anything.
+		* Issy touches the stone and has the same experience as Onyx.
+		* Issy describes feeling a complete loss of her connection to Tyr while there.
+			* I did not feel any interruption in my connection to the Lady while I was there.
+		* I suggest we all touch it at the same time, but Issy refuses to try it again.
+		* I touch it again to ask "how", but only hear "return me".
+		* Onyx tells me the other titans have assured her that the fire titan is dead. She volunteers that the other titans are who they served before the Lady found them.
+		* I ask how they communicated with the other titans, and she tells me to say the name of a titan before touching the stone. 
+		* I speak to each of the titans asking how to restore Pyra.
+			* Aqua(m) says "You must gain the sceptre"
+			* Petra(m) says of the sceptre "We don't know where it is, only that it is the most treasured of the gods"
+			* Maelstrom (f), or Storm, says "It lies someplace within the center of power in three parts"
+* The priestess introduces herself as Onyx when I offer my name. 
+	* I ask if she killed herself, remembering her story about the heartseeker. She laughs and says Onyx is a common name, like John. for humans. 
 ### Session 20 (2025-May-15)
 
 * I spot a glint of gold at the bottom of the pool. Once I get in, the pool is deeper than I expected, but not much. I bring the gold thing back to the surface.
