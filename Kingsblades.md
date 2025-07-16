@@ -8,7 +8,7 @@ If the bearer dies and is resurrected, they will acquire traits of the race for 
 Known as "Leafcutter," grants haste to the wielder and gives 1 extra action per round.
 
 ## Gnome
-According to rumor, it is known as the sword of death. Anything killed with this blade dies, including gods. It is this sword that killed Orcus and destroyed the city of Portal
+According to rumor, it is known as the sword of death. Anything killed with this blade dies, including gods. It is this sword that killed Orcus and destroyed the ruins of the city of Portal
 
 ## Goblin
 Intended to strike down tyrants. The goblin kingsblade allows an accepted wielder to become completely undetectable. When they wish, they are undetectable by visual, auditory, scent, scrying, or any other methods. Even gods are unable to circumvent this ability.
@@ -27,7 +27,6 @@ To the wielder, it looks like a standard +3 goblin scimitar, with a black steel 
  * Will you work for the good of all?
  * Will you attempt to destroy the enemies of the empire?
  * Will you put the good of the empire above all else?
- 
 #### Creation
 The Emperor's champion, the greatest warrior in the empire, had to give up his soul to be imbued in the sword.
 

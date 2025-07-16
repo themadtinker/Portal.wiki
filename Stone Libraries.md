@@ -7,10 +7,13 @@ The librarian that resides within this gem refers to himself as "The Great Libra
 This stone library contains knowledge of the religions of the Imperial Empire, and resides in the library of Rockton.
 
 ### Celestial Beings (Emerald)
-In a hidden location, stolen from the city of Afar.
->Resides in the ashland wastes where the fire titan was defeated. It was stolen by the residents of the city of Pyra from Afar.
+In a hidden location, stolen from the city of Afar. The library contains information on celestial beings, both gods and primordial titans.
+Spoiler:
+<details>
+It is mounted into the titan communication crystal, which resides in the ashland wastes where the fire titan was defeated, near the cave entrance to the village of Pyra. It was stolen by the residents of the nearby village from Afar. They claim it contains information that is damaging to Llolth, and want to keep it in a location protected from her.
+</details>
 
-The library contains information on celestial beings, both gods and primordial titans.
+
 
 ### Remaining Stone Libraries
 Other stone libraries exist. The following locations have a stone library, though which stone library is in each location is unknown.

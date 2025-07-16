@@ -1,2 +1,4 @@
-A drow village that operates as a haven for drow fleeing the worship of Llolth.  The head priestess of the village, Onyx, is a follower of the Lady. 
-The city is situated in a cave near the charred wasteland where the fire titan was slain.
+A drow village that operates as a haven for drow fleeing the worship of Llolth.  The head priestess of the village, Onyx, is a follower of the Lady. Multiple fated are said to live within the village.
+It is situated in a cave near the charred wasteland where the fire titan was slain, on the southern part of Westin where no other settlements are found.
+### Tunnel Entrance
+A tunnel from Afar leads to the city. By following a tunnel under the city of Afar deep into the underdark, at some point the traveler is transported to another part of the world via an unknown subtle magic. Near this point, the tunnel begins to rise toward the surface. Onyx has made cursory investigations, but cannot determine the manner of magic that causes this to happen.
