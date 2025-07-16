@@ -1,6 +1,7 @@
 ### Frequently Accessed:
-* [[Wreybar's Log|Wreybar Glittergem (Portal Gone Campaign)]]
-* [[Levi's Log|Levi-(Wednesday Wonders Campaign)]]
+* [[Wreybar's Log|Player-Log-Wreybar-Glittergem]]
+* [[Levi's Log|Player-Log-Levi-Quickfoot]]
+* [[Oxidious's Log|Player-Log-Oxidious]]
 * [[Vieles (City)|Vieles (City)]]
 
 Further pages can be found by expanding the 'Pages' section above.
