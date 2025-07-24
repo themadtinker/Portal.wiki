@@ -11,6 +11,11 @@
 		* Does the Lady remember her mortal life?
 	* Why don't I feel the loss of a connection to a god when I visit the elemental planes?
 	* What is the Lady's connection to the titans?
+* Iune Gambit:
+	* Draft a series of letters, to be delivered to Melody at a fictitious address, under the assumption they'll be intercepted by Llolth.
+	* The first few will describe how I've found that Shar has had a brilliant long-term plot to usurp Llolth's power/portfolio. 
+	* A later letter, badly ciphered, will explain that Iune had known of way to foil that plot, and Shar engineered the Iune's battle with Temptest to prevent her from interfering.
+	* Infer in the letters that Shar's plan is close to completion, but I'm inclined to see Llolth fall, and won't intervene to help Iune.
 
 
 ### Session 22 (2025-June-26)
