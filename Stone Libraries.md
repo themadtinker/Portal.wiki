@@ -6,7 +6,7 @@ The librarian that resides within this gem refers to himself as "The Great Libra
 
 This stone library contains knowledge of the religions of the Imperial Empire, and resides in the library of Rockton.
 
-### Celestial Beings (Emerald)
+### Celestial Beings (Ruby)
 In a hidden location, stolen from the city of Afar. The library contains information on celestial beings, both gods and primordial titans.
 Spoiler:
 <details>

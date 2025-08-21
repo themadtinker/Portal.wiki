@@ -1,21 +1,69 @@
 ## Wednesday Wonders Campaign, aka Library Quest
 ### Quick Summary
-* The titans are alive
-* * Questions:
-	* Why can I hear the fire titan when others, even fated or crown jewel holders, cannot?
-	* Are religion and celetial gem libraries really both emeralds?
-	* How did the Lady see the village of Pyra to redeem them with all of the protective magic it has.
-	* How does the Lady see the fated?
-	* How does the Lady identify a fated before they die?
-	* Was the Lady fated before she ascended?
-		* Does the Lady remember her mortal life?
-	* Why don't I feel the loss of a connection to a god when I visit the elemental planes?
-	* What is the Lady's connection to the titans?
+
 * Iune Gambit:
 	* Draft a series of letters, to be delivered to Melody at a fictitious address, under the assumption they'll be intercepted by Llolth.
 	* The first few will describe how I've found that Shar has had a brilliant long-term plot to usurp Llolth's power/portfolio. 
-	* A later letter, badly ciphered, will explain that Iune had known of way to foil that plot, and Shar engineered the Iune's battle with Temptest to prevent her from interfering.
+	* A later letter, badly ciphered, will explain that Iune had known of way to foil that plot, and Shar engineered the Iune's battle with Tempest to prevent her from interfering.
 	* Infer in the letters that Shar's plan is close to completion, but I'm inclined to see Llolth fall, and won't intervene to help Iune.
+
+
+### Session 23 (2025-Aug-07)
+* I finally speak to The Lady.
+	* Issy carves a marvelous small shrine to the Lady to help me pray.
+	* She provides refreshment and comfortable seating as we speak. 
+	* Q: Why can I hear the fire titan when no one else can?
+		* A: She said perhaps I'm fated to do it. I thought I was outside of fate, but she clarified that I'm outside of the fate that gods control. Weird answer about how I decided to do it? 
+	* Q: Why can she see who is fated before they die? Was she fated herself?
+		* A: She was fated before she ascended. And, she reveals, the new god of undeath, the yuan-ti Set, was also fated.
+		* This allows them to see fated before and after their resurrection.
+	* Q: Does she remember her mortal life? How did she retain her memory?
+		* A: she basically refused to answer.
+	* Q: Why don't I feel the loss of a connection to a god when I visit the elemental plane?
+		* A: As a fated, my strongest connection is with the titans, so their home planes do not sever any connection.
+	* Q: How did she see the village of Pyra with all of the protective magic that keeps Llolth from seeing them?
+		* A: ???
+	* Q: What is the Lady's connection with the titans? Is she considered a traitor to the other gods? 
+		* A: She told a tale that, contrary to what I've been told, the god's didn't invade and immediately attack and drive off the titans. There was an agreement between the gods and titans to share the plane. The titans, following the cycle of nature, don't pass on when they die, but re-engage in the cycle. The gods'  power largely depends on followers who pray to them, and when those followers die, they go to the god's plane and continue to provide power to the god. The gods realized that if mortals embraced the titans, they wouldn't permanently die, and the gods would be losing out on a great deal of power. So the gods broke the pact with the titans and drove them off.
+		* The lady, with the knowledge and endorsement of Tyr, is attempting to restore the titans and undo the damage of the gods, and re-enact the pact. Part of that is ensuring someone worthy has the scepter.   
+	* Q: Set has already attacked me once. Do you know his intent?
+		* A: Yes, he seeks the scepter as well, and she cannot hide my from his sight since he was also Fated as a mortal. 
+		* As a mortal, he saw the opportunity to become very powerful, and killed the greatest magic user the world has ever know, and stole his power with a device he possesses. Which made him very power magically, and used a spell to become a god. The major problem with that spell was that you had to be in the presence of the god you wished to be when it died. He used a chronomancy spell to go back in time to the death of Orcus, and claimed his power. 
+		* He is very power hungry, but also wants to restore the titans. She stressed he is not good, or evil, but entirely chaotic neutral. His sole goal is to get the scepter and restore the titans. As a god already, he would become far more powerful than other gods. 
+	* Q: If gods can wield the scepter, why haven't other gods claimed it?
+		* A: Fated can claim it. Only two fated gods exist. Set is trying to find the scepter for himself. The Lady could, but has "chosen a different path"
+	* Q: Is it morally right to restore Pyra, which will likely start a war?
+		* A: She said there could be many outcomes, from war and famine, to restoring balance to everything. She also notes that Pyra is responsible for restoring the star in the sky, and without maintaining it, it will eventually burn out, killing everyone. So at some point, Pyra must be restored or everyone dies. 
+		* It would follow then, that if Pyra must be restored, there may need to be some check of power on the titans, like the emperor is a check on the gods. Also, a fitting emperor able to keep the peace would be crucial.
+	* Q: Is there any way to restore Pyra without the scepter?  The scepter seems far out of our reach.
+		* A: There are no instance of Pyra being reborn that doesn't involve the scepter.
+	* Q: Would the other stone libraries have information about getting to the center of Portal?
+		* A: they would have information such as underground maps, dangers that may exist, but only up to the time Portal was destroyed.
+	* Q: For argument's sake, should I ever get the scepter, how do I use it to restore Pyra? 
+		* A:  She recommends the first thing to ask the scepter is for the knowledge of how to use it. It is, evidently, sentient.
+	* Q: I tell her about my plan to restore Iune, and was told by Versagax that redeeming a god would give a massive power boost to a god of redemption, possibly making them a greater god. Wouldn't redeeming all the gods by re-enacting the pact with the titans give her such a massive power boost that she would dwarf all other gods?
+		* A: She giggles, said it was very good and hoped it works. 
+	* Q: What is the crystal that allows us to communicate with the gods called?
+		* A: Pyra. It is part of the remains of the defeated titan.
+	* During this discussion on the Lady's plane, she is hospitable, even during some rather pointed questions, and provides refreshments. These refreshments provide the following benefits:
+		* Pastry: Shield spell effect for 24 hrs.
+		* Cheese: Bless spell effect for 24 hrs.
+		* Lemonade: True Sight spell effect for 24 hrs.
+			* Interestingly, true sight shows the lady as much younger, maybe 15-16 years old, and not nearly so confident. I can see her power is subtle, but powerful in the right circumstances.
+		* Ham: Celestial Beacon of Hope spell affect for 24 hrs.
+		* Wine: 
+		* Eating all (hero's feast): 
+			* Immune to fear and poison
+			* 1d12 temporary hit points, 
+			* Advantage on wisdom saves
+		* After eating all of the, the lady says "And so, you are prepared"
+	* She warns that any friends I have are likely doomed, and should be prepared to lose them.
+* Back in the cave, after Issy asks, Onyx provides the rest of the group with medallions to prevent scrying.
+* Looking around the cave, I can see all of the sigils and wards carved into the cave, quite powerful. Some are defensive, some are offensive, and others prevent scrying. I also see many drow archers hidden in the upper arches.
+* I also needle Issy about Set also seeking the scepter to get more power, and that Set was also fated.
+* Using the compass, the arrow is spinning, unable to locate anything.
+* I later realize I should've asked The Lady what the ring was.
+* We hear a horribly loud roar, a challenge, from outside the cave entrance.
 
 
 ### Session 22 (2025-June-26)

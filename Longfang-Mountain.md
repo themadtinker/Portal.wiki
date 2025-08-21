@@ -1,5 +1,9 @@
-A lonely mountain located west of [[Rockton|Rockton (City)]].
 
+A lonely mountain located west of [[Rockton|Rockton (City)]].
+## Other Names
+This mountain has been "discovered" by many people, and has thus had many names assigned to it.  These names include:
+* Longfang
+* Dragonfang 
 ## History
 In the past 250 years, no appreciable settlements have existed. Various small mining colonies and farms have been reported by the Deathseeker guild. At times, kobold raiding parties have been reported, as well as anecdotal reports of dragon flyovers.
 
