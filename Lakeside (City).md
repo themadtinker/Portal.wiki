@@ -1,0 +1,4 @@
+**Lakeside** is a wall-less city in the Great Swamp of [[Weston|Westin (Continent)]], on a natural low hill on the **east shore of a large freshwater lake** (roughly the size of the Great Salt Lake). Its people dredged soil to raise a central **mound** — with its own boat harbor — topped by the **Temple of Iune**, where the goddess **Iune** ("the Mad God," sister of Shar and Mystra; see [[Gods]]) walks about in giant form. It has no known public transport ring.[^pw-20250824-lakeside]
+
+## Sources
+[^pw-20250824-lakeside]: Portal War, 2025-08-24 @ ~00:20–00:21 — "a city with no walls set in the swamp," built up "a large mound… so boats could get in," topped by "the Temple of Ioun, where the goddess Ioun walks about… the mad goddess"; "on the east side of the freshwater lake… the size of the Great Salt Lake." *(Wiki spells the goddess "Iune.")*

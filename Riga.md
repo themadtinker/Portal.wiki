@@ -1,1 +1,0 @@
-Appears to be a young woman, but in reality is a night hag. She is ancient, and was among the Emperor's trusted advisors. She was responsible for crafting the protective boxes that housed the Crown Jewels, and is the only person remaining that can open them safely.

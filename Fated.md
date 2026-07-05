@@ -1,8 +1,33 @@
 ### Origin
-When the gods came to this plane and drove the [primordial titans](Titans) out, the titans levied a final curse on the gods. Rare individuals, called Fated, work outside the will of the gods, carving the lines that fate follows. Others, even gods, follow fate.
+When the gods came to this plane and drove the [[primordial titans|Titans]] out, the titans levied a final curse on the gods. Rare individuals, called Fated, work outside the will of the gods, carving the lines that fate follows. Others, even gods, follow fate.[^pw-20250706-origin]
 ### Purpose
 Fated individuals are guided by their nature to the things they need to accomplish; what they are meant to do, not what they are fated to do.
 Effectively, Fated individuals are wildcards in the plans of gods, and may have the potential to destroy gods or raise them up.
+The Titan [[Petra|Titans]] named this purpose outright to [[Karl|Player-Log-Karl]]: the Fated were made to **"bring the gods low and return [the Titans] to existence."** Petra sent [[stone giants|Stone Giants (NPC)]] a month's distance to find and equip the Fated, calling this "why you were created."[^pw-20251026-purpose]
+
+**Cosmology of the mission** (from [[Oslo|Oslo (NPC)]], answering the Fated's one free question): if the Fated succeed and the Titans are restored, mortals are **not destroyed** — the world was shaped for them and endures. The "current pattern will change and the old pattern will come back," but as a **choice**: many mortals will keep the new pattern, many the old. "Change is inevitable… you carve the fate, you are an agent of change — best to find something you want changed and stick with it."[^pw-20251116-cosmology]
+
+The Fated are **"of the elementals," not of any god.**[^pw-20251116-fatedhunt]
 ### Requirements
 * All Fated must have been dead and resurrected
-* Fated must have been a person with no great consequence to the world, being without great power or influence before resurrection.  No kings or great wizards become Fated.
+* Fated must have been a person with no great consequence to the world, being without great power or influence before resurrection.  No kings or great wizards become Fated.[^pw-20250706-req]
+### Relationship to the gods
+* The gods cannot perceive the Fated — no divination, scrying, or even direct sight in a god's presence reveals them. This blindness is why they are hated: a Fated disrupts divine plans the gods cannot foresee, and evil gods send agents to kill any Fated they learn of.[^pw-20250706-perc][^pw-20250706-hate]
+* Many Fated exist in the world at once. They are not drawn to one another, but others who learn of them will seek them out. Their existence is known chiefly to scholars and high librarians.[^pw-20250706-many][^pw-20250706-known]
+* The world's powers **hunt the Fated with assassins** — often not humanoid killers but *things* (monsters), some of them very clever. A patron called **"he who shall not be named"** places contracts on specific Fated, with souls-to-hell stakes. Both the [[red dragon|Red Dragon (NPC)]] assassin and the swordsman [[David|David (NPC)]] are hunters on [[Karl|Player-Log-Karl]]'s trail.[^pw-20251116-fatedhunt]
+* A Fated may still worship a god, but the relationship is one-way: the god hears the prayer and may grant a boon, yet cannot perceive who prayed. [[The Lady|Gods]], the most hands-on of the gods, is likeliest to answer.[^pw-20250706-worship]
+
+### Across campaigns (shared world)
+The Fated are not unique to Portal War. In the **SuperSaturdays** campaign (~10 years earlier in-world), [[the Lady|Gods]] redeems the halflings [[Levi Quickfoot|Player-Log-Levi-Quickfoot]] and [[Melody|Player-Log-Melody-Swiftfoot]] on a battlefield — both **died and were raised**, and both bear the daisy, i.e. both are **Fated**. This is the **origin of Levi Quickfoot**, whom Portal War's party later tracks as a Fated. Riga (of Outer Stoneforge) tells them the Fated are "famously destined to be quite powerful and quite doomed" — "they don't follow the path of fate like others, they carve the path."
+
+## Sources
+[^pw-20250706-origin]: Portal War, 2025-07-06 @ ~00:57 — losing the god-war, the primes "installed in all the life... one of them that's a fated," a parting act against the gods.
+[^pw-20250706-req]: Portal War, 2025-07-06 @ ~00:33 — the redeemed have all "died and been back," and are "low level starting off," not "generals in an army or master of thieves."
+[^pw-20250706-perc]: Portal War, 2025-07-06 @ ~00:40 — "the gods cannot perceive the fated... they can't even see them when they're in their presence."
+[^pw-20250706-hate]: Portal War, 2025-07-06 @ ~00:40, ~01:00 — the gods "hate the fated," and the evil ones "just kill them."
+[^pw-20250706-many]: Portal War, 2025-07-06 @ ~01:00 — "there's multiple fated in the world at the same time... we're not looking for each other, everyone else is."
+[^pw-20250706-known]: Portal War, 2025-07-06 @ ~01:33 — known "by scholars and... all the high level librarians."
+[^pw-20250706-worship]: Portal War, 2025-07-06 @ ~01:15 — a Fated can worship a god, but it's "a one-way radio"; "the lady very much will" answer.
+[^pw-20251026-purpose]: Portal War, 2025-10-26 @ ~03:20–03:24 — Petra to Karl: "it is what you were created to be, you are the one… you will bring the gods low and return us to existence."
+[^pw-20251116-cosmology]: Portal War, 2025-11-16 @ ~02:12–02:16 — "this world will continue on as it was shaped even if by the gods… the current pattern will change and the old pattern will come back… a lot will choose the old pattern, it will be a choice… you are molded to be an agent of change, you carve the fate."
+[^pw-20251116-fatedhunt]: Portal War, 2025-11-16 @ ~03:59, ~04:03, ~04:11–04:16 — "fated aren't of any god, they're of the elementals"; "he who shall not be named… if he takes an interest it's something big"; "assassins all over the world… the things I'm calling assassins you wouldn't assume would be like a humanoid assassin, they're things… some that are much smarter."

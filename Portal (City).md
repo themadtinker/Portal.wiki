@@ -1,0 +1,7 @@
+# Portal (City)
+
+The lost heart of the old **Empire** — a great city said to stand where ley lines meet, seat of the Emperor who wielded the **[[Scepter|The Scepter (Item)]]** and kept the gods from open war. It lies **north-west of [[Rockton|Rockton (City)]]** — also **north-east of [[Stoneforge|Stoneforge (City)]]** and **south-east of [[Drake|Drake (City)]]** — and is **not** on the continent of [[Ost|Ost (Continent)]]. When the Emperor died the Scepter fell and was lost at Portal's centre. Roughly **fifty years before the Portal War**, a band of **[[Deathseekers]]** (among them [[Dusty|Dusty (NPC)]]) fought to that centre and, with the **Gnomish [[Kingsblade|Kingsblades]]**, slew the demon-prince **[[Orcus|Gods]]** — the blast annihilated the city's core and left a mile-wide crater. Its sealed ruins are the prize the Portal War turns upon, every god having loosed followers to seize the Scepter within.
+
+In *Wednesday Wonders* the "cities of Portal" are named on each continent ([[Ost|Ost (Continent)]], [[Nord|Nord (Continent)]], [[Westin|Westin (Continent)]]) as the three points where the eight ley lines of the **[[Scepter of the Three Intersections|The Scepter (Item)]]** meet — Portal is said to stand in all three at once. Gods materialise most easily here, where the world's magic is torn.
+
+*(Synthesis of established lore — see [[The Scepter|The Scepter (Item)]], [[Kingsblades]], [[Gods]] (Orcus), [[Deathseekers]], [[Dusty|Dusty (NPC)]].)*

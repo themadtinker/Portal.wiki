@@ -1,0 +1,21 @@
+The **Tomb of Balgar the Great** is a barrow at a **ley-line crossroads** west of [[Dragonfang / Longfang Mountain|Longfang-Mountain (Location)]] — two ley lines cross above its capstone, so magic worked here is stronger. It is entered through a deliberately-made opening at the base of a hill topped by a great runed stone.
+
+Balgar's runes boast of enemies slain, cities torched, women exploited, and children enslaved ("do not foul his tomb, or suffer the consequence"); a later hand scratched a mocking reply beneath in an ancient form of common. Inside is a stone throne with scattered bones before it. The tomb is trapped — **touching the skull** drops a rolling stone across the entry; an **invisible lever** resets it — and the throne has a hidden side-cavity and a **teleport patch** that whisks the toucher into deeper chambers.[^pw-20250817-balgar]
+
+A crumbled sword by the skeleton held an **uncut emerald** the size of a hen's egg in its hilt, taken by [[Thwip|Player-Log-Thwip]]. **This emerald is the same gem later used as an imperial magic storage device** (the "storage gem").[^pw-20250817-emerald]
+
+## The sealed crypt below
+Below the throne, the transport-magic patch leads to a **sealed 20×20 demiplane** warded *"Not one thing from here shall ever leave"* — and **the uncut emerald gem is its key** (the item Balgar used to enter and leave, and to teleport things out). It holds the tomb-hoard (busted chests of gold, platinum, and gems), four looted corpses, and three **[[sentient weapons|Sentient Weapons of Balgar's Tomb (Item)]]**: the [[Emperor's Kingsblade|Kingsblades]] dagger, the **[[good mace|The Good Mace (Item)]]** (a woman-warrior's soul; taken by Karl), and the evil broadsword **"Oswald"** (left behind). Also present, and unable to be removed: three imperial 9th-level spell scrolls (True Polymorph, Meteor Swarm, Banishment) and a drow spellbook bound in an elf's face.[^pw-20250824-crypt2]
+
+[^pw-20250824-crypt2]: Portal War, 2025-08-24 @ ~01:03–02:34 — a 20×20 chamber (a demiplane) warded "Not one thing from here shall ever leave"; the emerald gem is "an item that allows you to enter and leave without inconvenience"; three sentient weapons (dagger, good mace, evil "Oswald"), imperial 9th-level scrolls, and a drow face-bound spellbook.
+
+## The imperial storage gem (Session 13)
+Opened at last, the gem proved a shielded **imperial magic storage device** — it reads as a plain rock to Detect Magic and Identify; only a close look reveals its contents as faint outline-drawings (a sword, a shield, armor, coin). Its trigger words are in **Giant**: **"claim"** to draw an item in, **"release"** (naming or picturing the target) to withdraw it. Flicka accidentally sealed herself inside by saying "sword"; the party freed her with "release," then drew out a conquered **drow king's** kit — the [[Drow Kingsblade|Kingsblades]] (+2, always crits), **black elven chain +2**, a **+2 golden-dragon shield**, and a great deal of coin.[^pw-20260208-gem]
+
+> **Needs review — which gem:** this page records (per an earlier ruling) that **Thwip's uncut *emerald*** is the storage gem. The Session 13 audio instead describes the storage gem as an **uncut *white* gem taken from the king's skeleton on the throne**. Confirm with the DM whether these are the same gem (color/source misremembered) or two different stones. Ox's later logs call it the **"stasis gem"** and give the store-word as **"include"** rather than "claim" — reconcile the trigger word too.
+
+[^pw-20260208-gem]: Portal War, 2026-02-08 — shielded imperial storage device (reads as a common rock; contents seen as outline-drawings on a close look); Giant trigger words "claim" (store) and "release" (withdraw); Flicka vanishes in on "sword" and is released; drow king's Kingsblade, elven chain +2, and +2 golden-dragon shield withdrawn.
+
+## Sources
+[^pw-20250817-balgar]: Portal War, 2025-08-17 @ ~01:50–02:04, ~03:19 — a barrow where "two different ley lines meet," runes reading "the tomb of Balgar the Great... do not foul his tomb"; a skull-trap, an invisible reset lever, and a hidden throne cavity/teleport.
+[^pw-20250817-emerald]: Portal War, 2025-08-17 @ ~01:57–02:04 — an uncut emerald "about the size of a hen's egg" set in the crumbled sword's hilt; confirmed (out-of-game) as the gem later used as the imperial storage device.

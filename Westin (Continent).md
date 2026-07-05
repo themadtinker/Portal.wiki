@@ -1,1 +1,5 @@
-The continent containing Rockton and Stoneforge
+The continent containing [[Rockton|Rockton (City)]], [[Stoneforge|Stoneforge (City)]], [[Greenstone|Greenstone (City)]], and [[Lakeside|Lakeside (City)]] — the western of the world's three continents (**Weston**, German for "west"). *(Page title is spelled "Westin"; the DM said "Weston" — spelling to be confirmed.)*
+
+Its north holds the **Great Forest** (which Rockton claims to the **Great Plains** beyond), and its southwest is dominated by the **Great Swamp** — roughly a quarter of the continent — around whose large freshwater lake sits [[Lakeside|Lakeside (City)]].[^pw-20250824-weston]
+
+[^pw-20250824-weston]: Portal War, 2025-08-24 @ ~00:04, ~00:21 — "the Great Forest between Rockton and the Great Plains"; the Great Swamp "makes up probably 20% [~25%] of that continent… the southwestern part"; the three continents "Ost, Nord, and Weston."

@@ -1,0 +1,11 @@
+# Sea Wolves
+
+A feared **pirate** company flying a **running-wolf** device — the saying goes, *"see the sea wolf and sail away."* They sail heavily-armed **galleons** (siege ballista fore and aft plus field ballista, roughly six per ship; hundreds of crew including boarding parties; oars possibly worked by undead) and are thought to **prey on shipping between [[Afar|Afar (City)]] and [[Rockton|Rockton (City)]]**, denning in and caching loot at the ruined **[[Dead City of Petra|Titans]]** — midway between the two.[^pw-20251102-seawolves]
+
+### They are lycanthropes
+The dread of the running wolf is not the ships — it is the curse. The Sea Wolves are a crew of **lycanthropes**: roughly **240** of them across their three ships, **mostly werewolves**, with **wererats** (rooftop archers) and other were-kin. They travel in **human form** — indistinguishable from ordinary humans, no smell — and shift to hybrid form to fight; a single **howl** rouses the whole pack. As warriors they are only ordinary (leaders around level 2–3, "average city guards"); their menace is **regeneration** and **resistance to all non-silver damage**, not skill.[^pw-20251109-seawolves]
+
+When [[Flicka|Player-Log-Flicka]]'s silvered blade dropped a rigging guard (Session 10), the whole pack woke and the party was forced to flee the Dead City — [[Ox|Player-Log-Oxidontor]] airlifting the group in dragon form. The Sea Wolves' cached treasure at Petra remains unlooted; the [[red dragon|Red Dragon (NPC)]] that hunts the party may reach it first.
+
+[^pw-20251102-seawolves]: Portal War, 2025-11-02 @ ~02:04–02:13 — three warships with "an emblem of a running wolf"; a Rockton-tavern gang called "the Sea Wolves… if you see the running wolf you sail away"; "sea-siege ballista" fore and aft plus field ballista ("six ballista" per ship), "warships"; likely "preying on ships going between Afar and Rockton," using dead Petra as a base.
+[^pw-20251109-seawolves]: Portal War, 2025-11-09 @ ~01:25–01:29, ~03:49–03:52 — a rigging guard stabbed "morphs into the hybrid version of a werewolf," then "dozens of other howls… that's why they have the wolf flag"; "hundreds of were-creatures," "240… the crews of all three ships"; DM: leaders "level two or three… like your average city guards," relying on lycanthropy/regeneration.

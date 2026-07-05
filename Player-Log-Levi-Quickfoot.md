@@ -1,3 +1,5 @@
+> **Cross-campaign note (Portal War, Session 15, 2026-03-01):** Levi Quickfoot appears in the *Portal War* campaign as an NPC — a **badly-burned halfling** in the **Temple of Tyr hospital in Rockton**, who has **been to Pyra's valley** and knows its location. Karl's party was sent to interview him (their lead to resurrecting Pyra). Per the DM, Portal War is set **~10 years after** this (Levi's) campaign, so the two now intersect. *(This is the character's own other-campaign record — left intact; note added for navigation only.)*
+
 ## Wednesday Wonders Campaign, aka Library Quest
 ### Quick Summary
 
@@ -7,7 +9,115 @@
 	* A later letter, badly ciphered, will explain that Iune had known of way to foil that plot, and Shar engineered the Iune's battle with Tempest to prevent her from interfering.
 	* Infer in the letters that Shar's plan is close to completion, but I'm inclined to see Llolth fall, and won't intervene to help Iune.
 
+> _🧭 Memory-jogger — auto-maintained (updated 2026-07-03). The Iune Gambit above is your own working plan; other open threads and a recent recap follow. Detailed entries below, newest first._
 
+**Open threads**
+- **Restore the Titans / the [[Scepter of the Three Intersections|The Scepter (Item)]]:** the primes say the Scepter is needed to restore the dead fire-Titan **[[Pyra|Titans]]** (and maybe heal **[[Iune|Gods]]**). **[[Set|Gods]]** — a once-Fated god of the undead — hunts it too, and can *see* you as Fated (the [[Lady|Gods]] can't hide you from him).
+- **The Iune Gambit** (above): forged letters to trick **[[Shar|Shar (Diety)]]** and Llolth into doing the work of *healing* mad Iune — a redemption that would greatly empower the Lady.
+- **Issy's armor set:** a compass points to scattered pieces (never says which). Currently hunting the **3rd piece** in the **Great Swamp** — dove underwater after it (S32). A **bronze dome** was left for the return trip.
+- **The ebon mace** (lead from **Hammer** at Iune's Onyx library): made by **Ebon the greatwyrm**, hidden beneath a ruined outpost in the **Great Northern Desert of [[Ost|Ost (Continent)]]**, obscured by 3 ley lines. Hammer sends his regards to Ebon.
+- **The [[Wan Ring|Wan Ring (Item)]]** — the cursed, *sentient* artifact ring stuck on my finger (identified by [[Pyra's tower wizard|Pyra's Wizard (NPC)]], S25; more from Hammer, S30). Grants **constant invisibility** and grows in power as I do, bending toward whatever I seek — but every gift carries a horrible curse (slow transformations, and worse), and it *enjoys* ruining its wearer. **Can't be removed;** the only unmaking is to carry it to its **birthplace — a five-ley-line volcanic forge on [[Nord|Nord (Continent)]]** — and undo its balance, which would likely kill me. Otherwise it's mine forever. **Undecided:** master it, ditch it, or endure it.
+- **[[Durgan|Durgan (NPC)]] kidnapped by demons** from the "demon-proof" Afar hotel; **demon spies among Afar's officials**; we need teleport-/plane-shift-proof lodging — case taken to the **royal palace of [[Afar|Afar (City)]]**.
+- **An undead army in the making:** the Hallow-warded bones in the swamp — disturb them and you invite whoever's raising the dead to raise them first.
+
+**Recent sessions (most recent first)**
+- **S32 (Jun 11):** into the Great Swamp after Issy's next armor piece; spotted a bronze dome (deferred to the return); found imperial-**Hallow**-warded bones and left them be; roped to Issy, water-breathing, dove under.
+- **S31 (May 14):** **[[Lakeside|Lakeside (City)]]**'s muddy streets — aquatic goblins, frog-folk, lizardfolk, tieflings everywhere (a town of Portal-War refugees); entered **"Baggers Potions and Gifts."**
+- **S30 (Apr 16):** consulted the **Onyx stone library** and its dwarf librarian **Hammer** at Iune's temple — got the ebon-mace lead; Issy was gone when I surfaced.
+- **S29 (Mar 19):** Rockton airship to Lakeside; wary welcome (waterfront ballistas); parlayed under Tyr's flag and set down in the lake.
+- **S28 (Feb 5):** took the demon problem to Afar's **royal palace** (anti-magic doors); laid out Durgan's kidnapping and the spies-among-officials.
+
+### Session 32 (2026-Jun-11)
+> *(Backfilled from the session recording — verify.)*
+* Into the swamp after the next piece of Izzy's armor set — boat tied to a big tree on a lake-edge island, then trudging the high ground out of the water. We spotted a **bronze dome** rising over the trees, but the compass-arrow pointed elsewhere, so we left it for the way back (we have to pass it returning to the ship anyway).
+* We came on a set of intact bones and I thought to Speak-with-Dead them — but the remains have an **imperial Hallow** spell on them; nothing short of a **9th-level imperial Dispel** would lift it, and animating/speaking-with them is beyond both my list and Izzy's Tyr-granted gifts regardless. Just as well: disturb it and you invite whatever's building an undead army to raise it first.
+* Prep to go under: Izzy tied a hundred-foot rope to my wrist ("do NOT lose this"), cast **bless** on us both, and I laid an **alarm** over the area and downed a potion of **water breathing**. Down into the swamp we went after the item.
+
+### Session 31 (2026-May-14)
+> *(Backfilled from the session recording; completes your stub — verify.)*
+* Still hunting the third piece of Izzy's magic armor set — the compass only ever says "part of the set," never which piece. Izzy's taken to using a quarterstaff as a long cane rather than trust me to be her eyes, which is fair.
+* Walking **Lakeside**'s muddy streets (boardwalks to keep out of the muck; the afternoon downpours knock the little folk clean off their feet) I took in the crowd: gill-necked **aquatic goblins**, hoppy **frog-folk**, barbaric **lizardfolk**, and **tieflings everywhere** — more than I've ever seen in one place.
+* The reason, which we both knew: Lakeside was founded by **refugees of the Portal Wars**, and its tieflings descend from the **fiend-blooded soldiers the Afar gnomes bred for that war**, who rebelled and hid in the Great Swamp.
+* We found the potion shop — **"Baggers Potions and Gifts,"** fine woodwork and a bay window full of vials, some cased in platinum and gold and practically begging to be smashed and grabbed. In we went.
+
+### Session 30 (2026-Apr-16)
+> *(Backfilled from the session recording around your own notes below — verify.)*
+* At **Iune's temple in Lakeside** I consulted the Onyx stone library and its dwarf librarian, **Hammer** — the library of powerful items. We went through the items weighing on me, and what's to be done about each:
+	* **The ebon mace** — *why we want it:* Hammer says the black greatwyrm **[[Ebon|Ebon (NPC)]]** was the one **chiefly responsible for building the defenses of the cities of Portal** — the wards that turn a mighty being's own power back against them and make the barrier stronger the harder you push, which is exactly what stands between us and the **[[Scepter|The Scepter (Item)]]** at Portal's centre. The wyrm who *built* those defenses is the one who could get us **through** them (or turn them to trap what's inside). Ebon is immortal and, if nothing's killed him, still out there. To earn a favor from a dragon of that power we need leverage — and the **ebon mace** is his own lost artifact (lost, Hammer hints, in some wager or game between dragons); return it and "he would be grateful." *To do: recover the mace on [[Ost|Ost (Continent)]] (details in my notes below), carry it to Ebon, and trade his gratitude for help breaching Portal.*
+	* **The [[Wan Ring|Wan Ring (Item)]]** — Hammer confirmed what [[Pyra's wizard|Pyra's Wizard (NPC)]] told me and added the worst of it: the ring is an **artifact older even than [[Onyx|Onyx (NPC)]]**, forged **shortly after the world was made**. There is **no way to remove it** and no unmaking it except **destruction** — and an artifact can only be destroyed at **its birthplace**, here a **volcanic forge of five ley lines on [[Nord|Nord (Continent)]]** (which may lie under ice now). Even then I'd have to **undo the balance** of power and curse that holds it together — a working that "would probably destroy the ring, and you with it." Otherwise, *the ring is forever.* *To do: decide whether it's worth a trip to Nord and a near-certain death, or whether I master it instead.*
+	* **Issy's armour set** — she described her **phantom armour and phantom blade**; Hammer named them **Imperial** work (there are several such sets), the pieces **attuned to one another** so each found piece helps locate the next. *To do: keep hunting the set — the compass leads on.*
+* Hammer asks me to give his regards to [[Ebon|Ebon (NPC)]].
+* **What happened to Issy while I was inside the gem — and it's no small thing.** I surfaced to find her gone. While my mind was away in the library, the mad goddess **[[Iune|Gods]]**'s mood turned on a knife's edge and she **struck Issy blind.** I found her later, hidden away and unravelling — newly sightless, isolated, doubting whether she's any kind of paladin at all.
+	* The cruel arithmetic of *where* it happened: she is **safer in Iune's temple than anywhere else.** None may harm whom Iune suffers to stay under her roof, and **Tyr himself would need Iune's leave to reach her here** — so my blind, Tyr-sworn friend now shelters at the whim of the very mad goddess who took her eyes. She wouldn't so much as risk a prayer to Tyr under this roof.
+	* She wasn't wholly alone. The **cat from the boat** kept her company — and let slip that it serves *the queen*, who "is really the one in charge," who set it to **look after both of us** and who, for reasons I can't follow, plainly **favors Issy**.
+	* *To do: get Issy out from under Iune's roof, and reckon with what it means that a mad goddess has blinded a paladin of Tyr — the [[Iune gambit|Wednesday Wonders — Main Quest]] just turned a great deal more personal.*
+* Issy was gone when I emerged from the library.
+* *(Your original notes, preserved:)*
+* An item ebon mace, made by Ebon the greatwyrm. its on the continetn of ost. with a small outpust, in ruins, that sets next to an ancient lava tube that is caved in. in approx th emiddle of the great northern desert of ost, about 100 miles south of the northern coast. was made of obsidian, and the lava tube is all obsidan. hidden under trhe outpost. 3 ley lines connect there, which are used to obscure it magically.
+* hammer asks levi to give his regards to ebon.
+* issy is gone when i emerge from the stone library
+
+### Session 29 (2026-Mar-19)
+> *(Backfilled from the session recording — verify.)*
+* **Before we lifted off — the airship inspection.** The new airship (the one I talked the **rock-gnome king** into giving us) got a thorough going-over before departure, and a **wizard** came aboard to check her over with us. Deep in her hull we turned up a stowaway that had no business being there: a **[[gray slayer|Fauna#Gray Juggernaut]]** — one of the gray, tentacle-growing horrors out of the swamp, the very "gray juggernaut" that Karl's lot would later fight in the **[[Morass of Extinction|Morass of Extinction (Location)]]** over in Portal War — **smuggled aboard** by someone powerful. An assassin's welcome, meant for whoever flew her.
+* **The wizard was no wizard.** She let the seeming fall and was the **Queen of Rockton herself**, come in person to vet the ship. Afterward she sent word: **every airship currently in port had the same tampering**, and the crews who maintain them have **gone missing** — a plot aimed at anyone important enough to take to the sky, the king not least, not merely us. Rockton is tearing its airship security down to the studs and clearing everyone. *(So the queen has been watching over us more closely than I knew — of a piece with the cat at Lakeside.)*
+* By Rockton airship over the swamp toward **Lakeside**. I kept watch for pursuit; nothing in the air but birds far below.
+* Lakeside sits across a broad lake at the swamp's edge — a **white marble temple of Iune** atop a hill, the town all timber, built up the hillside and out over the water on stilts and pilings, with **no land approach for miles** (trade comes down the river).
+* Trouble: Lakeside has no love for Afar, and we were flying Rockton military colors. As we came in, waterfront walls dropped and **ballistas** swung out, crews cranking for elevation.
+* We played it safe — **parlay / Tyr flag** up, gun-ports down, and set the ship down **in the lake** rather than over the city. The ballistas tracked us but held fire. **Catamarans** with ballistas rowed out to meet us — captains, navigators, and robed figures among them. Talks to come.
+
+### Session 28 (2026-Feb-05)
+> *(Backfilled from the session recording — verify.)*
+* We took our demon problem to the top: the **royal palace of Afar**, Izzy in full paladin fig with the **Emperor's ring** on her right hand and her family ring on the left — the emissary's eyebrows went up quick when he clocked them.
+* There's an **anti-magic field** across the palace doors — everything but our **crown jewels** switched off (my ring of invisibility, proof-against-detection, See Invisibility, the fancy-clothes bracelet, even my armor); past the doors it all came back.
+* The emissary was twitchy about "demon preparations" — Afar was once conquered by Rockton **because a demon prince ruled it through their mad king**, so it's a sore subject. We laid it out anyway: demons attacked us at the hotel that swore demons couldn't get in, and **they kidnapped Durgan** and a hotel errand-boy. We need lodging no one can teleport or plane-shift into — and we need to talk about **spies inside the city's own officials**.
+* The palace is gaudy as sin — mother-of-pearl mosaic and gold, magically lit from nowhere. Izzy says it's like her mother's parlor. In we went to make our case.
+
+### Session 27 (2025-Oct-30)
+> *(Rewritten from the session recording — the old entry was just combat scratch-notes; verify.)*
+* Settled into the imperial suite of Afar's finest inn for the night. I fiddled with the new eavesdropping device while Izzy warded the door with **alarm** and had Tyr re-bless her repaired shield (the emblem restored, good for a couple of days). We set watches.
+* On Izzy's watch a **green-purple-black portal** tore open in my room and black-clad figures poured out with curved **cold-iron** blades — **demons**, my true sight confirmed at once. I woke just in time (light sleeper).
+* The fight: Izzy went spectral with **spirit shroud** — an intangible, lightning-wreathed cloud that walked through the wall and cut them down (radiant, and they couldn't heal through it), untouchable at AC 26. I hammered the **portal with dispel magic** again and again — it was cast above my staff's reach, so it took several tries before it collapsed (shearing a demon half-through), and threw a thunder-tuned **scorching ray** between. We dropped all of them; the last **split its own skull** rather than answer Izzy's zone of truth — slain demons just return to the abyss.
+* Aftermath: they'd teleported *past* our amulets of proof against detection **and** the hotel's wards, so someone must have **marked the room**. I found no spy device. One neutral black-iron sword was left behind.
+* Down to the 2 a.m. front desk to confront the staff. The clerk swore it was impossible — a 9th-level ward by the head of the local Arcanum. Izzy, exhausted and headache-ridden, was a hair from smearing demon ichor on a cloak to advertise the place before the **manager** appeared (an honest gnome, my sight showed) and summoned his **security team** — a rogue, a wizard, a Tyr cleric out of Rockton, three fighters, all vetted clean under Izzy's zone of truth.
+* The revelation: the wards are **modern magic**, and **imperial (old) magic walks right through them**. Mid-conversation the whole hotel screamed **alert** — a floorplan showed **[[Durgan|Durgan (NPC)]]** surrounded upstairs.
+* We raced up too late. A far **larger portal** had opened (ceiling and floor sheared into the abyss), a **demon lord's** burned footprints across the floor — and **Durgan and the errand boy were gone**, the lord having butchered his own underlings before taking them.
+* The rogue turned up a near-invisible **copper coin** — a teleport-focus token placed by *mundane* hands. So a **spy** set us up: hotel staff, someone in the emperor's service, or the **thieves' guild**. Which means I'll have to treat with the guild — a prospect Izzy dreads, given her family's name, **Coinspinner**, and what it means in those circles.
+* We're to move to the **royal palace** (imperial protection) under escort. Both of us are worn to real exhaustion — the king can wait until we've slept.
+### Session 26 (2025-Oct-16)
+* While Issy made her report at the local temple of Tyr, I drafted the first set of letters for the Iune gambit. 
+* Afterwards, we wander around Afar, and Issy has an altercation with a city spy. Some time later, she announces that we've picked up another tail. As we reached the top of a tall tower, I left one of the letters tucked away in a good deaddrop location. 
+* We all make a circuit around the city and get a room at a large inn towards  the end of the day. Apparently her name precedes her, as they treat us like royalty.
+* We meet in the dining room, and a merchant we've all seen in other cities on the continent intrudes on us to make a sale.
+	* We purchase a parabolic listening device that allows us to listen at a distance.
+	* We also purchase a white noise machine to prevent such devices from working on us, as well as a smaller device to power both of them.
+### Session 25 (2025-Oct-02)
+* Onyx clearly wants us to leave soon.  Issy asks about repairs for her shield, and I ask about someone who could identify my cursed ring.
+* Artifact: Wan Ring
+	* Gains power as I get more powerful, as I get more attuned with it.
+	* Depending on the powers it gathers, come downsides
+	* Using invisibility, it would enhance that. Downside maybe severe physical hindrances.
+	* Transformations to other animals. Retains personality and intelligence.
+	* It can talk. Sentient?
+	*  
+* 
+### Session 24 (2025-Aug-21)
+* We emerge from the cave entrance, and see a small child running toward the cave at a distance. Issy runs out to get her on a mount, while I run on foot, being quickly outpaced.
+* As I draw closer, I see from the True Sight that the child is actually a green dragon.  I yell to Issy that it's a dragon.
+* The townspeople begin assembling and cheering as Issy draws closer.
+* Issy circles behind the girl and kills her with one shot. The cheers become stunned silence.
+* The dragon transforms into its true form and attacks.
+* Between us and the townspeople, we beat the dragon and it tries to fly away. I summon an air elemental to give chase, but it dies before it can start fleeing. It turns to ash before it reaches the ground.
+* Summary of The Lady's buffs:
+	* Advantage on wis saving throws
+	* Advantage on death saving throws
+	* Gain max hp from healing
+	* +1d4 to any attack or saving throw
+	* resistance to poison damage
+	* immunity to frightened and poisoned conditions
+	* +2d10 hp
+	* +5 ac
+* 
 ### Session 23 (2025-Aug-07)
 * I finally speak to The Lady.
 	* Issy carves a marvelous small shrine to the Lady to help me pray.
@@ -27,8 +137,8 @@
 		* A: She told a tale that, contrary to what I've been told, the god's didn't invade and immediately attack and drive off the titans. There was an agreement between the gods and titans to share the plane. The titans, following the cycle of nature, don't pass on when they die, but re-engage in the cycle. The gods'  power largely depends on followers who pray to them, and when those followers die, they go to the god's plane and continue to provide power to the god. The gods realized that if mortals embraced the titans, they wouldn't permanently die, and the gods would be losing out on a great deal of power. So the gods broke the pact with the titans and drove them off.
 		* The lady, with the knowledge and endorsement of Tyr, is attempting to restore the titans and undo the damage of the gods, and re-enact the pact. Part of that is ensuring someone worthy has the scepter.   
 	* Q: Set has already attacked me once. Do you know his intent?
-		* A: Yes, he seeks the scepter as well, and she cannot hide my from his sight since he was also Fated as a mortal. 
-		* As a mortal, he saw the opportunity to become very powerful, and killed the greatest magic user the world has ever know, and stole his power with a device he possesses. Which made him very power magically, and used a spell to become a god. The major problem with that spell was that you had to be in the presence of the god you wished to be when it died. He used a chronomancy spell to go back in time to the death of Orcus, and claimed his power. 
+		* A: Yes, he seeks the scepter as well, and she cannot hide me from his sight since he was also Fated as a mortal. 
+		* As a mortal, he saw the opportunity to become very powerful, and killed the greatest magic user the world has ever known, and stole his power with a device he possesses. Which made him very powerful magically, and used a spell to become a god. The major problem with that spell was that you had to be in the presence of the god you wished to be when it died. He used a chronomancy spell to go back in time to the death of Orcus, and claimed his power. 
 		* He is very power hungry, but also wants to restore the titans. She stressed he is not good, or evil, but entirely chaotic neutral. His sole goal is to get the scepter and restore the titans. As a god already, he would become far more powerful than other gods. 
 	* Q: If gods can wield the scepter, why haven't other gods claimed it?
 		* A: Fated can claim it. Only two fated gods exist. Set is trying to find the scepter for himself. The Lady could, but has "chosen a different path"
@@ -42,7 +152,7 @@
 	* Q: For argument's sake, should I ever get the scepter, how do I use it to restore Pyra? 
 		* A:  She recommends the first thing to ask the scepter is for the knowledge of how to use it. It is, evidently, sentient.
 	* Q: I tell her about my plan to restore Iune, and was told by Versagax that redeeming a god would give a massive power boost to a god of redemption, possibly making them a greater god. Wouldn't redeeming all the gods by re-enacting the pact with the titans give her such a massive power boost that she would dwarf all other gods?
-		* A: She giggles, said it was very good and hoped it works. 
+		* A: She giggles, said it was very good and hoped it works. She was very dodgy on how she might gain great power through it.
 	* Q: What is the crystal that allows us to communicate with the gods called?
 		* A: Pyra. It is part of the remains of the defeated titan.
 	* During this discussion on the Lady's plane, she is hospitable, even during some rather pointed questions, and provides refreshments. These refreshments provide the following benefits:
@@ -51,7 +161,7 @@
 		* Lemonade: True Sight spell effect for 24 hrs.
 			* Interestingly, true sight shows the lady as much younger, maybe 15-16 years old, and not nearly so confident. I can see her power is subtle, but powerful in the right circumstances.
 		* Ham: Celestial Beacon of Hope spell affect for 24 hrs.
-		* Wine: 
+		* Wine: Sanctuary 24 hrs.
 		* Eating all (hero's feast): 
 			* Immune to fear and poison
 			* 1d12 temporary hit points, 
@@ -102,7 +212,7 @@
 * Librarian's name is 'Knowledge'
 * I exit the library and immediately ask Onyx if any of the fated in the village have touch the crystal.
 	* All of them have, and none have heard the voice. Onyx reveals that she is also fated.
-	* I can only thing of two things that make me unusual, the crown jewel I have, and my status as a fated.
+	* I can only think of two things that make me unusual, the crown jewel I have, and my status as a fated.
 	* Issy also has a crown jewel, but didn't hear the voice.
 	* Other fated don't hear the voice.
 ### Session 21 (2025-June-12)
@@ -604,7 +714,7 @@ Future Questions:
 		* Why does Shar's followers care, or even know, about us.
 			* We wouldn't even know they existed if they hadn't tried to kill us.
 * Before we set out to find Cult of Shar followers, Melody opines that we need help, someone that can take a hit so we don't.
-	* Melody seems disturbingly intent on recruiting for the Order of the Bright Blade cult.
+	* Melody seems disturbingly intent on recruiting for the Order of the Blessed Blade cult.
 * We head to the Deathseekers Guild
 	* Melody recruits a hill dwarf barbarian, Caradoc, who has a flower tattoo of The Lady
 	* The human, Gary,  is a cleric of The Lady
@@ -638,8 +748,8 @@ Future Questions:
 	* Her powers are unknown.  Not a greater god, but not the least  of gods either.
 	* All the creatures of evil are enemies of The Lady. She opposes them by transforming their servants to her side.
 * Riga offers to pay for any additional information we might find.
-* Melody tells about the Order of the Bright Blade, and Riga find it entertaining
-* Melody asks for a talisman or symbol that Riga isn't using for use as part of a Bright Blade costume.
+* Melody tells about the Order of the Blessed Blade, and Riga find it entertaining
+* Melody asks for a talisman or symbol that Riga isn't using for use as part of a Blessed Blade costume.
 	* Riga provides a shiny copper bracelet with two intertwined snakes that wrap around the wrist on both sides, each biting the other's tail.
 * Riga says if we give her a few days, she can scry to find out who wrote the abyssal letter.
 * Provided we continue to tell her our story, Riga says there will be no charge for her services in the future.
@@ -672,7 +782,7 @@ Future Questions:
 * As plan b, we decide to try torturing the dark elf.
 	* Talking to the guard, it seems that the dark elf understands common, even if it won't speak it.
 	* I suggest skinning him before the hanging to get him to talk.
-	* Melody beings telling a story about how she belongs to the Church of the Bright Blade, who believe that if people are sent to the afterlife free of skin, they have a better chance of being forgiven for their sins and stupidity. And it would be a blessing, a courtesy, and a gift from us if Melody could flay him so he can meet his maker in his purest form. '
+	* Melody beings telling a story about how she belongs to the Church of the Blessed Blade, who believe that if people are sent to the afterlife free of skin, they have a better chance of being forgiven for their sins and stupidity. And it would be a blessing, a courtesy, and a gift from us if Melody could flay him so he can meet his maker in his purest form. '
 	* The guard replies, "Wow, that's one fucked up religion!"
 	* The guard, while shaken, is adamant that the city law requires hanging only. "I respect your right to your religion, but damn, we have kids in this town, we can't have that happening here."
 * The dark elf approaches the bars of his cell, puts his head through them, and whispers in common: "the curse of Shar be upon you all."  Then violently twists his head, snapping his own neck.
@@ -685,7 +795,7 @@ Future Questions:
 * Melody uses her daggers like a blender on it's leg, forcing it down.
 * Cleotus and I attack again, while Melody slices his neck though.
 * At daybreak, we tie up the armor and weapons from the dead ogre and head out on the trail again.
-* And run in to another ogre, similarly outfitted, thought he had a club the size of a tree instead of a greataxe.
+* And run in to another ogre, similarly outfitted, though he had a club the size of a tree instead of a greataxe.
 	* The ogre demands to know where his friend is.
 	* Melody dives into the woods to hide, and at this, the ogre attacks.
 	* Melody goes for the legs again while the ogre swings on Cleotus.

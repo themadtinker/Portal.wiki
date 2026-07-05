@@ -1,1 +1,0 @@
-A continent in the east, populated with dinosaurs. The city of Vermillion is there.

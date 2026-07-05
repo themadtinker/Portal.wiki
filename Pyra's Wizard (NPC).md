@@ -1,0 +1,17 @@
+# Pyra's Wizard (NPC)
+
+The **chief wizard of the hidden village of [[Pyra|Pyra (City)]]** — an elderly gnome (about 61) and the world's **foremost researcher of magical parasites.** *(Unnamed in the record so far — add his name if the DM gives it.)*
+
+## The wizard
+He works from a **tower he had built into the wall of Pyra's cavern**, rising to a bulb-shaped chamber that overhangs the rest — set well apart from the village, since the strange lights, explosions, and howling that issue from it make the townsfolk uneasy. Like any competent wizard's, the tower is **bigger on the inside than out.** He is prickly, vain about his lost youthful looks, and freely rude to the titan-priestess **[[Onyx|Onyx (NPC)]]** — the two had a **romance long ago that ended badly**, and he needles her (teleporting her across a room mid-meal to annoy her).[^ww-20251002-pyrawizard]
+
+He is powerful enough to **identify artifacts on sight** — a murmured word and a **flower glows in his left eye**, reading a subject as Fated or cursed. It was he who identified Levi's [[Wan Ring|Wan Ring (Item)]], having himself **kept that ring for over twenty years** before deciding it must be lost forever.[^ww-20251002-pyrawizard]
+
+## Parasite research
+His life's study is **magical parasites.** His lab holds **nine great jars**, each with the largest adult form of a different parasite (too big to threaten a person; their younger forms are the danger). Chief among his subjects is the **"morass parasite"** — the centipede-like creature that infests the crater of the **[[Morass of Extinction|Morass of Extinction (Location)]]**, which he insists is *not* a "space parasite" but a common magical parasite of this world (the crater itself was struck by a rock from the sky that pierced the aquifer). His grim advice on avoiding infestation: they crawl in unnoticed, so travel in a chain of companions each watching the next; hovering above the ground (e.g. a flying carpet) helps, unless they drop from the trees.[^ww-20251002-parasites]
+
+On the dead fire-titan **[[Pyra|Titans]]** he is modest — "the elementals are the authority… I am just a key student" — but he has studied her remains as closely as anyone.[^ww-20251002-parasites]
+
+## Sources
+[^ww-20251002-pyrawizard]: Wednesday Wonders, 2025-10-02 (S25) — Onyx "takes you to their chief wizard in town," who "built… a tower [that] runs up one of the walls in the cavern… well away from the rest of the town… they don't trust the wizard to not blow them up"; "this tower is indeed bigger on the inside than it is on the outside"; identifies the ring with a word as "the flower in his left eye glow[s]… you're fated, you're cursed"; kept the ring "over 20 years… decided it needed to be lost and stay lost forever"; of Onyx, "years and years ago when I was much younger we had… a romantic encounter that did not end well"; "I may be 61 years old but my sense of humor…"
+[^ww-20251002-parasites]: Wednesday Wonders, 2025-10-02 (S25) — "I've been studying… magical parasites, it's really interesting"; "I've gathered all of them… come up to my lab and look"; nine jars, "the largest form that these parasites assume"; the Morass creature "it's not a space parasite, it's just a common magical parasite to this planet"; "its name is the morass parasite"; on avoiding them, "you have to spot the little buggers as they're crawling around… have a friend and another friend to watch the first friend"; of Pyra/titans, "hardly — the elementals are the authority… I am just a key student, but I studied it… as much as I could."

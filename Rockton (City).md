@@ -2,9 +2,33 @@ Rockton is a major city, including most typical temples and amenities one would 
 
 ## Geography
 Approximately 300 miles from city of [[Driftwood|Driftwood (City)]]. Air travel is available from Rockton to Driftwood for 1,000 gp per person.
+
+The city is built in terraces stair-stepping up a hill, with a harbor to the south between two great stone spires — a smaller stone splits the entrance into a **Y**, and **chain barriers** raise and lower to bar enemy fleets — and a gate centered on each of its four sides in the great white wall. An ancient imperial road of hard white stone runs north from it, through the **Great Forest** (which Rockton claims to the **Great Plains** beyond). Outside the city lies **the Crips**, a burial hill where undead walk at night.[^pw-20250817-rockton-geo]
+
+[^pw-20250817-rockton-geo]: Portal War, 2025-08-03 @ ~01:01–01:06, 2025-08-17 @ ~00:49–00:50, and 2025-08-24 @ ~00:02–00:04 — Rockton "has stair-step tiers going up the hill"; a harbor "between two huge spires of stone" with a smaller stone that "splits it into a Y" and "chain barriers that they can raise and lower"; "the great white wall... gates in the middle of it on each of the four sides"; an "imperial road made out of a very hard and durable white stone"; "the Great Forest between Rockton and the Great Plains"; and "the Crips... the hill where the dead are buried."
 ##  History
 Tyr is a major component of the city, and the Temple of Tyr is a central organization for the city
 
-The dragon Starflare is allied with the Rockton leadership. 
+The dragon Starflare is allied with the Rockton leadership.
+
+Rockton is ruled by [[Emperor Grum|Grum (NPC)]], the avatar of Tyr, who also rules [[Afar|Afar (City)]] and Viridian.[^pw-20250706-grum] Beyond its alliance with Starflare, the city is on good terms with the region's metallic dragons generally, while holding a bias against chromatic dragons after a recent attack.[^pw-20250706-dragons] Of late, Rockton has been quietly massing armies outside its walls, for reasons not yet known.[^pw-20250706-armies]
+
+**War-muster (Session 15).** By 2026-03-01 the plain outside Rockton is black with a **great host** gathering for the coming Portal war: the **rock gnomes of Afar**, Rockton's **allied metallic dragons**, and a new people — the **Scimitarians** (green-and-gray banners bearing **reptilian eyes**; dark robes, large **scimitars**, and turbans with **face-veils**). Rockton itself sits on a powerful **node of four ley lines**.[^pw-20260301-scimitarians][^pw-20260301-nodes]
+
+### Temple of Tyr
+The city's central **Temple of Tyr** is **hallowed against undead** — [[Karl|Player-Log-Karl]] (a vampire) cannot cross its threshold, and the ward also strips invisibility and active spells from any who enter. The **[[Lady|Gods]] is part of Tyr's pantheon** and in good standing, so her followers ([[Flicka|Player-Log-Flicka]], [[Thwip|Player-Log-Thwip]]) can appeal to the High Priest, who can commune with her. The temple keeps a **hospital floor** for ailments magic can't easily cure — where the party found the burned halfling **[[Levi|Player-Log-Levi-Quickfoot]]** — and a dungeon below. The paladin captain **[[Timothy|Timothy (NPC)]]** (Flicka's killer, since promoted) serves here.[^pw-20260301-temple]
+
+[^pw-20260301-scimitarians]: Portal War, 2026-03-01 @ ~02:26–02:33 — "a big-ass army forming up outside… Rockton has allied metallic dragons"; "flags of various Afarian troops, the rock gnomes"; "green and gray colored flags… reptilian looking eyes… dark robes… large scimitars… turbans with face [veils]… those are the Scimitarians."
+[^pw-20260301-nodes]: Portal War, 2026-03-01 @ ~01:22–01:23 — "Rock[ton]… is one of the more powerful ones and it has four ley lines… all of the major city states are based on powerful nodes."
+[^pw-20260301-temple]: Portal War, 2026-03-01 @ ~03:16–03:24, ~03:68–03:70 — Karl bounces off the entry ("hallowed against undead"); "as soon as you enter your invisibility disappears… any spells you have cast"; "the lady is part of Tyr's pantheon… she is in good standing"; a hospital floor "for things that aren't easily cured by magic."
+
+[^pw-20250706-grum]: Portal War, 2025-07-06 @ ~00:34 — "lord grum, the leader of Rock[ton]," of Tyr's pantheon, who asked the Lady for dangerous but trustworthy redeemed agents.
+[^pw-20250706-dragons]: Portal War, 2025-07-06 @ ~01:30 — Rockton "is allied with various metallic dragons that live in the area," with "a bias against" chromatic dragons who "recently attacked the city."
+[^pw-20250706-armies]: Portal War, 2025-07-06 @ ~01:17 — "rockton's been building up an army that's inhabiting all the grounds outside the walls... we don't know why." 
+### Arcane shops
+Rockton has several arcane dealers of varying honesty: **"Crazy Pete's" Knick Nacks** (Pete), **Steven's Arcane Items** (Steven Miller — a gouger; he flagged [[Ox|Player-Log-Oxidontor]] as a troublemaker after Ox stormed out over his prices), and **Consuela's House of the Arcane** (a tiefling; fair prices and a good scroll stock — the party bought scrolls of Misty Step and See Invisibility here). A running local novelty is **"Gary's Gem,"** a gem cut like a **d20** ("Gary's dice") after a figure who "lived a thousand years ago," wildly overpriced everywhere.[^pw-20260308-shops]
+
+[^pw-20260308-shops]: Portal War, 2026-03-08 @ ~02:31–02:40 — "Pete's Arcane Knickknacks… call me Crazy Pete"; "Steven's Arcane items… I am Steven [Miller]"; "300 gold for a Gary's Gem… highway robbery"; "Consuela's House of the Arcane" (a tiefling sign); gems "cut like D20s, which Gary's dice… Gary's gems are."
+
 ##  Rumors
 The city sewer system is particularly dangerous. Various dangers lurk there, including massive swarms of rats, capable of devouring entire parties.
