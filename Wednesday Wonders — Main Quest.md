@@ -16,6 +16,6 @@
 
 ## Party
 - **[[Levi Quickfoot|Player-Log-Levi-Quickfoot]]** — halfling arcane caster, Fated (continues from [[SuperSaturdays|SuperSaturdays — Main Quest]]).
-- **[[Isona "Issy"|Player-Log-Isona]]** — human paladin of Tyr; **blinded by the mad goddess [[Iune|Gods]] in Session 30** (sighted before then).
+- **[[Isona "Issy"|Player-Log-Isona]]** — human paladin of Tyr; **blinded by the mad goddess [[Iune|Gods]]** (sighted before then).
 
 *(Wednesday Wonders campaign, the shared world.)*

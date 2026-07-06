@@ -1,13 +1,15 @@
 ## Portal: War For Control Campaign
 ### Quick Summary
 
-> _🧭 Memory-jogger — auto-maintained (updated 2026-07-03). Detailed entries below, newest first._
+> _🧭 Memory-jogger — auto-maintained (updated 2026-07-05). Detailed entries below, newest first._
 
 **Open threads**
 - **The charge:** keep the [[Scepter|The Scepter (Item)]] from the wrong hands. The Fated's road to it runs *through freeing the [[Titans]]* — resurrect **Pyra (fire) first**, then **Petra**, then **[[Karl|Player-Log-Karl]]** (or one Karl trusts) claims the Scepter. → [[Portal War — Main Quest]]
-- **Where we are:** at the drow **village of [[Pyra|Pyra (City)]]** (priestess **[[Onyx|Onyx (NPC)]]**). At the crystal that is the dead Titan Pyra's body, Lily crossed the guardian **ash-field** safely and Thwip was nearly disintegrated trying — next we consult the **[[stone library|Stone Libraries]]** set in the crystal. Already outfitted for the **plane of fire**.
+- **The plane of fire (next big step):** cross to the **elemental plane of fire** via a **plane-shift at the spire** by Pyra's crystal — a spell we lack. Everything there burns without end; only **[[Ash|Player-Log-Ash]]** and Ox can bear it, so before we go we need **fire protection for all**, a way **there and back**, and word of **what guards** the crystal. Its holder, the fire-god **[[Inferno|Gods]]** (who helped kill Pyra), will oppose us — and every earlier group that tried this **died**.
+- **The red dragon hunts Karl.** Its third attack (at [[Pyra|Pyra (City)]]'s valley) confirmed it's after **Karl**, not me; driven off, it teleported away through a foot-ring. Its **lair and hoard** lie ~half a night off — where **[[Gator|Gator (NPC)]]**'s Lakeside guild raiders (incl. Ash) died — a target for later.
+- **[[Ash|Player-Log-Ash]] joined us** — a fire genasi the [[Lady|Gods]] raised and sent to guard Karl (once of Flicka's old Lakeside thieves' guild).
 - **[[David|David (NPC)]]:** a Fated swordsman contracted to kill Karl — fled by teleport; his intelligent, soul-eating blade is the real danger.
-- **Lily / "Flower":** the gaunt girl we freed from the spider's webs, whom Zurg Nu remade into a true paladin (blue-hammer sigil, wields a **Sword of Lords** +3). Her nature still unfolding.
+- **Lily:** the once-healing-immune girl remade a true paladin (blue-hammer sigil, **Sword of Lords** +3); after the library she is newly resolved — **[[Tyr|Gods]] himself has spoken to her**, bidding her aid Karl.
 
 <details><summary>🔒 Ox's secret (the party doesn't know)</summary>
 
@@ -15,6 +17,7 @@
 </details>
 
 **Recent sessions (most recent first)**
+- **Jul 5 (S24):** at Pyra's valley the **red dragon** returned a third time, chasing a fleeing fire-genasi, **[[Ash|Player-Log-Ash]]** — sole survivor of a guild raid on the dragon's own lair, raised by the Lady to guard Karl. We drove the dragon off (it named **Karl** its quarry and blinked away through a foot-ring); I sent it a taunting *Sending* (no reply) and we took its blood and quality **scales**. Karl consulted the crystal's librarian **[[Knowledge|Stone Libraries]]**: the fire-god **[[Inferno|Gods]]** holds Pyra's plane; the **elementals made the whole multiverse** (the gods none of it); it took **hundreds of gods** — Tyr among them — to fell Pyra and cripple Petra; air & water Titans run free. The way onward is a **plane-shift at the spire**, which we can neither cast nor yet survive. In camp we identified the **[[Mace of Godly Might|Mace of Godly Might (Item)]]** (a dead god's artifact that seizes its wielder's soul) and the stasis gem, the **[[The Stone of Time|The Stone of Time (Item)]]**.
 - **Jun 28 (S23):** parleyed a bulette-guardian (a drow druid) rather than fight; reached the drow **village of [[Pyra|Pyra (City)]]** and its priestess **[[Onyx|Onyx (NPC)]]**; learned the whole valley is the fallen Titan **Pyra**'s body (the stone library sits on her crystal), and that Karl's vampire maker **Valora** is an agent of Llolth. **Cliffhanger:** at the crystal, Lily crossed the ash safely but **Thwip was nearly disintegrated** attempting it — library questions still unasked.
 - **May 24:** through caverns to a chasm bridge (signs: back toward the city of **Coal**, ahead to the surface); the rod of lordly might says we teleported past the bridge to somewhere unknown; an illusory bulette — then a rumble.
 - **May 17:** identified the throne loot (**Zurg's Token** luck-coin, Lily's **Sword of Lords**, Karl's **[[Hammer of Petra's Fury|Hammer of Petra's Fury (Item)]]** — vorpal); torched Zurg Nu's web-lair and looted the great hoard (1,000pp / 30,000gp / 50,000sp + an arsenal); banked the platinum in Karl's gem; down into the Underdark to a runed 4-way crossroads and trapdoor, through to an **abandoned warforged keep**; detect-thoughts says Levi's crew took the **center tunnel**; camped.
@@ -27,6 +30,31 @@
 +2 magic longsword, adamantine property.
 elvish chainmail
 shield of bahamut hearaldry, +2 shield
+
+### Session 24 (2026-July-05)
+> *(Backfilled from session audio — no written entry of my own; verify.)*
+* Camped at the ash circle by Pyra's crystal while Karl re-attunes the Hammer of Petra in case its useful with the stone library.
+* I sense a dragon before we hear it — the [[red dragon|Red Dragon (NPC)]] from Petra (same one; right wing  broken). It bursts from the trees chasing a man across the field.
+* The man has the Lady's daisy on his forehead, so we run to help. Lily charges the dragon; the rest follow. I circle the ash on foot rather than risk crossing the disintegration field.
+* Dragon is a 9th-level sorcerer: heals itself with a 9th-level spell; breathes fire (the runner is immune, walks through it).
+* Combat: Lily blesses + smites; Karl rages (Kingsblade auto-crit, frenzy); Flicka sneak-attacks invisibly (Sword of Lordly Might + adamantine dagger; slasher feat gives the dragon disadvantage); Ash uses a greataxe (two attacks); I cast mind spike to burn its legendary saves.
+* My plan (enlarge/reduce to shrink it, then Otiluke's resilient sphere, then let it re-expand) never triggers — it wears a ring on each foot and teleports out through one when bloodied. It tells Karl "now I have found you, little one." It hunts Karl (the Fated), not me.
+* I cast a taunting Sending: "You ran from a wyrmling, a kobold, and a pixie. The bards are going to sing about your cowardice for centuries.  Try again lesser bitch." ; no reply. We collect dragon blood and scales (survival check — all usable quality; one scale ruined by Lily's sword through it).
+* The runner is [[Ash|Player-Log-Ash]] — fire genasi fighter, ex-member of [[Gator|Gator (NPC)]]'s Lakeside thieves' guild (Flicka's old guild). Gator sent a party to loot this dragon's hoard; all died; the [[Lady|Gods]] raised Ash and sent him to find and protect the group's leader (Karl).
+* Karl consults the crystal's [[celestial library|Stone Libraries]] (librarian: Knowledge). Notes:
+	* [[Inferno|Gods]] — god of the elemental plane of fire ("patron of fire and rage"), no pantheon, stays on his plane. Helped kill [[Pyra|Titans]] and claimed her plane after. Would oppose freeing her; strong, but would likely lose to a freed prime Titan.
+	* Pyra's crystal = her life-force; a twin exists on the fire plane. Free her on her plane → the crystal here vanishes (the library stone drops; the library stays).
+	* God-war: a few hundred gods, and every god (incl. [[Tyr|Gods]]), took part; only Pyra was killed; Petra crippled; air (Maelstrom) and water (Aqua) still free.
+	* Cosmology: the prime elementals created the multiverse ("big boom"); gods created none of it — gods are emergent from worship. The elementals made the Fated as a countermeasure. (Conflicts with the Hammer-vision's "Grum created the planet.")
+	* Route to the plane of fire: plane shift at the spire by the crystal (not through the crystal). We lack the spell.
+* The drow of [[Pyra|Pyra (City)]] cheer us (they think we killed the dragon; we only drove it off). Reported to [[Onyx|Onyx (NPC)]].
+* [[Onyx|Onyx (NPC)]]: one earlier group tried the plane of fire (~200+ years ago, more powerful); none returned. Confirms Karl's vampire sire is ancient, evil, and a player in this game.
+* Plane-of-fire problem: everything there burns constantly. Only Ash (fire immune) and I can survive; the rest need fire immunity, not just resistance. To do: plane shift (there and back), fire protection for all, intel on what guards the crystal.
+* Item identification (Karl, Imperial Identify):
+	* Good mace = [[Mace of Godly Might|Mace of Godly Might (Item)]] — artifact of a dead god. +5, AC bonus, multiple damage types, legacy vorpal (nat 20 = kill). Every attune/wield: very hard Wis save or permanent takeover by the god within; does not affect gods. No one attunes it.
+	* Stasis/storage gem = [[The Stone of Time|The Stone of Time (Item)]] — artifact; contents suffer no time loss; not sentient; not attuned (attuning would reveal more).
+	* Woolly mammoth statuette = figurine of wondrous power (command word; carries 4 medium sized creatures; returns to statuette if killed).
+	* Inventory: Thwip has an open attunement slot and an unassigned elven chain +2.
 
 ### Session 23 (2026-June-28)
 > *(Backfilled from session audio — the written entry held only the found-spellbook lists below; verify.)*

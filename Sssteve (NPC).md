@@ -1,6 +1,6 @@
 # Sssteve (NPC)
 
-The **leader of a lizardfolk bandit band** that ambushed the party by night on the road to Stoneforge (SuperSaturdays, Session 3). Taken captive and kept bound as a **bargaining chip**, he proved to have some history with **[[Heartstown|Heartstown (City)]]**; the party turned him over to Heartstown's jailer (Session 4). He gave little up — "just part of a band of lizardman bandits."[^ss-sssteve]
+The **leader of a lizardfolk bandit band** that ambushed the party by night on the road to Stoneforge (SuperSaturdays). Taken captive and kept bound as a **bargaining chip**, he proved to have some history with **[[Heartstown|Heartstown (City)]]**; the party turned him over to Heartstown's jailer. He gave little up — "just part of a band of lizardman bandits."[^ss-sssteve]
 
 *(SuperSaturdays campaign.)*
 

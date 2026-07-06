@@ -1,5 +1,11 @@
 ## Portal: War For Control — Flicka's Log
 
+### Session 24 (2026-07-05)
+* So much for a quiet morning. That **red dragon** from Petra comes bursting out of the woods chasing some big axe-swinging fellow, and Lily just *bolts* at it — a whole dragon! — so naturally we all pile in. I went superior-invisible (obviously) and stuck my **flaming Sword of Lordly Might** and my automatic-crit dagger into its side while nobody could see me, and my little slasher trick left it swinging with disadvantage. It got beat up worse than it dished out and **poofed away through a toe-ring**, hissing that it's really after Karl. Rude of it to run before I could rob it properly.
+* Funny thing: the running man is **[[Ash|Player-Log-Ash]]**, and I *know* him — he was muscle in **[[Gator|Gator (NPC)]]**'s thieves' guild back in **[[Lakeside|Lakeside (City)]]**, same as me. Gator sent his crew to loot the dragon's hoard; they all died; the **Lady** raised Ash and told him to come guard "the leader of a group" — that's Karl. He's a **fire genasi**, strolls through dragon-fire like it's a sea breeze. I said hello in his head and terrified him appropriately.
+* Karl did his crystal-library thing (I stayed well clear of the ash — a god told me not to go in there and I *listened*, thank you). Big doom-lore: the plane of fire is next, and everything there burns forever, so it's Ash and Ox who can go and the rest of us who become toast. Lovely.
+* Camp gossip: the good mace is a soul-stealing artifact (the **Mace of Godly Might**) and — charming — they suggested giving it to *me* so it can eat the "chaos monkey." I'm choosing to be flattered.
+
 ### Session 23 (2026-06-28)
 * Something big and stony came burrowing after us, and instead of the usual stabbing we did *diplomacy* — Karl flashed his Titan hammer and **[[Lily|Lily (NPC)]]** stood her ground with her shiny new paladin glow while it roared at her. I stayed usefully invisible and ready to misbehave, but it didn't come to that. Then: sunlight! A town! After all this dark, I could kiss a lamppost. Ox spent the downtime doing homework with his spellbooks. I did not.
 

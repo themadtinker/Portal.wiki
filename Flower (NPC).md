@@ -2,9 +2,9 @@
 
 > Note: this Flower — the **ogre** — is a **distinct character** both from **Claire** and from the **pixie-goddess [[Flower|Gods]]** (patron of [[Flicka|Player-Log-Flicka]] and, in *Portal Gone*, the maker of the pixie [[Rose|Rose (NPC)]] for [[Lilja|Player-Log-Lilja-Cribben]]). The shared name is coincidence — per the DM ([[DM Rulings]] §DMV-003).
 
-Flower is specifically a **civilized, giant-blooded ogre** — which is why the party gave Flower the **imperial giant-blood-only great club** taken in Session 08. Flower casts bless, shield, resistance, and fly, and is the party's front-line healer.[^pw-20251109-flower]
+Flower is specifically a **civilized, giant-blooded ogre** — which is why the party gave Flower the **imperial giant-blood-only great club** taken. Flower casts bless, shield, resistance, and fly, and is the party's front-line healer.[^pw-20251109-flower]
 
-*(Flower is **male** — he/him. The DM used "he/him" consistently from Session 10 on; a few early sessions slipped into "she/her," now corrected.)*[^pw-20251109-flower]
+*(Flower is **male** — he/him. The DM used "he/him" consistently; a few early sessions slipped into "she/her," now corrected.)*[^pw-20251109-flower]
 
 ## Sources
 [^pw-20250817-flower]: Portal War, 2025-08-17 @ ~03:10–03:13 — "the only character to add to the group [is] the NPC healer... I built the healer just in case one of you guys didn't take it."

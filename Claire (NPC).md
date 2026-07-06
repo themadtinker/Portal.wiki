@@ -1,6 +1,6 @@
 # Claire (NPC)
 
-A lone, road-worn **warrior** staying at the party's [[Rockton|Rockton (City)]] inn (Session 16), just returned from an expedition **"up by Portal"** — and **the only one of her band to make it back**. Watchful and armed (she won't answer a door unarmed), weary, but looking out for "you younger ones," she told the party to be quiet and to **think before they speak** in public. She advised smuggling the undead [[Karl|Player-Log-Karl]] past wards using the storage/stasis gem.[^pw-20260308-claire]
+A lone, road-worn **warrior** staying at the party's [[Rockton|Rockton (City)]] inn, just returned from an expedition **"up by Portal"** — and **the only one of her band to make it back**. Watchful and armed (she won't answer a door unarmed), weary, but looking out for "you younger ones," she told the party to be quiet and to **think before they speak** in public. She advised smuggling the undead [[Karl|Player-Log-Karl]] past wards using the storage/stasis gem.[^pw-20260308-claire]
 
 [[Flicka|Player-Log-Flicka]]'s insight marked Claire's sword as a **[[Kingsblade|Kingsblades]]** — per Ox's notes, the **elven Kingsblade "Leafcutter"** (the blade that "always cuts"; grants haste / an extra action). As a survivor of Portal's center, she is a potential source of intelligence on the Scepter's resting place.[^pw-20260308-claire]
 

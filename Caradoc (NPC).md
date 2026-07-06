@@ -1,6 +1,6 @@
 # Caradoc (NPC)
 
-A **hill‑dwarf barbarian** who bears the **[[Lady|Gods]]'s flower** tattooed on his skin — recruited by [[Melody|Player-Log-Melody-Swiftfoot]] at the Deathseekers' Guild (SuperSaturdays, Session 8) to stand in the party's front line. With him and the cleric [[Gary|Gary (NPC)]], the party took the name **"The Resurrected."** He survived a **spectre's** grey, life‑draining touch in Session 10 (unlike [[Cleotis|Cleotis (NPC)]], who died to it).[^ss-caradoc]
+A **hill‑dwarf barbarian** who bears the **[[Lady|Gods]]'s flower** tattooed on his skin — recruited by [[Melody|Player-Log-Melody-Swiftfoot]] at the Deathseekers' Guild (SuperSaturdays) to stand in the party's front line. With him and the cleric [[Gary|Gary (NPC)]], the party took the name **"The Resurrected."** He survived a **spectre's** grey, life‑draining touch (unlike [[Cleotis|Cleotis (NPC)]], who died to it).[^ss-caradoc]
 
 *(SuperSaturdays campaign.)*
 

@@ -2,7 +2,7 @@
 
 He ran down and killed the pixie [[Flicka|Player-Log-Flicka]] at a ley-line runestone before [[The Lady|Gods]] intervened — she named his black heart and commanded him away. He rode off swearing that if deceived he would return and kill them all. **A recurring antagonist.**[^pw-20250817-timothy]
 
-**Update (Session 15):** Timothy now serves as a **captain at the Temple of Tyr in Rockton**, having been **promoted for killing Flicka**. When the party passed through the temple he **threatened her again** ("I'll kill you again and make it stick"). The temple's high leadership was displeased to learn of it — the [[Lady|Gods]], whose follower Flicka now is, sits in Tyr's pantheon in good standing.[^pw-20260301-timothy]
+**Update:** Timothy now serves as a **captain at the Temple of Tyr in Rockton**, having been **promoted for killing Flicka**. When the party passed through the temple he **threatened her again** ("I'll kill you again and make it stick"). The temple's high leadership was displeased to learn of it — the [[Lady|Gods]], whose follower Flicka now is, sits in Tyr's pantheon in good standing.[^pw-20260301-timothy]
 
 > *Needs review:* the DM also referenced "Captain Latheer's paladins" and a separate gnome, "Captain Isidore," attending Levi. Confirm which name attaches to Flicka's killer (established as **Timothy**).
 

@@ -1,6 +1,6 @@
 # Hammer of Petra's Fury (Item)
 
-An **artifact stone maul** of the Titan [[Petra|Titans]], given to the [[Fated]] [[Karl|Player-Log-Karl]] in the Dead City of Petra (Session 08). It rested atop Petra's ziggurat and **turned the unworthy to stone** on any touch — [[Thwip|Player-Log-Thwip]] and even [[Ox|Player-Log-Oxidontor]]'s arm began to petrify; only the Fated could lift it.[^pw-20251026-hammer]
+An **artifact stone maul** of the Titan [[Petra|Titans]], given to the [[Fated]] [[Karl|Player-Log-Karl]] in the Dead City of Petra. It rested atop Petra's ziggurat and **turned the unworthy to stone** on any touch — [[Thwip|Player-Log-Thwip]] and even [[Ox|Player-Log-Oxidontor]]'s arm began to petrify; only the Fated could lift it.[^pw-20251026-hammer]
 
 Speaking the word **"Petra"** floods the wielder with the elemental memory of the world — a once-per-day recall of a place's or subject's deep history (an INT check to draw out specific lore).[^pw-20251026-hammer]
 
