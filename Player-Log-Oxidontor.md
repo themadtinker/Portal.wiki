@@ -1,11 +1,12 @@
 ## Portal: War For Control Campaign
 ### Quick Summary
 
-> _🧭 Memory-jogger — auto-maintained (updated 2026-07-05). Detailed entries below, newest first._
+> _🧭 Memory-jogger — auto-maintained (updated 2026-07-19). Detailed entries below, newest first._
 
 **Open threads**
 - **The charge:** keep the [[Scepter|The Scepter (Item)]] from the wrong hands. The Fated's road to it runs *through freeing the [[Titans]]* — resurrect **Pyra (fire) first**, then **Petra**, then **[[Karl|Player-Log-Karl]]** (or one Karl trusts) claims the Scepter. → [[Portal War — Main Quest]]
-- **The plane of fire (next big step):** cross to the **elemental plane of fire** via a **plane-shift at the spire** by Pyra's crystal — a spell we lack. Everything there burns without end; only **[[Ash|Player-Log-Ash]]** and Ox can bear it, so before we go we need **fire protection for all**, a way **there and back**, and word of **what guards** the crystal. Its holder, the fire-god **[[Inferno|Gods]]** (who helped kill Pyra), will oppose us — and every earlier group that tried this **died**.
+- **The plane of fire (next big step):** cross to the **elemental plane of fire** via a **plane-shift at the spire** by Pyra's crystal — a spell we lack. Everything there burns without end; only **[[Ash|Player-Log-Ash]]** and Ox can bear it, so before we go we need **fire protection for all**, a way **there and back**, and word of **what guards** the crystal. Its holder, the fire-god **[[Inferno|Gods]]** (who helped kill Pyra), will oppose us — and every earlier group that tried this **died**. *(Rockton debrief:)* Inferno thrones at the **[[City of Bronze|Bronze (City)]]**, the plane's only city, and the **spire has two ends** — our valley crystal and Bronze's heart. For the plane-shift and fire-wards, consult **[[Ian|Ian (NPC)]]**, the Empire's high wizard, and the city libraries.
+- **Changelings in Rockton; Grum rides to war.** The Empress **[[Kris|Kris (NPC)]]** hunts **[[changeling|Fauna]]** infiltrators in the castle (our valley escort was one). **Grum** leaves to lead the army west (a wolf-lord + the **[[Corrupted Tooth]]** goblins, [[Flicka|Player-Log-Flicka]]'s people's killers); he gave **Karl** a **summoning ring** to reach him, and offered a secret **safe house** (a Weston east-coast cliff-town by airship). New Fated caution: a god can perceive Karl **through a companion's eyes** if that friend knows he's Fated.
 - **The red dragon hunts Karl.** Its third attack (at [[Pyra|Pyra (City)]]'s valley) confirmed it's after **Karl**, not me; driven off, it teleported away through a foot-ring. Its **lair and hoard** lie ~half a night off — where **[[Gator|Gator (NPC)]]**'s Lakeside guild raiders (incl. Ash) died — a target for later.
 - **[[Ash|Player-Log-Ash]] joined us** — a fire genasi the [[Lady|Gods]] raised and sent to guard Karl (once of Flicka's old Lakeside thieves' guild).
 - **[[David|David (NPC)]]:** a Fated swordsman contracted to kill Karl — fled by teleport; his intelligent, soul-eating blade is the real danger.
@@ -17,6 +18,7 @@
 </details>
 
 **Recent sessions (most recent first)**
+- **Jul 19 (S25):** a town/planning session. In [[Pyra|Pyra (City)]]'s cavern we argued an hour over the single **dragon's-bane toadstool** in our loot (deadly to me) — declined a drow herbalist's **25,000pp**, kept it, and Flicka quietly **planted it on me** with a decoy left behind. Rather than endanger our drow hosts we left: **[[Pyra's Wizard|Pyra's Wizard (NPC)]]** chuted us to a **transport ring** and Karl jumped us to **[[Rockton|Rockton (City)]]** castle. There the Empress **[[Kris|Kris (NPC)]]** (mid-changeling-killing) and **Grum** briefed us: Inferno thrones at the **[[City of Bronze|Bronze (City)]]**; Pyra's **spire has two ends**; seek **[[Ian|Ian (NPC)]]** for planar travel + fire-wards. **[[Changelings|Fauna]]** infest Rockton; a god can see Karl **through a companion's eyes** if they know he's Fated. Grum gave **Karl** a **summoning ring**, offered a **safe house**, and rides west to war (a wolf-lord + the **[[Corrupted Tooth]]** goblins, who slew [[Flicka|Player-Log-Flicka]]'s tribe).
 - **Jul 5 (S24):** at Pyra's valley the **red dragon** returned a third time, chasing a fleeing fire-genasi, **[[Ash|Player-Log-Ash]]** — sole survivor of a guild raid on the dragon's own lair, raised by the Lady to guard Karl. We drove the dragon off (it named **Karl** its quarry and blinked away through a foot-ring); I sent it a taunting *Sending* (no reply) and we took its blood and quality **scales**. Karl consulted the crystal's librarian **[[Knowledge|Stone Libraries]]**: the fire-god **[[Inferno|Gods]]** holds Pyra's plane; the **elementals made the whole multiverse** (the gods none of it); it took **hundreds of gods** — Tyr among them — to fell Pyra and cripple Petra; air & water Titans run free. The way onward is a **plane-shift at the spire**, which we can neither cast nor yet survive. In camp we identified the **[[Mace of Godly Might|Mace of Godly Might (Item)]]** (a dead god's artifact that seizes its wielder's soul) and the stasis gem, the **[[The Stone of Time|The Stone of Time (Item)]]**.
 - **Jun 28 (S23):** parleyed a bulette-guardian (a drow druid) rather than fight; reached the drow **village of [[Pyra|Pyra (City)]]** and its priestess **[[Onyx|Onyx (NPC)]]**; learned the whole valley is the fallen Titan **Pyra**'s body (the stone library sits on her crystal), and that Karl's vampire maker **Valora** is an agent of Llolth. **Cliffhanger:** at the crystal, Lily crossed the ash safely but **Thwip was nearly disintegrated** attempting it — library questions still unasked.
 - **May 24:** through caverns to a chasm bridge (signs: back toward the city of **Coal**, ahead to the surface); the rod of lordly might says we teleported past the bridge to somewhere unknown; an illusory bulette — then a rumble.
@@ -25,11 +27,19 @@
 - **Apr 19:** the legendary spider dropped Karl and Thwip before we killed it; we freed the healing-immune **Lily** from its webs and recovered the corpses' loot (incl. Lily's +3 longsword).
 
 ---
-*Loose gear notes:*
-*  
-+2 magic longsword, adamantine property.
-elvish chainmail
-shield of bahamut hearaldry, +2 shield
+### Session 25 (2026-July-19)
+> *(Backfilled from session audio — no written entry of my own; verify.)*
+* A town/planning day. In [[Pyra|Pyra (City)]]'s cavern the party spends nearly an hour on the single **dragon's-bane [[toadstool|Flora]]** in our loot — a poison that kills dragons, so a weapon aimed at *me.* A drow herbalist offers **2,500pp** for it; the group refuses to sell or gift such power. I set one condition for keeping it: the first time it's turned on me, I'm gone.
+* [[Flicka|Player-Log-Flicka]] tells me telepathically she grabbed it *for* me, then invisibly **plants it on my person** (a decoy left with the drow). In-character I don't know it's on me.
+* A great enemy has already seen Karl, and lingering endangers the drow. **[[Pyra's Wizard|Pyra's Wizard (NPC)]]** leads us up to his workshop and down a hidden chute to a chamber holding a **transport ring** (he asks only to be told if [[Onyx|Onyx (NPC)]]'s people are ever killed, so he can avenge them). The **addresses on this ring and the tomb ring are defaced**, so our only known destinations are **[[Rockton|Rockton (City)]]** and **[[Afar|Afar (City)]]**; I burn a 3rd-level slot to open it, and we arrive in Rockton castle (its wards struck down for us by the resident mage).
+* **The Rockton debrief (Grum + the Empress [[Kris|Kris (NPC)]]).** Kris greets us wiping a **[[changeling|Fauna]]**'s blood from her dagger — the "wizard" who escorted us up the valley had been replaced; she's killed three this month. Intel gathered:
+	* The plane of fire's **only city is [[Bronze|Bronze (City)]]**, where **[[Inferno|Gods]]** thrones and guards Pyra's crystal; its denizens are pure-blooded **genasi** (e.g. one *Gavritz*), fire elementals, and visiting **red dragons** (occasionally gold/brass).
+	* **Pyra's spire has two ends** — our valley crystal here, and the **center of Bronze** there; the plane is entered *through* the spire, not the valley crystal directly.
+	* For **planar travel (there and back)** and **fire-immunity for the whole party**, consult **[[Ian|Ian (NPC)]]**, the Empire's high wizard, and use the **city libraries** (Inferno has no temple to interview).
+	* **New Fated rule:** a god cannot perceive a Fated — but *can* perceive one **through the eyes/mind of a non-Fated companion** who is present *and knows* the person is Fated. Worth guarding Karl's company.
+	* The Empire's warding cities are named as **Rockton, [[Vermilion|Vermilion (City)]], and a sea city** (Grum retook Vermilion from a demon-corrupted celestial). *(Reconcile vs. Grum's stated realms of Rockton/Afar/Viridian.)*
+* **Gifts & the war.** Grum gives **[[Karl|Player-Log-Karl]]** a **[[summoning ring|Grum's Summoning Ring (Item)]]** (say Grum's name + a wish → a portal to him) and offers a secret **safe house** — an imperial cliff-town on the **east coast of [[Weston|Westin (Continent)]]**, reached by an airship line due east of Rockton — since he's leaving to **lead the army west** against a **wolf-led host** and the **[[Corrupted Tooth]]** goblins (who slew [[Flicka|Player-Log-Flicka]]'s tribe and mother).
+* Also recalled from the library-scry: **six** hands touched the library column across history, **[[Levi|Player-Log-Levi-Quickfoot]]** among them (I knew him only by name; burn-scarred). Elementals, Kris notes, keep **no temples or worshippers** — their power is intrinsic.
 
 ### Session 24 (2026-July-05)
 > *(Backfilled from session audio — no written entry of my own; verify.)*
@@ -50,9 +60,9 @@ shield of bahamut hearaldry, +2 shield
 * The drow of [[Pyra|Pyra (City)]] cheer us (they think we killed the dragon; we only drove it off). Reported to [[Onyx|Onyx (NPC)]].
 * [[Onyx|Onyx (NPC)]]: one earlier group tried the plane of fire (~200+ years ago, more powerful); none returned. Confirms Karl's vampire sire is ancient, evil, and a player in this game.
 * Plane-of-fire problem: everything there burns constantly. Only Ash (fire immune) and I can survive; the rest need fire immunity, not just resistance. To do: plane shift (there and back), fire protection for all, intel on what guards the crystal.
-* Item identification (Karl, Imperial Identify):
+* Item identification (Imperial Identify):
 	* Good mace = [[Mace of Godly Might|Mace of Godly Might (Item)]] — artifact of a dead god. +5, AC bonus, multiple damage types, legacy vorpal (nat 20 = kill). Every attune/wield: very hard Wis save or permanent takeover by the god within; does not affect gods. No one attunes it.
-	* Stasis/storage gem = [[The Stone of Time|The Stone of Time (Item)]] — artifact; contents suffer no time loss; not sentient; not attuned (attuning would reveal more).
+	* Stasis/storage gem = [[The Stone of Time|The Stone of Time (Item)]] — artifact; contents suffer no time loss; not sentient; not attuned (attuning would reveal more). Attunement not required to use stasis effect.
 	* Woolly mammoth statuette = figurine of wondrous power (command word; carries 4 medium sized creatures; returns to statuette if killed).
 	* Inventory: Thwip has an open attunement slot and an unassigned elven chain +2.
 
@@ -76,7 +86,7 @@ shield of bahamut hearaldry, +2 shield
 	* 1st: Awaken rope, ~~Detect Magic, Magic Missile~~ (scribed), Shield. 
 	* 2nd:  Dark vision, Dragons breath, Knock, Scorching ray, 
 	* 3rd: Counter spell, Summon lesser demon
-	* 4th: Blight, Dimrnsion door
+	* 4th: Blight, Dimension door
 	* 5th: Scrying
 ### Session 22 (2026-May-24)
 * We continue through caverns. After two nights, we come to a bridge across a deep chasm. There are words on both exits in duergar and undercommon indicating the way we came from led to the city of Coal, and the way we're going leads to the surface.

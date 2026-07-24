@@ -1,3 +1,8 @@
+### Changeling
+**Gray-skinned shapeshifters** — slit nose, small mouth, thin eyes, white hair, and **three fingers and a thumb** — that **impersonate and replace people**, taking a victim's shape to infiltrate. A slain changeling **reverts to its gray true form** as the disguise decomposes. Widely dismissed as nursery-tale monsters, they are real and have been **infiltrating [[Rockton|Rockton (City)]]**: the Empress **[[Kris|Kris (NPC)]]** has killed three in a single month and cannot work out how they are getting in — including the "wizard" who had escorted the party up from **[[Pyra|Pyra (City)]]**'s valley, exposed as a changeling on her blade.[^pw-20260719-changeling]
+
+[^pw-20260719-changeling]: Portal War, 2026-07-19 @ ~03:15 — "the body is starting to decompose… it changes into a gray-skinned creature that has slits for its nose, small mouth, thin eyes, white hair… three fingers and a thumb… this is a changeling"; "it is the wizard that escorted you up there"; "this is the third one this month."
+
 ### Fadefish
 Fish with three rows of needlelike teeth which deliver toxin to the victim. When eaten, grants Greater Invisibility which lasts 24 hours, and cannot be removed.
 

@@ -10,7 +10,8 @@
 ## Open objectives
 *(The running memory-jogger lives at the top of [[Levi's log|Player-Log-Levi-Quickfoot]].)*
 - **The Iune Gambit** — forged letters to trick **[[Shar|Shar (Diety)]]** and Llolth into *healing* Iune (a redemption that would greatly empower the Lady).
-- **Issy's armor set** — a compass leads to scattered pieces; currently hunting the third in the Great Swamp.
+- **Issy's armor set** — a compass leads to scattered pieces of the Imperial **[[Lightning Set|Imperial Elemental Sets (Item)]]**; currently hunting the third in the Great Swamp (the compass now points *up inside* a sunken storm-giant war-construct — below).
+- **The storm-giant warforged** — a ~300-ft **Afarian imperial war-construct** (a dead storm giant rebuilt as a warforged, ~1,000 yrs old) stands sunk and dormant in the Great Swamp, shut off by **unhallowed ground**. Levi wants to un-hallow and reactivate it as transport/muscle; Issy's first attempt (S33) failed, answered by a **lady's laughter** (the [[Lady|Gods]]?).
 - **The ebon mace** — Ebon the greatwyrm's obsidian mace, hidden in the Great Northern Desert of [[Ost|Ost (Continent)]] (lead from the librarian **Hammer**).
 - **[[Durgan|Durgan (NPC)]] & the demons** — Durgan kidnapped by demons in [[Afar|Afar (City)]]; demon spies among Afar's own officials.
 

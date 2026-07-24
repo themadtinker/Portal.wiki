@@ -4,8 +4,6 @@ He ran down and killed the pixie [[Flicka|Player-Log-Flicka]] at a ley-line rune
 
 **Update:** Timothy now serves as a **captain at the Temple of Tyr in Rockton**, having been **promoted for killing Flicka**. When the party passed through the temple he **threatened her again** ("I'll kill you again and make it stick"). The temple's high leadership was displeased to learn of it — the [[Lady|Gods]], whose follower Flicka now is, sits in Tyr's pantheon in good standing.[^pw-20260301-timothy]
 
-> *Needs review:* the DM also referenced "Captain Latheer's paladins" and a separate gnome, "Captain Isidore," attending Levi. Confirm which name attaches to Flicka's killer (established as **Timothy**).
-
 [^pw-20260301-timothy]: Portal War, 2026-03-01 @ ~03:16, ~03:44–03:49 — "one of your paladins killed me… I killed you, I accomplished my mission and I got a promotion… if you cross me again I will kill you again and make sure it sticks"; the high priest is displeased ("you're in trouble").
 
 ## Sources

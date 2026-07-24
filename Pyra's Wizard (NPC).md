@@ -7,6 +7,10 @@ He works from a **tower he had built into the wall of Pyra's cavern**, rising to
 
 He is powerful enough to **identify artifacts on sight** — a murmured word and a **flower glows in his left eye**, reading a subject as Fated or cursed. It was he who identified Levi's [[Wan Ring|Wan Ring (Item)]], having himself **kept that ring for over twenty years** before deciding it must be lost forever.[^ww-20251002-pyrawizard]
 
+**Portal War (2026-07-19).** When Karl's band must leave [[Pyra|Pyra (City)]] quickly (to keep their enemies from falling on the village), the wizard takes them up to his workshop and **down a hidden chute** — behind a spinning shelf of parasite-jars — into a chamber holding a **transport ring**, the village's warded escape route (all other magical travel into the cavern is blocked). As he sends them on, he asks one thing in return: **word if [[Onyx|Onyx (NPC)]] and her people are ever killed, so that he may avenge them** — a telling note, given their old romance.[^pw-20260719-pyrawizard]
+
+[^pw-20260719-pyrawizard]: Portal War, 2026-07-19 @ ~02:23–02:33 — "we have to go up to my workshop"; the cavern's wards block all magical travel in, so he routes them via a hidden slide to a chamber with a transport ring; "if Onyx is killed and her people are killed, I need to know… I will have revenge."
+
 ## Parasite research
 His life's study is **magical parasites.** His lab holds **nine great jars**, each with the largest adult form of a different parasite (too big to threaten a person; their younger forms are the danger). Chief among his subjects is the **"morass parasite"** — the centipede-like creature that infests the crater of the **[[Morass of Extinction|Morass of Extinction (Location)]]**, which he insists is *not* a "space parasite" but a common magical parasite of this world (the crater itself was struck by a rock from the sky that pierced the aquifer). His grim advice on avoiding infestation: they crawl in unnoticed, so travel in a chain of companions each watching the next; hovering above the ground (e.g. a flying carpet) helps, unless they drop from the trees.[^ww-20251002-parasites]
 
