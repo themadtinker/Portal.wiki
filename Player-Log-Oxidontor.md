@@ -1,11 +1,11 @@
 ## Portal: War For Control Campaign
 ### Quick Summary
 
-> _🧭 Memory-jogger — auto-maintained (updated 2026-07-19). Detailed entries below, newest first._
+> _🧭 Memory-jogger — auto-maintained (updated 2026-08-02). Detailed entries below, newest first._
 
 **Open threads**
 - **The charge:** keep the [[Scepter|The Scepter (Item)]] from the wrong hands. The Fated's road to it runs *through freeing the [[Titans]]* — resurrect **Pyra (fire) first**, then **Petra**, then **[[Karl|Player-Log-Karl]]** (or one Karl trusts) claims the Scepter. → [[Portal War — Main Quest]]
-- **The plane of fire (next big step):** cross to the **elemental plane of fire** via a **plane-shift at the spire** by Pyra's crystal — a spell we lack. Everything there burns without end; only **[[Ash|Player-Log-Ash]]** and Ox can bear it, so before we go we need **fire protection for all**, a way **there and back**, and word of **what guards** the crystal. Its holder, the fire-god **[[Inferno|Gods]]** (who helped kill Pyra), will oppose us — and every earlier group that tried this **died**. *(Rockton debrief:)* Inferno thrones at the **[[City of Bronze|Bronze (City)]]**, the plane's only city, and the **spire has two ends** — our valley crystal and Bronze's heart. For the plane-shift and fire-wards, consult **[[Ian|Ian (NPC)]]**, the Empire's high wizard, and the city libraries.
+- **The plane of fire (next big step):** cross to the **elemental plane of fire** via a **plane-shift at the spire** by Pyra's crystal — a spell we lack. Everything there burns without end; only **[[Ash|Player-Log-Ash]]** and Ox can bear it, so before we go we need **fire protection for all**, a way **there and back**, and word of **what guards** the crystal. Its holder, the fire-god **[[Inferno|Gods]]** (who helped kill Pyra), will oppose us — and every earlier group that tried this **died**. *(Rockton debrief:)* Inferno thrones at the **[[City of Bronze|Bronze (City)]]**, the plane's only city, and the **spire has two ends** — our valley crystal and Bronze's heart. For the plane-shift and fire-wards, consult **[[Ian|Ian (NPC)]]**, the Empire's high wizard, and the city libraries. *(S27 progress:)* **[[Pyre|Pyre (NPC)]]**, the metallic-dragon queen, gifted us **8 fire gems**, a **[[Ring of Fire Elemental Control|Ring of Fire Elemental Control (Item)]]** for me, and a sealed **[[Platinum Chest|Platinum Chest (Item)]]** holding an unidentified white orb (identify it via **[[Riga|Riga (NPC)]]** in Outer [[Stoneforge|Stoneforge (City)]]). Still needed: the **plane-shift**, and an **alchemist** to actually brew the fire-resistance potions — we hold the ingredients and gems but have no brewer.
 - **Changelings in Rockton; Grum rides to war.** The Empress **[[Kris|Kris (NPC)]]** hunts **[[changeling|Fauna]]** infiltrators in the castle (our valley escort was one). **Grum** leaves to lead the army west (a wolf-lord + the **[[Corrupted Tooth]]** goblins, [[Flicka|Player-Log-Flicka]]'s people's killers); he gave **Karl** a **summoning ring** to reach him, and offered a secret **safe house** (a Weston east-coast cliff-town by airship). New Fated caution: a god can perceive Karl **through a companion's eyes** if that friend knows he's Fated.
 - **The red dragon hunts Karl.** Its third attack (at [[Pyra|Pyra (City)]]'s valley) confirmed it's after **Karl**, not me; driven off, it teleported away through a foot-ring. Its **lair and hoard** lie ~half a night off — where **[[Gator|Gator (NPC)]]**'s Lakeside guild raiders (incl. Ash) died — a target for later.
 - **[[Ash|Player-Log-Ash]] joined us** — a fire genasi the [[Lady|Gods]] raised and sent to guard Karl (once of Flicka's old Lakeside thieves' guild).
@@ -15,9 +15,12 @@
 <details><summary>🔒 Ox's secret (the party doesn't know)</summary>
 
 - **[[Cinder|Cinder (NPC)]]** (Queen of Chromatic Dragons) and **[[Pyre|Pyre (NPC)]]** (queen of the metallic dragons) want **Ox** to claim the Scepter for all dragonkind — against Ox's oath to the [[Lady|Gods]], who means it for Karl. The oath binds Ox only to *protect* the Fated, not to forgo the Scepter himself — the crack he's still wrestling with. Undecided; tell no one. (Session 15.)
+- **(S27, in person):** [[Pyre|Pyre (NPC)]] received Ox in her lair and, telepathically, **reaffirmed the two queens' goal** — that Ox take the Scepter — asking if he was favorable; **Ox assented with a nod.** She noted **[[Cinder|Cinder (NPC)]]** had claimed to bring "a message on Ox's behalf" that Ox never sent. She also gave Ox a sealed **[[Platinum Chest|Platinum Chest (Item)]]** holding a white orb **only he can open** — player-suspected to be a **[[Crown Jewel|Crown Jewels]]** (unconfirmed; identify via [[Riga|Riga (NPC)]]).
 </details>
 
 **Recent sessions (most recent first)**
+- **Aug 2 (S27):** downtime in **[[Vermilion|Vermilion (City)]]**. We rented a spy-trapped room at *Jake's Place* ([[Ash|Player-Log-Ash]] disarmed the trap-door ladder) and bought-then-refunded potion ingredients at the "Apothe-necessary" apothecary (no alchemist to brew). Sent to a lava pool at an abandoned **[[Devil's Fortress|Devil's Fortress (Location)]]**, I sensed a **magically-hidden dragon** and knew the **scroll-and-crown sigil** of **[[Pyre|Pyre (NPC)]], Queen of the Metallic Dragons** (an ancient brass, **[[Bahamut|Gods]]**'s avatar). She received us: confirmed Karl's **[[maul|Hammer of Petra's Fury (Item)]]** as Petra's city-destroyer, revealed **[[Cinder|Cinder (NPC)]]** had claimed to bear a message on my behalf I never sent, and gifted **8 fire gems**, a **[[Ring of Fire Elemental Control|Ring of Fire Elemental Control (Item)]]**, and a sealed **[[Platinum Chest|Platinum Chest (Item)]]** with a white orb only I may open (take it to **[[Riga|Riga (NPC)]]** in Outer [[Stoneforge|Stoneforge (City)]] to identify). *(Private Scepter thread — see spoiler above.)*
+- **Jul 26 (S26):** a research/shopping day, [[Rockton|Rockton (City)]] → [[Vermilion|Vermilion (City)]]. We drained Rockton's **Imperial Library** on the plane of fire, [[Inferno|Gods]], the Lady, and the primes; its head librarian is **[[Naptha|Naptha (NPC)]]**, a **great wyrm brass dragon**, who gave the Fated the way to raise **[[Pyra|Pyra (City)]]**: strike her crystal with the **[[Hammer|Hammer of Petra's Fury (Item)]]**, then the twin on the fire plane, *timed*. Fire-immunity needs **two different sources** (enchant ingredients: fire-elemental heart, salamander spleen, greater-hippo thyroid, **fire gem**). Got the public transport-ring addresses; teleported to **[[Vermilion|Vermilion (City)]]** (on [[Ost|Ost (Continent)]]) to hunt ingredients and shop — Lily's fire-resist ring, party comm-earrings, a portable hole, Thwip's animated shield, and my **Polymorph** & **Locate Creature** scrolls to scribe.
 - **Jul 19 (S25):** a town/planning session. In [[Pyra|Pyra (City)]]'s cavern we argued an hour over the single **dragon's-bane toadstool** in our loot (deadly to me) — declined a drow herbalist's **25,000pp**, kept it, and Flicka quietly **planted it on me** with a decoy left behind. Rather than endanger our drow hosts we left: **[[Pyra's Wizard|Pyra's Wizard (NPC)]]** chuted us to a **transport ring** and Karl jumped us to **[[Rockton|Rockton (City)]]** castle. There the Empress **[[Kris|Kris (NPC)]]** (mid-changeling-killing) and **Grum** briefed us: Inferno thrones at the **[[City of Bronze|Bronze (City)]]**; Pyra's **spire has two ends**; seek **[[Ian|Ian (NPC)]]** for planar travel + fire-wards. **[[Changelings|Fauna]]** infest Rockton; a god can see Karl **through a companion's eyes** if they know he's Fated. Grum gave **Karl** a **summoning ring**, offered a **safe house**, and rides west to war (a wolf-lord + the **[[Corrupted Tooth]]** goblins, who slew [[Flicka|Player-Log-Flicka]]'s tribe).
 - **Jul 5 (S24):** at Pyra's valley the **red dragon** returned a third time, chasing a fleeing fire-genasi, **[[Ash|Player-Log-Ash]]** — sole survivor of a guild raid on the dragon's own lair, raised by the Lady to guard Karl. We drove the dragon off (it named **Karl** its quarry and blinked away through a foot-ring); I sent it a taunting *Sending* (no reply) and we took its blood and quality **scales**. Karl consulted the crystal's librarian **[[Knowledge|Stone Libraries]]**: the fire-god **[[Inferno|Gods]]** holds Pyra's plane; the **elementals made the whole multiverse** (the gods none of it); it took **hundreds of gods** — Tyr among them — to fell Pyra and cripple Petra; air & water Titans run free. The way onward is a **plane-shift at the spire**, which we can neither cast nor yet survive. In camp we identified the **[[Mace of Godly Might|Mace of Godly Might (Item)]]** (a dead god's artifact that seizes its wielder's soul) and the stasis gem, the **[[The Stone of Time|The Stone of Time (Item)]]**.
 - **Jun 28 (S23):** parleyed a bulette-guardian (a drow druid) rather than fight; reached the drow **village of [[Pyra|Pyra (City)]]** and its priestess **[[Onyx|Onyx (NPC)]]**; learned the whole valley is the fallen Titan **Pyra**'s body (the stone library sits on her crystal), and that Karl's vampire maker **Valora** is an agent of Llolth. **Cliffhanger:** at the crystal, Lily crossed the ash safely but **Thwip was nearly disintegrated** attempting it — library questions still unasked.
@@ -27,6 +30,66 @@
 - **Apr 19:** the legendary spider dropped Karl and Thwip before we killed it; we freed the healing-immune **Lily** from its webs and recovered the corpses' loot (incl. Lily's +3 longsword).
 
 ---
+Found Spells: 
+* Cantrips: Acid splash, ~~Cats spring~~ (pick a replacement, chose Message), Cleansing (dne, prestidigitate instead), Dancing lights, Fire Bolt, Mage hand.
+* 1st: Awaken rope, ~~Detect Magic, Magic Missile~~ (scribed), Shield. 
+* 2nd:  Dark vision, Dragons breath, Knock, Scorching ray, 
+* 3rd: Counter spell, Summon lesser demon
+* 4th: Blight, Dimension door
+* 5th: Scrying
+* Scrolls to scribe (bought 2026-07-26, Vermilion): **Polymorph** (4th), **Locate Creature** (4th — *not on the wizard list*; scribing it needs a DM/imperial-magic ruling).
+
+**Scribing cost** (standard rate: 50 gp & 2 hrs per spell level; excludes the already-scribed *Detect Magic* / *Magic Missile* and the struck *Cat's Spring*):
+
+| Spell                    | Level                        | Cost         | Time     |
+| ------------------------ | ---------------------------- | ------------ | -------- |
+| ~~Acid Splash~~          | Cantrip (0)                  | 0 gp         | 0 h      |
+| ~~Cleansing~~            | Cantrip (0)                  | 0 gp         | 0 h      |
+| ~~Dancing Lights~~       | Cantrip (0)                  | 0 gp         | 0 h      |
+| ~~Fire Bolt~~            | Cantrip (0)                  | 0 gp         | 0 h      |
+| ~~Mage Hand~~            | Cantrip (0)                  | 0 gp         | 0 h      |
+| Shield                   | 1st                          | 50 gp        | 2 h      |
+| Darkvision               | 2nd                          | 100 gp       | 4 h      |
+| Dragon's Breath          | 2nd                          | 100 gp       | 4 h      |
+| Knock                    | 2nd                          | 100 gp       | 4 h      |
+| Scorching Ray            | 2nd                          | 100 gp       | 4 h      |
+| Counterspell             | 3rd                          | 150 gp       | 6 h      |
+| Summon Lesser Demons     | 3rd                          | 150 gp       | 6 h      |
+| Blight                   | 4th                          | 200 gp       | 8 h      |
+| Dimension Door           | 4th                          | 200 gp       | 8 h      |
+| Locate Creature (scroll) | 4th                          | 200 gp       | 8 h      |
+| Scrying                  | 5th                          | 250 gp       | 10 h     |
+| **Total**                | **13 leveled (+5 cantrips)** | **1,850 gp** | **74 h** |
+
+*(Cantrips are level 0 → 0 gp / 0 h and are normally gained on level-up rather than scribed, so the total is all from the 13 leveled spells. Some names — *Cleansing*, *Awaken Rope* — look homebrew (confirm level with the DM), and **Locate Creature** isn't on the wizard list at all, so scribing it needs the DM's nod under imperial magic. Per Zurg Nu's boon Ox's book is now **imperial**, so Temple may price imperial scribing differently than the default.)*
+
+---
+### Session 27 (2026-August-02)
+> *(Backfilled from session audio — no written entry of my own; verify.)*
+* Prep day in [[Vermilion|Vermilion (City)]]. I scribe scrolls during downtime (queue ~70 hrs). We take a room at Jake's Place; I *identify*/*detect magic* it — the spy trap-door there is mundane, no magic.
+* We still need fire gems. A city guard sells us (Flicka tips 2 gp) a transport-ring address to a lava pool; it drops us at an abandoned desert fort on [[Ost|Ost (Continent)]] — collapsed smithy and barracks, one stone tower with a strong door, a well; long deserted. (A [[Devil's Fortress|Devil's Fortress (Location)]]; I don't yet know a crossroads devil hides in that tower.)
+* Recon: I take dragon form and Flicka and I fly out. The fort sits on a bedrock outcrop; ~a mile off is a shadowed gash in the desert floor running north–south — a collapsed lava tube, ~half a mile before it seals to solid stone. No heat, no fumes; a dry, dead hole.
+* We all trudge over. At the tube's edge, in dragon form (more sensitive), I sense another dragon near — but its presence is magically blurred, so I can't tell type or exact spot. Hiding a dragon from a dragon takes high-circle magic; whoever it is doesn't want finding, and surely senses me back.
+* The lair's entrance is marked with a sigil in Draconic; touch it to announce yourself (like a doorbell), and it names whose lair it is. We search the surface — no sigil — so we descend into the tube and head south. The floor is cracked and stepped where the roof fell; the shade drops the heat to ~115°.
+* At the tunnel's end, a small wooden door (sized for halfling-or-less) with a sigil carved above it. I know it at once — a scroll beneath a crown, the mark of [[Pyre|Pyre (NPC)]], ancient brass Queen of the Metallic Dragons. Before I can touch it, Karl slaps his hand to the sigil; the door swings open. A gruff old brass-kobold retainer (spear and shield) demands our business, then reads me for a dragon by bearing alone and bows.
+* The door fits only small folk, and I can't *reduce* both big ones (it's concentration), so Thwip and I go in — I in human form, Flicka invisible on my shoulder — while Karl, Ash, and Lily wait outside. I crawl ~50 ft on hands and knees down a smooth, dressed tunnel lined with pictographs of the lady's battles.
+* Inside, the lair opens to dragon-scale: huge bronze doors, gigantic tapestries, chambers of shelved scrolls, and a hall ~50×300 ft with carved columns and floating light-orbs. A chamberlain announces "the lair of the great lady Pyre." She sits a throne at the far end — a small, pale, blonde human woman — and smiles us in.
+* Pyre receives us — she is [[Bahamut|Gods]]'s avatar and a high sorceress; she knows Karl is Fated only because [[Cinder|Cinder (NPC)]] told her. (Later she brings the big ones in by a portal to meet Karl.)
+* What she gives us:
+    * Confirms Karl's [[maul|Hammer of Petra's Fury (Item)]] was made by [[Petra|Titans]] to win the next war with the gods; a destroyer of cities, not for a brawl. She once tried and failed to take it from Petra himself.
+    * Reveals [[Cinder|Cinder (NPC)]] visited her claiming a message on my behalf I never sent, and did not name me.
+    * 8 fire gems (party); a [[Ring of Fire Elemental Control|Ring of Fire Elemental Control (Item)]] (me); a sealed [[Platinum Chest|Platinum Chest (Item)]], openable by me alone, holding an unidentified white Artifact orb — take to [[Riga|Riga (NPC)]] in Outer [[Stoneforge|Stoneforge (City)]] to identify.
+* My [[Soulspark|Soulspark (NPC)]]-tomb armor gives fire (and other) immunity in either form. Pyre keeps a mutual-defense pact with the crossroads devil in the fort's tower.
+* *(Private Scepter thread advanced — see spoiler above.)*
+
+### Session 26 (2026-July-26)
+> *(Backfilled from session audio — no written entry of my own; verify.)*
+* A research day. I ran Rockton's **Imperial Library** with my touch-read skill (Thwip and the librarians ferrying books) and pulled everything the city holds on the plane of fire, **[[Inferno|Gods]]**, the **[[Lady|Gods]]**, and the prime **[[Titans]]** — enough that the overload gave me a migraine until Lily's Lesser Restoration cleared it.
+* **[[Ian|Ian (NPC)]]** gave me a set of **spell-scribing supplies** gratis, and confirmed the **fire-resistance enchanting ingredients** (fire-elemental heart, salamander spleen, **fire gem**) are common enough to gather.
+* I introduced myself to the head librarian — **[[Naptha|Naptha (NPC)]]**, whom my dragon-sight named a **great wyrm brass dragon**, older than the world. He examined Karl's [[Kingsblade|Kingsblades]] and named the spirit in it a good man, not a dragon; and to the Fated he gave the method to raise **[[Pyra|Pyra (City)]]** (strike both her crystals with the Hammer, timed).
+* In Vermilion's scroll shop (kept by a talking sheep) I bought a **Polymorph** scroll and a **Locate Creature** scroll (800 gp each) — both to scribe. With my imperial book, that Polymorph won't stay a "modern" spell for long.
+* *(My private dragonkind-Scepter thread is unchanged this session — see the spoiler above.)*
+
 ### Session 25 (2026-July-19)
 > *(Backfilled from session audio — no written entry of my own; verify.)*
 * A town/planning day. In [[Pyra|Pyra (City)]]'s cavern the party spends nearly an hour on the single **dragon's-bane [[toadstool|Flora]]** in our loot — a poison that kills dragons, so a weapon aimed at *me.* A drow herbalist offers **2,500pp** for it; the group refuses to sell or gift such power. I set one condition for keeping it: the first time it's turned on me, I'm gone.
@@ -37,7 +100,7 @@
 	* **Pyra's spire has two ends** — our valley crystal here, and the **center of Bronze** there; the plane is entered *through* the spire, not the valley crystal directly.
 	* For **planar travel (there and back)** and **fire-immunity for the whole party**, consult **[[Ian|Ian (NPC)]]**, the Empire's high wizard, and use the **city libraries** (Inferno has no temple to interview).
 	* **New Fated rule:** a god cannot perceive a Fated — but *can* perceive one **through the eyes/mind of a non-Fated companion** who is present *and knows* the person is Fated. Worth guarding Karl's company.
-	* The Empire's warding cities are named as **Rockton, [[Vermilion|Vermilion (City)]], and a sea city** (Grum retook Vermilion from a demon-corrupted celestial). *(Reconcile vs. Grum's stated realms of Rockton/Afar/Viridian.)*
+	* The Empire's warding cities are named as **Rockton, [[Vermilion|Vermilion (City)]], and the sea city [[Vieles|Vieles (City)]]** (Grum retook Vermilion from a demon-corrupted celestial). *(DM-confirmed 2026-07-25: the sea city is [[Vieles|Vieles (City)]]; and the "Viridian" of Grum's stated realms is a misstatement for Vermilion.)*
 * **Gifts & the war.** Grum gives **[[Karl|Player-Log-Karl]]** a **[[summoning ring|Grum's Summoning Ring (Item)]]** (say Grum's name + a wish → a portal to him) and offers a secret **safe house** — an imperial cliff-town on the **east coast of [[Weston|Westin (Continent)]]**, reached by an airship line due east of Rockton — since he's leaving to **lead the army west** against a **wolf-led host** and the **[[Corrupted Tooth]]** goblins (who slew [[Flicka|Player-Log-Flicka]]'s tribe and mother).
 * Also recalled from the library-scry: **six** hands touched the library column across history, **[[Levi|Player-Log-Levi-Quickfoot]]** among them (I knew him only by name; burn-scarred). Elementals, Kris notes, keep **no temples or worshippers** — their power is intrinsic.
 

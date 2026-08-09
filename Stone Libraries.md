@@ -20,8 +20,8 @@ This stone library contains knowledge of the religions of the Imperial Empire �
 
 ### Celestial Beings (Ruby)
 In a hidden location, stolen from the city of Afar. The library contains information on celestial beings, both gods and primordial titans; its keeper's chosen name is **Knowledge**, who appears as a **human woman in red-and-black robes**, and its stated speciality is "gods and powerful [beings]… the titans."[^ww-20250626-celestial]
-Spoiler:
-<details>
+<details><summary>🔒 Spoiler</summary>
+
 It is mounted into the titan communication crystal, which resides in the ashland wastes where the fire titan was defeated, near the cave entrance to the village of Pyra. It was stolen by the residents of the nearby village from Afar. They claim it contains information that is damaging to Llolth, and want to keep it in a location protected from her.
 </details>
 

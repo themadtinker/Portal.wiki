@@ -38,7 +38,19 @@
 ### Heart Seeker
  * A special ability granted to some characters. Spend a bonus action to focus; your next melee or ranged attack then has a percentile chance to strike the heart for catastrophic (maximum) damage.[^pw-20250706-heartseeker]
 
+### Fire immunity & the plane of fire
+ * On the **elemental plane of fire** every surface burns; survival needs **immunity, not mere resistance.** Immunity requires **two entirely different sources** at once (e.g. a magic item **plus** a spell or an innate ability — *two magic items do not stack*). **Resistance plus a magic shelter** (e.g. Leomund's Tiny Hut) counts as immunity **while inside** the shelter.[^pw-20260726-fireimmunity]
+ * Enchanting an item of **fire resistance** takes three uncommon-but-gettable ingredients — a **fire elemental's heart** (the burnt pebbles left when it dies), a **salamander's spleen**, and a **greater hippopotamus's thyroid gland** — plus a **fire gem** (a magical crystal that forms at the edges of lava pools).[^pw-20260726-fireimmunity]
+ * **Plane shift** (7th-level) is the way across: a **wizard can first cast it at ~level 13**, and **cannot cast two in one day until level 20** — so a round trip (or a scouting run) needs **scrolls or items**, not just the spell (four castings if the party scouts first).[^pw-20260802-rules]
+ * A **potion of fire resistance lasts one hour.** Holding the ingredients is not enough — brewing requires an **alchemist**; an **herbalist cannot** make them. (**Fire gems** and **fire-elemental hearts** are *distinct* components.)[^pw-20260802-rules]
+
+### Contracts with fiends & drow
+ * Since the "**tripping of three**," a contract with a devil (or drow, fey, etc.) **cannot claim a signer's soul** for failure to pay — but **can claim their freedom** (enslavement) if they fail the goal the contract fronted them resources for. Such a contract is framed as an honest "meeting of two minds," not a trick.[^pw-20260726-contracts]
+
 ## Sources
+[^pw-20260726-fireimmunity]: Portal War, 2026-07-26 @ ~00:48–00:50, ~01:16, ~01:30 — "the remains of a fire elemental… its heart… a spleen of a salamander… thyroid gland of a greater hippopotamus… a fire gem"; "you have to have two sources… two different forms that are entirely different"; tiny-hut-plus-resistance grants immunity inside the hut.
+[^pw-20260802-rules]: Portal War, 2026-08-02 @ ~00:22, ~01:57, ~02:11 — plane shift "starts at level 13… I can't do two planar shifts in a day until level 20"; "potions of fire resistance… last an hour"; "they sell the ingredients to make potions if you have the capability… we have an herbalist… anybody an alchemist?"; fire gems "come from around the edges of pools of lava," distinct from "fire elemental hearts."
+[^pw-20260726-contracts]: Portal War, 2026-07-26 @ ~04:06 — "a contract is the meeting of two minds… I cannot claim your soul for failure to pay. I can however claim your freedom… like the gentleman you met earlier."
 [^pw-20250706-xp]: Portal War, 2025-07-06 @ ~02:08 — "this is experience point, not milestone... milestones only good for dms to have less work."
 [^pw-20250706-multiclass]: Portal War, 2025-07-06 @ ~00:20 — "if you multi-class you have to go to at least fifth level in any class," to keep casters from cheaply reaching 9th-level spells; game intended to reach level 20.
 [^pw-20250706-sources]: Portal War, 2025-07-06 @ ~01:11 — "blocked out all the legacy stuff... nothing from pre-2024"; the only outside source is Critical Role, with homebrew all DM-made and Mordenkainen's material in use (@ ~00:53).

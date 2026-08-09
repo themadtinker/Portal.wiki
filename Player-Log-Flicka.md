@@ -1,5 +1,15 @@
 ## Portal: War For Control — Flicka's Log
 
+### Session 27 (2026-08-02)
+* I got *zapped.* Rode in on Ox's shoulder minding my own business and a **pixie-zapper** I never saw laid me flat — no save, the meanies — and a gold kobold came at me with a **dustpan** like I was crumbs. Thwip scooped me up before I got swept into the bin. I'm keeping a list of every shop that's got one.
+* Best line of the day was mine: when the dragon-queen asked after our "exciting adventures," I blurted out the red dragon that nearly ate us. If you want the whole world to know a secret, tell it to Flicka. It's a gift.
+* The broken fort we teleported to turned out to sit right by the hidden lair of **[[Pyre|Pyre (NPC)]]**, Queen of the metallic dragons — a whole different, *much* politer dragon. I stayed invisible through the entire audience, casing her treasure-halls out of pure professional habit. Didn't lift a thing. Even I know better than to rob *that* one in her own house. Probably.
+
+### Session 26 (2026-07-26)
+* Nobody ever listens to the pixie, which is exactly how I like it. I nearly torched Thwip's whole seduction by telling the drow shopkeeper I'd killed most of the drow I'd ever met — recovered nicely, I think. She wouldn't even sell me a cookie for her poor bound human. Cruel.
+* But I found the good stuff: a ring called **[[Nature's Ally|Nature's Ally (Item)]]** — say "come here," a critter turns up, you touch it and *shrink* to ride it, invisible the whole way. I called a **raven** down over the walls and hopped on; it only says one word. *Nevermore.* Perfect. Also a **tickle feather**, for annoying people from a safe distance.
+* Serious bit: **[[Naptha|Naptha (NPC)]]** the librarian-dragon told Karl how to raise **[[Pyra|Pyra (City)]]** — hit her crystal here, then the twin on the fire plane, quick. We just need a way *there* (a plane shift we can't cast yet) and a way not to cook when we arrive.
+
 ### Session 25 (2026-07-19)
 * The grown-ups found a **[[mushroom|Flora]]** and discussed it until I fell asleep on Ox's cloak. Twice. Very important mushroom — kills dragons, worth a whole heap of platinum we didn't take — so obviously I turned invisible, swapped the real one for a boring decoy, and **tucked the good one straight into Ox's pocket.** Out of friendship! And mischief! The two best things. (Rolled a 25 to sneak, thank you very much.)
 * Then we left [[Pyra|Pyra (City)]]'s before the bad dragon's friends showed up, went down [[Pyra's Wizard|Pyra's Wizard (NPC)]]'s slidey-hole, through a magic **transport ring**, and landed inside a *castle* — [[Rockton|Rockton (City)]]! I said hi to the guard-wizard; people always remember me. Met a queen, **[[Kris|Kris (NPC)]]**, who murders **[[changelings|Fauna]]** with a little knife and doesn't even blink.

@@ -2,6 +2,16 @@
 
 > Ash — a **fire genasi fighter** (Aaron's character), once muscle for **[[Gator|Gator (NPC)]]**'s thieves' guild in **[[Lakeside|Lakeside (City)]]**, now a redeemed servant of **[[the Lady|Gods]]**, bearing her white daisy on his brow. Fire cannot touch him. He joins the party at Pyra's valley in Session 24.
 
+### Session 27 (2026-08-02)
+* I'm the one fire can't touch, so the burning plane is the one place I can just *stand* — which got me volunteered for everything. I talked us into a room at **Jake's Place** (five heads, ten gold), dragged a drunk out of our bed, muscled open a stuck **trap-door** nobody else could, and rigged the ladder beneath it to drop the next spy who climbs it. Carpenter's tools and a good hard pull.
+* They kept asking after my grandfather — **Peepaw Jack**, a **[[Lakeside|Lakeside (City)]]** thief. Might be living, might not; I saw him last some years back. If he still breathes, he may know the road to the plane of fire. Nobody decided anything, same as always.
+* Out in the desert I stood guard while the small ones crawled into a dragon's hole; then a portal opened and I walked into a palace under the sand to meet **[[Pyre|Pyre (NPC)]]**, a dragon-queen. **[[Lily|Lily (NPC)]]** made me wait outside first — something about me being "part of an underwater group." I don't always follow their meaning. I go where they point me, and I keep **[[Karl|Player-Log-Karl]]** breathing.
+
+### Session 26 (2026-07-26)
+* I mostly listened. The Chamberlain sussed me for a fire genasi on sight, and Ian's people made it plain I'm the only one of us who can simply *stand* on the plane of fire — the rest need immunity from two sources first.
+* I made my case for where we go next: the **[[Rotted-Tooth goblins|Corrupted Tooth]]** who killed my mother still hold her sword — a blade of real power, mine by right — out past **[[Lakeside|Lakeside (City)]]**. **[[Karl|Player-Log-Karl]]** already swore we'd make her killers pay; now there's a weapon in it too.
+* An old man in the castle, one of the Lady's, asked how I'd left my old work with **[[Gator|Gator (NPC)]]**. "Later, Gator," I told him. We don't do that anymore. Mostly.
+
 ### Session 25 (2026-07-19)
 * My new companions will argue for an hour about a mushroom. A poisonous one — death to dragons, which is awkward when one of us *is* a dragon — but an hour, all the same. We kept it. Then we left the drow who'd sheltered me, so my friends' enemies wouldn't fall on them, slid down [[Pyra's Wizard|Pyra's Wizard (NPC)]]'s chute into a magic **transport ring**, and stepped out inside the **castle at [[Rockton|Rockton (City)]]**.
 * I met the **Empress, [[Kris|Kris (NPC)]]**, who greeted us with a **[[changeling|Fauna]]**'s blood still on her dagger, and I heard the truth of where we're bound — the **plane of fire**, and its one city, **[[Bronze|Bronze (City)]]**, where the fire-god **[[Inferno|Gods]]** keeps his throne. There I'd be at home while the others burned. Strange, to want to go back to fire; stranger still to want to bring **[[Karl|Player-Log-Karl]]** safely through it. But that is what the Lady set me to do.

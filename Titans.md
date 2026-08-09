@@ -2,7 +2,9 @@ Primordial titans ruled over this prime material plane before all others, and we
 Among their last acts was to curse the invading gods by creating the [[Fated]].[^pw-20250706-curse]
 
 ### The old order
-Under the primordial titans, life moved in an endless cycle — beings were born, died, and returned as something new; there was no heaven or hell. The invading gods created the afterlives to bind mortals through fear of damnation or hope of paradise, and grew stronger the more they were worshipped. Faith is itself a force born of the gods' existence rather than made by them — the force the [[Fated]] bend.[^pw-20250706-oldorder]
+Under the primordial titans, life moved in an endless cycle — beings were born, died, and returned as something new; there was no heaven or hell. The invading gods created the afterlives to bind mortals through fear of damnation or hope of paradise, and grew stronger the more they were worshipped. Faith is itself a force born of the gods' existence rather than made by them — the force the [[Fated]] bend.[^pw-20250706-oldorder] A later detail from Rockton's library: a **soul exists only where a sentient being worships a god** — worship dedicates a soul that empowers that god and earns an afterlife of the god's choosing; those who worship none have **no soul** and are **"nature souls,"** recycled and reincarnated by nature (the original state of all life before the gods discovered the power in worship).[^pw-20260726-souls]
+
+[^pw-20260726-souls]: Portal War, 2026-07-26 @ ~02:16 — "a soul is… when any kind of humanoid creature that's sentient decides to worship a god… they have a soul that gets dedicated to that god… if they don't worship a god they don't have a soul… you're sort of a nature soul and you're essentially reincarnated."
 
 ### Status of the primes & how a slain prime is revived
 From the Toad of Knowledge: only one prime — **[[Pyra|Pyra (City)]], fire — was slain and is DEAD.** **Petra (earth) is crippled and restrained but alive** — the *most powerful* of the primes yet the *most vulnerable*, being land-bound (he can move anywhere through solid material but cannot leave it). **Air (Maelstrom) and water (Aqua) are alive and roam free** — the hardest to slay, dwelling in places deadly even to gods. At a ley-line **node of power** a prime is near-invincible (could hold off all the gods at once); isolated, a prime can be destroyed or crippled.[^pw-20260215-titans]
@@ -16,6 +18,10 @@ The celestial librarian **[[Knowledge|Stone Libraries]]** added detail: the fire
 ### The four primes and their peoples
 There are **four** prime elemental Titans, older than the gods, each the creator and patron of an elemental people: **Petra** (earth — a "he"), **Pyra** (fire — a "she"), **Aqua** (water), and **Maelstrom** (air). Giants and their kin worship their Titan rather than the gods — **stone, hill, and earth giants, ogres, and goliaths follow Petra**; fire giants follow Pyra; cloud giants follow Maelstrom; ice and water giants follow Aqua. Each Titan built a **city** peopled by the beings it created.[^pw-20251026-titans]
 
+**Elemental servants, and what a dead prime keeps.** The primes' created peoples stay loyal to the *Titan*, not to the gods who supplanted them: **fire elementals — and the [[fire genasi|Player-Log-Ash]] — still follow the dead [[Pyra|Pyra (City)]], never [[Inferno|Gods]].** When an elemental dies, nature simply **recycles and reincarnates** it (a fire elemental leaves only its "heart," a few burnt pebbles); **fire genasi are fire elementals reborn in mortal form.** Beyond the primitive hulking elementals, the primes keep **elemental myrmidons** — armored, intelligent guardians warding places the primes want held: **water** myrmidons in the deep ocean, **air** myrmidons "riding the storms." **Fire myrmidons** existed before Pyra's death; their whereabouts are now unknown. (Petra's city was once peopled by *humanoid* earth elementals; the hulking earth-monsters are a de-evolved remnant.)[^pw-20260726-elementals]
+
+[^pw-20260726-elementals]: Portal War, 2026-07-26 @ ~02:12–02:25 — "fire elementals do not follow inferno… the fire genasi would not worship inferno but they would follow… pyra"; when they die "nature recycles them and they're born again"; the burnt-pebble "heart"; "air and water elemental myrmidons… intelligent beings… defend the areas… the water ones… in the sea… the air ones… ride the storms"; fire myrmidons existed "back before pyra died"; Petra's city held humanoid earth elementals that the monsters "de-evolved" from.
+
 [^pw-20250706-invasion]: Portal War, 2025-07-06 @ ~00:56 — the gods "defeated the titan prime elementals... that controlled this area of the universe," a nexus for many planes.
 [^pw-20250706-curse]: Portal War, 2025-07-06 @ ~00:57 — the primes, about to lose, made the Fated as a parting blow against the gods.
 [^pw-20250706-oldorder]: Portal War, 2025-07-06 @ ~00:57 — under the primes life was "cyclical... born, you would die and then come back... no heaven, no hell — the gods created that so they maintained their worshipers"; "faith is a force created by the gods' existence."
@@ -27,16 +33,16 @@ There are **four** prime elemental Titans, older than the gods, each the creator
 
 ### Air
 Maelstrom is believed to have been utterly obliterated when the gods invaded.
-Spoilers:
-<details>
+<details><summary>🔒 Spoiler</summary>
+
 Maelstrom still exists, though where she is on the planet isn't clear. The titan communication crystal can be used to communicate with her.
 </details>
 
 ### Earth
 Petra was gravely injured, he retreated deep into the earth, beneath its home city.
 * Lot 14 of Rockton's available fiefdoms contains an abandoned city with no name, that is said was ancient even before the Portal war.  Three ley lines intersect here at a giant ziggurat. Deep beneath this ziggurat lies the Hammer of Petra, an artifact of that is able to shape the earth itself. The primordial god was rumored to be slain here, but actually resides deep beneath the ziggurat, with an angry disposition. 
-Spoilers:
-<details>
+<details><summary>🔒 Spoiler</summary>
+
 The titan communication crystal can be used to communicate with him.
 </details>
 
@@ -45,15 +51,15 @@ The titan communication crystal can be used to communicate with him.
 
 ### Water
 Aqua fled to the oceans, and is responsible for the massive titans plaguing traveling ships.
-Spoilers:
-<details>
+<details><summary>🔒 Spoiler</summary>
+
 The titan communication crystal can be used to communicate with him.
 </details>
 
 ### Fire
 Pyra retreated to the star after the invasion of the gods.
-Spoilers:
-<details>
+<details><summary>🔒 Spoiler</summary>
+
 Pyra is not in the star and is mostly, but not completely, dead. This information was intentionally kept hidden and the tale of fleeing to the star was spread to help prevent her discovery. Gifted persons that can use the titan communication crystal may hear her pleas to return her.
 </details>
  

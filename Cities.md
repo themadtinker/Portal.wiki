@@ -7,4 +7,4 @@
 * [[Lakeside|Lakeside (City)]]
 * [[Orcholme|Orcholme (City)]]
 * [[Rockton|Rockton (City)]]
-* [[Viridian]]
+* [[Vermilion|Vermilion (City)]]
