@@ -6,9 +6,9 @@
 - **DM:** Temple
 - **Status:** defunct (complete)
 - **Party:**
-    - [[Wreybar Glittergem|Player-Log-Wreybar-Glittergem]] "Wreybar" — Chris, gnome artificer/wizard
-    - [[Lilja Cribben|Player-Log-Lilja-Cribben]] — Val, half-elf ranger
-    - [[Grez|Player-Log-Grez]] — Brian, orc paladin
+    - [[Wreybar Glittergem|Player-Log-Wreybar-Glittergem]] "Wreybar" — gnome artificer/wizard
+    - [[Lilja Cribben|Player-Log-Lilja-Cribben]] — half-elf ranger
+    - [[Grez|Player-Log-Grez]] — orc paladin
 - **NPC allies:** _none_
 
 ## Shared-world threads

@@ -6,8 +6,8 @@
 - **DM:** Temple
 - **Status:** complete
 - **Party:**
-    - [[Melody Swiftfoot|Player-Log-Melody-Swiftfoot]] — Val
-    - [[Levi Quickfoot|Player-Log-Levi-Quickfoot]] — Chris
+    - [[Melody Swiftfoot|Player-Log-Melody-Swiftfoot]]
+    - [[Levi Quickfoot|Player-Log-Levi-Quickfoot]]
 - **NPC allies:** _none_
 
 ## Shared-world threads

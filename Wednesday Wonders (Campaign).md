@@ -6,8 +6,8 @@
 - **DM:** Temple
 - **Status:** active
 - **Party:**
-    - [[Isona|Player-Log-Isona]] "Issy" — Charlie
-    - [[Levi Quickfoot|Player-Log-Levi-Quickfoot]] — Chris
+    - [[Isona|Player-Log-Isona]] "Issy"
+    - [[Levi Quickfoot|Player-Log-Levi-Quickfoot]]
 - **NPC allies:** _none_
 
 ## Shared-world threads
