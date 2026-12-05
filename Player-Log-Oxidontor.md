@@ -910,3 +910,4 @@ reggie bane spell (stealth)
 Dragon trivia:
 * Doesn't need to sleep
 * Doesn't need to eat
+<!-- re-render 2026-12-05 -->
