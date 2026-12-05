@@ -11,5 +11,5 @@ Sneez is the [[Deathseekers]] party's hired goblin **guide** through the Underda
 The petrification held. Years later the Portal War party climbs the same ziggurat in the **Dead City of Petra** and finds **a statue of Sneez** standing there — the very goblin, still stone where the Hammer of Petra caught him, exactly where Portal Gone left him.[^pw-20251026-sneeze][^dmv-001]
 
 [^pg-sneez]: Portal Gone — Sneez the goblin guide, secretly Grumsh's agent (Grumsh: "he is the bravest… you can trust Sneez"); resurrected at Grumsh's temple (S22); psychic-blade rogue. Per the DM he tried to use the Hammer of Petra and was turned to stone at Petra's temple — cf. Wreybar's log, "the room in Petra where Sneez was turned to stone." (Earlier petrified by a trap in the Temple of Mask, S18–19, and recovered.)
-[^pw-20251026-sneeze]: Portal War, 2025-10-26 @ ~02:59–03:01 — atop the ziggurat, "there is a **statue of Sneeze**… a goblin that you do not know is named Sneeze, but he's standing there" (still petrified).
+[^pw-20251026-sneeze]: Portal War, 2025-10-26 @ ~02:59–03:01 — atop the ziggurat, "there is a **statue of Sneez**… a goblin that you do not know is named Sneez, but he's standing there" (still petrified).
 [^dmv-001]: **DM-verified** — see [[DM Rulings]] §DMV-001 (Sneez tried the Hammer of Petra, was petrified, and is the same goblin as the Petra-ziggurat statue).

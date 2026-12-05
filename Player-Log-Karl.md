@@ -1,5 +1,100 @@
 ## Portal: War For Control — Karl's Log
 
+### Session 36 (2026-11-01)
+* I could not move, but I could still act. I threw out the mammoth behind us at the bend and Ox sealed it in a sphere to plug the tunnel.
+* Ox handed me to Ash like a doll. When Ash was near death I put seventy points of healing into him from the Staff of Resurrection. That costs a day before I can raise anyone.
+* A wall of force sat over the bridge button and the gnolls were on us. We were beneath ground, out of reach of other gods, but the maul is Petra's. I asked her for help, though I do not like asking. "It is done." The rock folded back and opened to the sky.
+* At Cripple Creek I told the seeress we had been used to bring me to my maker, and that they could not stay.
+* Out of the temple of Shar and still frozen, I besieged the Lady. She came, cupped me in her hands and set me down free. She could not lift the blood curse.
+* I gave a hundred gold for the villagers. Tallinn dropped to one knee and swore me his service, and goes to gather his troop. I took his hand.
+* In Grum's camp I told the Emperor what we found. In the healer's tent I saw that the burned halfling is Fated.
+
+### Session 35 (2026-10-25)
+* We finished the room. I put down the last living captain with the maul and my own fists — claws under the rage, same as ever — and then stood in the doorway to keep the rest from forcing their way past while the others cleaned up.
+* When one of the gnolls rolled a natural 20 on Lily, my god-granted Silvery Barks voided it before it landed — small mercy, in hindsight, against what the night actually took from her — and I put a Sentinel strike into him for the trouble.
+* Past the vault, the big room: a woman on a throne, and the moment I saw her I knew her. My creator. I asked straight out whether killing her would kill me too — I don't have an answer, and I may not get to find out tonight.
+* She offered a deal: join her hunt for the Scepter, and my people live. Refuse, and we all join her collection as undead. She stood under Shar's own emblem to say it, which tells me more about where we are than she probably meant to.
+* Then she simply told me to stay, and I couldn't move. Whatever kept her out of my head before — gone. Ox shrank me down to nothing and carried me out in one hand while I couldn't lift a finger to help him do it. I owe him for that, and I don't like owing anyone for anything.
+
+### Session 34 (2026-10-18)
+* We finished sorting the haul from the acid pit. I don't need the dwarven thrower myself — too many attunement slots already spent on the maul I carry — but it's a plus-three warhammer with the throw property; it turns out anyone can wield it. It should go to Tallinn; his saber's not much and he can throw a one-handed weapon from horseback.
+* Beyond the acid-trap hallway we hit a dart trap. I took one of the curses along with Ox and Lily — no effect we could identify, just a dead stop on any healing, mundane or magical.
+* We chose the wall over the door for the third vault — breach from the side with the portable hole rather than walk into whatever was waiting on the other side of it. Good call: it was packed.
+* Once the ambush started I went through the hole, held the line at the opening, and by the end of it had dropped two gnoll captains clean with the king's blade — it doesn't care that something's already raging, and it crits far more than it should.
+* Lily killed one with a strike so clean her eyes went milky white before she even connected. Something is happening with that sword of hers; it isn't just a blade anymore.
+
+### Session 33 (2026-10-04)
+* We chose to act rather than wait and let them set up on us. I went up the wall the way I always do now — no spell, no effort, just what I am — and came down behind their front rank before any of them knew to look up.
+* The maul doesn't care that something's already dead. Two of the zombie-gnolls popped to dust before they landed a hand on me, and I never slowed down to look at what was left.
+* Later I got my hands on their caster — knocked him down, climbed on his chest, hit him with claws he never saw coming until he went misty and ran. I'd have thrown him in the acid if I could've held on. Next time I will.
+* The ogre at the back took three of us to put down — Lily opened him, I put two maul-blows and a slap into him, and Thwip finished the job with a word. He never swung at me once that landed.
+* Ox fished a small armory out of that acid before it was over. Nine sets of plain gear are still down there, and I mean to see them go to Bessie's village. They gave Micah to us; the least we owe them is steel.
+
+### Session 32 (2026-09-27)
+* The seeress sent a guide with us: **Micah**, a farmer who used to scout for the dwarvish army, a sergeant once. I gave him what little I had to spare — holy water, a healing potion — and he thanked me like no one outside my own kind ever has. A man with six children who still chose to walk into this with us.
+* Micah told us what Bessie hadn't said outright: the thing in the old lair is a gnoll, and a powerful one, and she has raised dead to go with the living gnolls who've joined her. I asked the obvious question — kill the caster, does the undead fall too? Only some of it. The weaker ones, yes. Not the vampires, and not whatever else she's strong enough to bind permanently.
+* I keep hearing the same name in different mouths. Zurg wants Set as his fallback. Now this one may be building an army to join him too. I don't like how many threads lead to the same god.
+* The gnoll captain's archers put an arrow clean into Ox's armpit before anyone but him knew they were there. We won fast — Thwip's magic held eleven of them still as statues, and Flicka put the twelfth in the creek before he finished rallying them.
+* I questioned the one we kept alive. He wouldn't answer, and I understood why soon enough: ask him anything and he dissolves, screaming, into a bare skeleton before your eyes. Whoever made him knew we'd try this.
+* Further on, a stretch of tunnel between two carved runes killed magic dead — flight, spells, all of it — and underneath, hidden by an illusion of solid floor, an acid pit deep enough to drown a man, lined with more good steel than I've seen outside a king's armory. I sat down at the edge and used Petra's hammer again. I watched the ground itself change: lava, then soil, then a lake that came and went, then at last a gnoll prince — a second son, not heir to anything — walked in with his followers and his mate, and she was no small thing as a caster.
+* I saw her dig the pit herself, pour the charm that fills it with acid, and carve the two runes with an apprentice at her side. Whatever she built this to keep out, she built it to last.
+* We were still arguing about how to reach the far wall — a button only Ox could even see, thanks to his sight — when I heard boots behind us. Gnoll zombies. A skeleton. Something bigger, worse, dragging itself along behind that. We'd let the tunnel close at our backs without meaning to.
+
+### Session 31 (2026-09-20)
+* Ox clapped me on the back at breakfast and made me **permanently hasted**. I move at sixty now — eighty, if I'm honest about it. The bill comes due: the exhaustion stacks for every *day* I carry it, and if I hold it too long I simply drop unconscious. I can give it up whenever I like, and if Ox lays it on someone else, mine goes out like a candle.
+* A farmer came into the inn while we were eating pancakes and asked if we were mercenaries. Gnolls are eating his village's cattle and sheep, they've hurt half a dozen men who went out to stop them, and some of those men never came back. A seeress told him he'd find help at this inn. His name is **Leon**; he is the village smith and helps at their temple.
+* Thwip fed him. He ate like a man who had walked four days, because he had.
+* I said yes. I came to defend these people. Thwip asked if it would interfere with the main job and I told him the truth: not so long as we don't deviate from it — and our main job may take us there anyway.
+* Before we left I agreed with Ox that Riga had to be told about Zurg. I gave her his origins as I'd seen them through the hammer — I know more of his history than he thinks I know.
+* She had never heard of him. She's younger than he is; the Librarian of Rockton actually lived in that time. She looked pleased to be too young to know something.
+<details><summary>🔒 Spoiler — what Riga told us</summary>
+
+* Then Thwip let her into his head, and she came out of it saying **this is worse than I feared.** Zurg made the Forbidden Arts. Spells that unmake continents. She asked us to tell no one, and said she was choosing not to wipe our memories because we may need to know.
+
+</details>
+* I asked whether we should go kill him. She said we couldn't. Not at our current ability.
+* I took a handful of her cookies. Tallinn ate the rest of them.
+* Then I went up on a roof where I could see the base of the mountain and Riga's house, and said Petra's name.
+* I saw this valley before there was a valley: palms, behemoths, no bipeds at all, and a volcano. It blew itself into a caldera. A new cone grew in the middle of it over eons.
+* Then a dwarf came flying over in a boat, and I knew his face from a book — **Moradin.** He waved his hand and the smoke stopped. He waved again and stripped the mountain down to the granite that had been liquid fire, and raised it higher than the caldera rim. He carved his own hammer into the face of it and opened a gate at the base, and the first dwarves walked up out of the ground and went inside. Some left later and became hill dwarves; some went down and became duergar. Then he faded out and was gone.
+* The doors stood open for ages. Elves, orcs, dragons, then humans and gnomes, all trading in.
+* Then the Portal War. Every dwarf marched — they called the hill dwarves back for it. There was no outer city then, only the camp where they gathered. They came home at about **one in ten**, wounded, in carts, an army that had plainly lost. **Their king was not with them.** They went into the mountain and the doors closed and were sealed by magic and have not opened since.
+* That, I now know, is how the **dwarvish [[Kingsblade|Kingsblades]] was lost.**
+* The outer city grew afterward out of refugees from all over [[Westin|Westin (Continent)]], with the dwarves promising them nothing. And partway through that growth **Riga's house simply blinked into existence** in the next empty slot in the row. She has not always lived here. She has looked exactly the same the whole time.
+* The only visitor at her door I recognised was **[[Ian|Ian (NPC)]]**, [[Grum|Grum (NPC)]]'s chief wizard.
+* We rode north. A stream that should have come up to the horses' bellies went calm and dropped to their hooves as we crossed it. The others say I have a Disney princess thing going.
+* Two days to the village. A third of it is ringed by a double stone wall they're filling with earth from the ditch they're digging in front of it.
+* The seeress met us on her porch. We brought bread, so now they defend us with their lives and we defend them with ours.
+
+### Session 30 (2026-09-13)
+* We sat down at the lich's table. He looks like a living gnome now, and he stared straight at Flicka the moment she went invisible. He has truesight, the old kind that sees everything.
+* He wanted an alliance: weapons forgotten before the Empire was forgotten, in exchange for our help. Both of us want the Scepter, and he said plainly that when we get there all deals are off. At least he's honest about that much.
+* He produced a contract, and I handed it to Ox, because Ox can read anything. It was written in Infernal with a binding rune in every letter. Ox and Flicka found the two hooks: when it's done, every item goes back to Zurg, and all our souls go to his pit fiend, whether we win or not.
+* I asked for privacy. First he dropped a glass jar over each of us as a joke, then one big glass cylinder over us all. I don't believe for a second it kept him out.
+* Inside, I prayed to the Lady. Nothing. For the first time she didn't feel close.
+* The Jewel let me feel the place: one square mile of forest, a bubble universe, very old. It's a piece of the real world cut out of Portal, and every bird and deer in it is dead and still moving. I felt no kinship with any of them.
+* My insight was sharp today. There's desperation under his jokes, and the jokes are there to hide it. Later he let slip that he needs "the lesser of two choices," and I read it as the plain truth.
+* I told Thwip we don't want out, we want to win, and that he should find out what the lich actually needs. He did.
+* I told Zurg that among my people an alliance needs no contract, only honesty. I said he wants to be God and unjudged without any vision for what to do with it, and that no vision is worse than an evil one. His offer was items, and resurrection for any of my friends who falls to anything but a god, even if I fall myself. They're more than my guardians. I want them to live.
+* Then his real need came out: the good gods' wards keep him out of Portal.
+* We refused, and he threw us out through a long tube onto the rim above Stoneforge.
+* An army was marching south. On the road we met Tallinn, a mercenary sergeant with a broken lance and a hole in his shoulder. He shared our food, so he's under the code of hospitality now: we defend him and he defends us until we part ways.
+* When Tallinn told Ash he should really get a blade for that sword-hilt, I spoke up for him: "This shit worked for Aragorn." Tallinn wasn't impressed — "Yeah, but Aragorn had a broken sword."
+
+### Session 29 (2026-09-06)
+* We finished with **[[Riga|Riga (NPC)]]**, and I still cannot say what she is. She showed me a teenage girl. **[[Flicka|Player-Log-Flicka]]** caught a **hag** out of the corner of her eye. And when I looked through the **[[Jewel|Crown Jewels]]** — once I had absorbed it — it showed me a **lich**. **[[Lily|Lily (NPC)]]** only said something was not right about that girl, and allowed that some hags are undead and not all are evil. Three of us looked and got three answers. She is old enough to have built for the Emperor, so I expect she is whatever she pleases.
+* I named the lake outside this town the **Lake of Carl**. I control it now. That is how these things are done.
+* Then the sky tore open over Outer **[[Stoneforge|Stoneforge (City)]]** — black and white, flashing — and ten winged things came down with something enormous behind them. I said we should move, but that we would not leave innocents to suffer.
+* I drew the king's blade with Thwip's jump on me and went up to meet them. The **Heartseeker** does not miss the heart: one straight through and spiralling into the ground, another after it, and a third I took by the throat with the grappler's hold and the savagery cantrip in my grip, and felt its neck give.
+* The big one landed ten feet from me and tried to **hold** me in place. It slid clean off my **ring of free action**. I grinned at it and said nothing at all. It had done its homework on me — it knew I am a **vampire**, and knew I am filed under *monster*. Someone told it, or it looked. That is worth thinking on.
+* It had not come to fight. It came as a **messenger**: its master offers an **alliance**, and a meeting under guaranteed safety. I set my terms — safety for me and mine, and safety on the way out — and it agreed, then dropped a **fireball** on us the moment Thwip called it an errand boy, because the guarantee was for *the location*. I have rarely seen a rule lawyered so fast.
+* We went in regardless. A glade, a pond, a table laid with food. And at the head of it, waiting for us: **[[Zurg|Zurg Nu (NPC)]]**.
+
+### Session 28 (2026-08-09)
+* We finished with the dragon-queen **[[Pyre|Pyre (NPC)]]**. That glowing orb is no bauble — it's **part of the Emperor's [[Crown Jewels]]**, and she handed it over because her god, **[[Bahamut|Gods]]**, asked her to. She told me what the **[[Scepter|The Scepter (Item)]]** truly is: whoever holds it carries a slice of *every* god's power — more than any single god can face — set there to keep the gods from tearing the world apart. That's the prize at the end of this road, and why the world is marching to war. She wished us luck taking it, while cheerfully admitting she has her own racing us for it.
+* She named the red dragon that's hunted me: **[[Dark Flame|Dark Flame (NPC)]]**. Once the greatest of the reds; he lost that crown to **[[Cinder|Cinder (NPC)]]'s** father in a duel and near died of it — and a dragon brought that close to death stays weak for centuries. That's why we drove him off. He's still after *me*, and answers to no one we could bargain with.
+* Then she teleported us clear across the world to **[[Stoneforge|Stoneforge (City)]]**, and after a whole city's worth of runaround we found the enchantress **[[Riga|Riga (NPC)]]**. She named the jewel — the **Jewel of Wilderness Control** — and I took it into me; I can feel it by my heart now, wild country bending to us and the beasts at our side. I owe Riga an open-ended favor for it. And we finally bought the fire-genasi a real weapon: a **[[Sun Sword|Sun Sword (Item)]]**, no small price.
+
 ### Session 27 (2026-08-02)
 * Another day of talk and errands, no blood — I hate it, but I'm no fool: half of us would die the moment we set foot on Inferno's plane, so we make ready. We hold the [[maul|Hammer of Petra's Fury (Item)]] that breaks the crystal and the plan to strike here then strike its twin, fast — but we still lack fire enough for those who can't bear it, and at least two plane-shifts (four, if we scout first).
 * We took a room at a dump called **Jake's Place** in **[[Vermilion|Vermilion (City)]]** — I sent [[Ash|Player-Log-Ash]] in to haggle after the owner tried to gouge me, and he got us in for ten gold. The floor of the big room hid a **trap-door** down to the bar's storeroom, a setup for spying and thieving, so we had Ash sabotage the ladder and left it looking untouched. Let the next sneak break his neck on it.
@@ -72,7 +167,7 @@
 
 ### Session 10 (2025-11-09)
 * Our watch turned to a fight. Flicka put a blade in a Sea Wolf on the rigging and he **turned into a werewolf** — and a hundred howls answered. The whole crew, all three ships, are **lycanthropes**: two hundred and forty of them, werewolves and worse. Two hundred against five is not a fight, it is a grave. I raged anyway, stepped into the street bearing the Hammer, and told the wolf nearest me to let my friends go or die. He wouldn't. I struck him — the maul bit less than I'd hoped — and then the whole pack came.
-* Ox saved us all: he became a **copper dragon**, took me under the shoulders, and flew straight up into the storm; Flicka flew Flower out, Thwip threw up a phantom of silver dragons. But the great dragon I'd been warned of — a huge **[[red she-dragon|Red Dragon (NPC)]]** — dove on us at Petra's ziggurat and washed the stair with fire. It near cooked Ox, and stopped a hand's breadth behind me on the steps. We fled down into the deep dark, and heard her scream after us: *"This isn't over yet."*
+* Ox saved us all: he became a **copper dragon**, took me under the shoulders, and flew straight up into the storm; Flicka flew Flower out, Thwip threw up a phantom of silver dragons. But the great dragon I'd been warned of — a huge **[[red she-dragon|Dark Flame (NPC)]]** — dove on us at Petra's ziggurat and washed the stair with fire. It near cooked Ox, and stopped a hand's breadth behind me on the steps. We fled down into the deep dark, and heard her scream after us: *"This isn't over yet."*
 
 ### Session 09 (2025-11-02)
 * Down at Petra's storm-lashed harbor sat **three warships** flying a **running wolf** — the **[[Sea Wolves]]**, pirates so feared the saying goes "see the wolf and sail away." Each bristled with six ballista; each surely held a hundred or more cutthroats. Five of us could not fight three shiploads, so we held to the ruined streets, sheltered, and watched — meaning to take whatever they'd cached here once they sailed.

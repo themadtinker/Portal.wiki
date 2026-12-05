@@ -33,7 +33,20 @@ A goddess of redemption. Was previously a mortal and rose to godhood by her own 
 [^pw-20250706-lady-daisy]: Portal War, 2025-07-06 @ ~00:38 — the Lady's redeemed gain "a tattoo of a white daisy" wherever they choose, and must "earn that redemption."
 [^pw-20250706-lady-grum]: Portal War, 2025-07-06 @ ~00:34 — Lord Grum "requested from her" dangerous but trustworthy redeemed agents — the party.
 
+#### Mortals who became gods
+Only **two [[Fated]] are known ever to have become gods: [[Set|Gods]]** (god of the undead; male) and **[[the Lady|Gods]]** (female). This is used in play as a **test of identity**: gods in this world cannot directly perceive a Fated, so any powerful entity that *can* stand present and address one — and is not the Lady or Set — is, by that reckoning, **not a god at all**.[^ww-20260820-notagod]
+
+[^ww-20260820-notagod]: Wednesday Wonders, 2026-08-20 @ ~01:56–01:58 — "if it can interact with me and it can perceive me then it's not a god, unless it's Fated that became a god"; "there's only two of those that we know, and the only one that's feminine is the Lady"; "the only other one is Set."
+
 ### Other Gods
+##### [[Asmodeus|Asmodeus (Diety)]]
+**God of the Hells and of all devil-kind**, and one of the **first gods** at this nexus. **Betrayed and lied to**, he chose to become as evil as the other gods — *"all hypocrites"* — already named him. A god of **lies and deceit**, and, unexpectedly, **one of the most beautiful of the gods**. He works through **avatars who need not know they serve evil**, which makes him the worst case for the **[[Scepter|The Scepter (Item)]]**. He has **designs on [[Levi|Player-Log-Levi-Quickfoot]]** — see [[Asmodeus|Asmodeus (Diety)]].
+
+##### Bahamut
+The **platinum dragon god** served by the **metallic dragons**. **[[Pyre|Pyre (NPC)]]**, Queen of the Metallic Dragons, is his **avatar/servant on this world.** He **knew of the Fated party** (of [[Karl|Player-Log-Karl]] and [[Ox|Player-Log-Oxidontor]]) and had Pyre **deliver a powerful gift** to them (see [[Crown Jewels]]). He is **not aligned with [[the Lady|Gods]]** ("in no way"), yet would rather the party and the Lady claim the **[[Scepter|The Scepter (Item)]]** than "most of the others" — and keeps **his own agents** in the contest.[^pw-20260809-bahamut]
+
+[^pw-20260809-bahamut]: Portal War, 2026-08-09 @ ~00:24–00:26 — "I am Bahamut's servant on this world, in this reality. And Bahamut knew of us.… and he requested that I get this to you"; "is your god… aligned with the lady…? No. In no way. But it is better to have you and the lady get it than most of the others… Bahamut has his own agents."
+
 ##### [[Shar|Shar (Diety)]]
 ##### Set
 A god of the undead, replacing Orcus
@@ -57,12 +70,14 @@ The god of the **elemental plane of fire** — the **"patron god of fire and rag
 
 [^pw-20260719-inferno-bronze]: Portal War, 2026-07-19 @ ~03:22–03:26 — "the city of bronze is where inferno makes its throne… highly guarded"; the crystal "resides in the center of the city of bronze"; "most gods know why people enter their presence"; "the elementals don't have churches… their power is intrinsic to the universe."
 
-[^pw-20260705-inferno]: Portal War, 2026-07-05 — Knowledge: "on the elemental plane you will find Inferno; he is not part of any pantheon, he stays to his plane and does not interfere with the mortals on this planet"; "he took part in… the death of Pyra… and once she died he went and claimed her plane"; "the patron god of fire and rage"; if Pyra were freed "she would contest the control of the elemental plane of fire from him… for a single god to face a prime titan elemental… he would probably lose."
+[^pw-20260705-inferno]: Portal War, 2026-07-05 — Knowledge: "on the elemental plane you will find Inferno; he is not part of any pantheon, he stays to his plane and does not interfere with the mortals on this planet"; "he took part in… the death of Pyra… And then once she died, he went and claimed her plane."; "the patron god of fire and rage"; if Pyra were freed "she would contest the control of the elemental plane of fire from him… for a single god to face a prime titan elemental… he would probably lose."
 
 > **How the gods — and the world — came to be (from the librarian [[Knowledge|Stone Libraries]]).** The **prime elemental [[Titans]] created the multiverse** in a single "big boom" and exist in **all worlds, planes, and universes at once** — the **gods created none of it.** Gods are instead **emergent**: wherever the elements give rise to life, that life inevitably **empowers beings into existence to explain what it cannot understand**, and the more who believe and worship, the mightier the god (whole empires empower one greatly). In the **god-war** it took **a few hundred gods** to bring down Pyra and cripple [[Petra|Titans]]; **every god took part** — including [[Tyr|Gods]] and **Helm** — in "wresting this world from its rightful owners," yet they **killed only one** elemental (Pyra), left Petra crippled-but-alive, and never touched the free Titans **Maelstrom (air)** and **Aqua (water)**. As a parting blow the elementals **created the [[Fated]]** — beings the gods cannot perceive or steer — to carve fate away from the gods who had "instituted" it.[^pw-20260705-cosmos]
 
 [^pw-20260705-cosmos]: Portal War, 2026-07-05 — Knowledge: "the prime elementals created this multiverse… with the activation of the big boom… the gods created none of this"; gods arise because "as life develops it empowers beings that don't exist into being to explain the things they don't understand… the more people that… worship them the more powerful"; "it took a few hundred of the gods to bring down Pyra and to cripple Petra"; "all the gods took part in wresting this world from its rightful owners" (Helm and Tyr named); "they only managed to kill one… the titan of water [Aqua] and the titan of air [Maelstrom]… are still free"; the elementals introduced the Fated as a last "fuck-you," beings the gods "can't see" who "make your own fate that they can't control." *(Sits in tension with the Hammer-vision's "Grum created the planet" — flagged for the DM.)*
 ##### Grumpsh
+> ⚠ **Not to be confused with [[Grum|Grum (NPC)]]** — Emperor **Grum** is a *half-orc mortal* who rules [[Rockton|Rockton (City)]], [[Afar|Afar (City)]] and [[Vermilion|Vermilion (City)]], and is the **avatar of [[Tyr|Gods]]**. **Grumsh** is the *orc god* below. The names differ by one letter and both matter in an orc-heavy world; check which is meant before recording a fact against either.
+
 A god of orcs — also rendered **Grumsh** / "Grunch." A straightforward **war god** (no trickster): he keeps faith with any who fight hard and to the best of their ability, rewarding deeds over tithe, and welcomes his fallen to fight eternally. He keeps a **war-plane adjoining the elf/fey lands**, where orcs slain on the mortal plane fight on in his armies. In *Portal Gone* he contends with **[[Sylvanus|Gods]]** for the ranger [[Lilja|Player-Log-Lilja-Cribben]]'s soul (and her ancestral [[Blade of Fury|Kingsblades]]); his agents there are the paladin [[Grez|Player-Log-Grez]] and the goblin [[Sneez|Sneez (NPC)]].[^pg-20220319-gods]
 
 ##### Sylvanus
@@ -106,6 +121,10 @@ Per the Hammer past-vision: **the planet was created — the vision names "Grum"
 
 [^pw-20260215-origin]: Portal War, 2026-02-15 @ ~02:15–02:18 — "all the way back to when grumps created this planet… the four elements came here"; "orcs… the first people on this planet… human sized and kind of gangly… then the orcs have grown to a myth size."
 
+**Pyre's telling (2026-08-09)** fills this in: before the gods, the nexus held only **wildlife** — no peoples. The gods, wanting a comfortable place to gather, **talked the orcish god (a god of nature) into creating a world**, and he made **people in his own image** (orcs), his power swelling with their worship — the other gods then made peoples of their own. **All gods are powered by souls and worship**, and because a living mortal world feeds them all, **there is no god of mass death** (the god of death only shepherds the already-dead). *(Squares with the Hammer-vision above — the orcish god is the world's maker.)*[^pw-20260809-cosmology]
+
+[^pw-20260809-cosmology]: Portal War, 2026-08-09 @ ~00:36–00:40 — "this nexus had no life other than wildlife… before the gods came"; they "talked the orcish god into creating a world so that they would be able to more comfortably gather… created people in his own image"; "all gods are powered by souls… the worship"; "there is no god of mass death… it benefits all to have a planet of mortals."
+
 ---
 Note: the gods of this world behave much like the Greek gods — they walk among mortals, can move about disguised, and interact with people directly rather than remaining remote or nebulous.[^pw-20250817-godswalk]
 
@@ -115,3 +134,23 @@ Note: the gods of this world behave much like the Greek gods — they walk among
 
 [^pw-20250817-titania]: Portal War, 2025-08-17 @ ~02:54 — Flicka "prayed to Titania... as a child," then "fell in with a gang of thieves [who] worship Mask."
 [^pw-20250817-godswalk]: Portal War, 2025-08-17 @ ~03:28 — "the gods walk around in this... more like the Greek gods where they walk around, they can be disguised," interacting directly.
+
+### Notes — Portal War (2026-09)
+- **Set:** the god [[Zurg Nu|Zurg Nu (NPC)]] would otherwise ally with to enter [[Portal|Portal (City)]].[^pw-20260913-024019]
+- **Bahamut, Moradin, Garl Glittergold** (gnome god): faiths Zurg's contract sought to obstruct.[^pw-20260913-011712]
+- **Moradin** personally raised the mountain of [[Stoneforge|Stoneforge (City)]] and brought forth the first dwarves, who became the hill dwarves and, going deeper, the duergar.[^pw-20260920-023351][^pw-20260920-023533] The farmers of [[Cripple Creek|Cripple Creek (Location)]] worship him though they are not dwarves.[^pw-20260920-025208]
+- **Tyr** was [[Lily|Lily (NPC)]]'s god.[^pw-20261025-023459]
+
+[^pw-20260913-024019]: Portal War, 2026-09-13 @ 02:40:19 — (DM, out of character) "he's gonna make a deal with the new god of the undead."
+[^pw-20260913-011712]: Portal War, 2026-09-13 @ 01:17:12–01:17 — "Bahamut."; "The gnomish god that I can't remember his name. Carl Glittergold?"; "And Mordain."
+[^pw-20260920-023351]: Portal War, 2026-09-20 @ 02:33:51 — "you see a being that looks like a dwarf… A natural 20… You've seen pictures of him in the books… He is flying a boat"; "the plume of smoke stops rising"; "all of the basalt is removed… the part that had been lava liquid and hot turns to granite and it is a huge mountain that's higher than the rim of the caldera"; "into the front of it he carves the stone variant of the version of the hammer he carries and there's a gate in the base of it."
+[^pw-20260920-023533]: Portal War, 2026-09-20 @ 02:35:33–02:36 — "dwarves, proto dwarves start to appear and he gestures towards the gateway and they slowly march up there male and female up and enter into the mountain… some of them venture out from the mountain and spread out among the land and become [hill] dwarves and the various different types of dwarves… Some go deeper into the earth and become duergar… he fades into the nothingness."
+[^pw-20260920-025208]: Portal War, 2026-09-20 @ 02:52:08 — "We're small villagers… We're mostly human. There's several halflings that live amongst us. We worship Moradin, because these are his protected lands, even though we're not dwarves."; "I am what is considered the smith of this village. I also work in the temple."
+[^pw-20261025-023459]: Portal War, 2026-10-25 @ 02:34:59 — "you were praying to her god, Tyr, who's the god of justice."
+
+### Notes — Portal War (2026-11-01)
+- The Lady appeared in person at Cripple Creek and broke Valora's hold on Karl. She could not remove the blood curse, is saving her power, and pointed the party to Rockton.[^pw-20261101-022655]
+- Petra answered Karl through the Hammer from a temple of Shar's depths and opened a 30-foot shaft to the surface.[^pw-20261101-015247]
+
+[^pw-20261101-022655]: Portal War, 2026-11-01 @ 02:26:55 — "I am unable to remove the blood curse that has been placed upon me."
+[^pw-20261101-015247]: Portal War, 2026-11-01 @ 01:52:47 — "May I beseech you for assistance? Uh, you hear in your mind. It is done."

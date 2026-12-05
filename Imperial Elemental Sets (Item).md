@@ -18,3 +18,9 @@ Hammer named three sibling sets — **Stone**, **Flame**, and **Ice** — presum
 
 ## Sources
 [^ww-20260416-set]: Wednesday Wonders, 2026-04-16 (S30) — Hammer identifies Issy's "phantom armor and phantom blade" as **Imperial** work: "the pieces are attuned to each other, so you can use one piece to scry to find another… generally the scrying will tell you what the next closest piece is." The **lightning set** also includes "the helm… the gauntlets… the shield… the bow." Powers: "having two pieces gives you the ability to **misty step**, the three is **teleport**, and four is **gate**, and having all five is a **wish** spell." Other sets: "the **stone set**… the **flame set**… and the **ice set**"; mixing pieces from different sets grants no bonus.
+
+## Lightning Set update (2026-10-01)
+- The **Phantom Gauntlets** are on [[Typhoon|Typhoon (Item)]]'s hands; the **Phantom Helm** is held by Queen Solyndra in the Green Tower at [[Greenstone|Greenstone (City)]].[^ww-20261001-015629]
+- [[Ruby|Ruby (NPC)]] gave the set seven pieces, against six recorded above; unresolved.
+
+[^ww-20261001-015629]: Wednesday Wonders, 2026-10-01 @ 01:56:29–01:55 — "the gauntlets on the giant here. They're on the giant"; "the Helm that I know of... is owned by the Queen of the Elves... in Greenstone, inside the Green Tower."

@@ -1,6 +1,50 @@
 ## Portal: War For Control — Ash's Log
 
-> Ash — a **fire genasi fighter** (Aaron's character), once muscle for **[[Gator|Gator (NPC)]]**'s thieves' guild in **[[Lakeside|Lakeside (City)]]**, now a redeemed servant of **[[the Lady|Gods]]**, bearing her white daisy on his brow. Fire cannot touch him. He joins the party at Pyra's valley in Session 24.
+### Session 36 (2026-11-01)
+* I met the beholder with the sun sword and carved an X where its great eye used to be.
+* Ox put little Karl in my hand. I kept him safe and flew him out.
+* At the gate of the Emperor's camp an officer asked what I had to say for myself. "I am Ash."
+
+### Session 35 (2026-10-25)
+* Lily and I were fighting the last two gnolls together when one of them put a blade in her back. I finished mine anyway — the sunblade doesn't leave much of a wound to argue with, just steam where the cut was.
+* When the order came to run, I ran. Full speed, no questions. That's the job.
+
+### Session 34 (2026-10-18)
+* I held the doorway against the first wave of gnolls and burned my sunblade and a cone of fire across the ones crowding it. Nobody else wanted that spot; I didn't mind taking it.
+
+### Session 33 (2026-10-04)
+* The Sun Sword kept earning its price. Two-handed, with everything I had behind it, it cut clean through gnoll after gnoll — one hit outright removed a limb.
+* Burning Hands caught most of their living squad in one cone and killed the one I'd already been trading blows with. The rest limped into the rest of the fight already burned.
+* Finished a charmed, kneeling gnoll with the blade rather than let him suffer it out, and later cut the ogre in half once Command had it standing still.
+
+### Session 32 (2026-09-27)
+* I crossed the magic ladder first when it came time to get the group over the pressure-plate trap — a clean acrobatic drop on the far side, no stumble.
+* When the group's rod-ladder had everyone else over, I helped catch Micah when he slipped near the edge — grabbed his shirt and hauled him back before he went in.
+* Earlier, once Flicka shrank the sealed iron door with her magic, I was the one who lifted the bar free and set it aside by hand — full strength, no trouble.
+* I still carry the Sun Sword. Nobody's tried to take it off me, and nobody's explained the extra weird parts of it yet either.
+
+### Session 31 (2026-09-20)
+* Tallinn asked me what I do for this group. I assist them.
+* He asked what cities I've seen. **Lakeside. Rockton.** We're in Stoneforge now, which I thought was obvious.
+* He asked why I carry the **hilt of a sword with no blade.** I told him it's a giant candle, and then I turned it on and showed him, and he leaned back in his jacket and told me to be careful with that. I turned it back off.
+* He asked if I was a soldier. No. He decided I was muscle and rolled his eyes at the others.
+* Asked my opinion of Zurg: **he's a bad guy.**
+* The seeress acknowledged me but gave me no prophecy — only that I would be **of great use in the battle to come.** Thwip pushed her on it for me. She said I'm a good, solid, stout man, not gifted in the ways of intellect — not stupid, she was careful to say, just ignorant.
+
+### Session 30 (2026-09-13)
+* The lich told me to my face that if I touched the sword at my side, it would start "a series of events that will not end favorably for any of you." It was made to kill things like him. Then the pit fiend's hand came down on my shoulder. I kept my hands still.
+* On the road, the soldier Tallinn told me I should really get a blade for that hilt. Karl cracked a joke back on my behalf.
+* What I've learned about the [[Sun Sword|Sun Sword (Item)]]: it's a finesse weapon, so I can backstab or fight off-hand with it. Its blade looks like a yellow lightsaber, all its damage is radiant, it does extra radiant damage on a hit, and on a 19–20 it takes off a limb.
+
+### Session 29 (2026-09-06)
+> *(No entry — Ash and **[[Lily|Lily (NPC)]]** were faded into the background by the DM for lack of character access, and took no meaningful part in the demon fight over Outer **[[Stoneforge|Stoneforge (City)]]**. Recorded here only so the session is not silently missing from this log.)*
+
+> Ash — a **fire genasi fighter**, once muscle for **[[Gator|Gator (NPC)]]**'s thieves' guild in **[[Lakeside|Lakeside (City)]]**, now a redeemed servant of **[[the Lady|Gods]]**, bearing her white daisy on his brow. Fire cannot touch him. He joins the party at Pyra's valley in Session 24.
+
+### Session 28 (2026-08-09)
+* I finally carry a weapon worth the name. A dwarf sold a plain sword-hilt for a fortune — a **[[Sun Sword|Sun Sword (Item)]]**, a living blade older than the shop, that thinks and speaks. It questioned me first: would I stop a man executed under another's law (no), save a child being beaten (always), sell out a friend for gold (never). It judged me worthy, and now a blade of yellow fire springs from the hilt at a word. Fire is my kin; the blade and I agree.
+* The dragon-queen said a thing that's stayed with me: there are **weak points** between this world and the plane of fire, and I'm **connected** to one — I can *lead* the others through, no great spell needed. All my life fire was just what I am. Now it's the door.
+* Mostly I stood guard and held my tongue while the clever ones talked half the city in circles to find one old woman's house. But the blade speaks to me now. I mind the quiet less.
 
 ### Session 27 (2026-08-02)
 * I'm the one fire can't touch, so the burning plane is the one place I can just *stand* — which got me volunteered for everything. I talked us into a room at **Jake's Place** (five heads, ten gold), dragged a drunk out of our bed, muscled open a stuck **trap-door** nobody else could, and rigged the ladder beneath it to drop the next spy who climbs it. Carpenter's tools and a good hard pull.

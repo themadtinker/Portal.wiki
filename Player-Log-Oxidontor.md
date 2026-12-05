@@ -1,13 +1,19 @@
 ## Portal: War For Control Campaign
 ### Quick Summary
 
-> _🧭 Memory-jogger — auto-maintained (updated 2026-08-02). Detailed entries below, newest first._
+> _🧭 Memory-jogger — auto-maintained (updated 2026-12-05, through Session 36). Detailed entries below, newest first._
 
 **Open threads**
+- **⚠ RIGHT NOW (end of S36):** resting in [[Grum|Grum (NPC)]]'s marching camp with [[Izzy|Player-Log-Isona]] and a badly burned [[Levi|Player-Log-Levi-Quickfoot]]. The Emperor will send for us when [[Ian|Ian (NPC)]] has words. [[Valora|Valora (NPC)]] is behind us; the Lady broke her hold on Karl.
+- **The blood curse:** Karl and I still can't be healed, and neither the Lady nor Grum's healers could lift it. [[Lily|Lily (NPC)]] is dead and cursed, her body in stasis; she can't be revived until it's lifted. Leads: [[Ian|Ian (NPC)]]'s tomes, the [[Rockton|Rockton (City)]] librarian.
+- **[[Zurg Nu|Zurg Nu (NPC)]]:** we refused his contract (S30). He has threatened to ally with **[[Set|Gods]]** instead.
+- **[[Cripple Creek|Cripple Creek (Location)]]:** evacuated toward [[Stoneforge|Stoneforge (City)]]; [[Tallinn|Tallinn (NPC)]] is seeing to the villagers and gathering his troop.
+- **Loose ends:** two unshared tomes (transport rings; hoard hiding places); staff of fireballs unassigned; four Imperial spells to pick from the acid-pit spellbook; Flicka must reach her mother's body quickly.
+- **Riga's warded box.** She will craft an undetectable, single-keyed container for **a favour — a big one** — and gave me a **scroll of components to gather**. This is the *second* open favour owed her (Karl owes the first). Her nature is now *less* settled, not more: hag (Flicka), lich (Karl, via the Jewel), "not right" (Lily).
 - **The charge:** keep the [[Scepter|The Scepter (Item)]] from the wrong hands. The Fated's road to it runs *through freeing the [[Titans]]* — resurrect **Pyra (fire) first**, then **Petra**, then **[[Karl|Player-Log-Karl]]** (or one Karl trusts) claims the Scepter. → [[Portal War — Main Quest]]
-- **The plane of fire (next big step):** cross to the **elemental plane of fire** via a **plane-shift at the spire** by Pyra's crystal — a spell we lack. Everything there burns without end; only **[[Ash|Player-Log-Ash]]** and Ox can bear it, so before we go we need **fire protection for all**, a way **there and back**, and word of **what guards** the crystal. Its holder, the fire-god **[[Inferno|Gods]]** (who helped kill Pyra), will oppose us — and every earlier group that tried this **died**. *(Rockton debrief:)* Inferno thrones at the **[[City of Bronze|Bronze (City)]]**, the plane's only city, and the **spire has two ends** — our valley crystal and Bronze's heart. For the plane-shift and fire-wards, consult **[[Ian|Ian (NPC)]]**, the Empire's high wizard, and the city libraries. *(S27 progress:)* **[[Pyre|Pyre (NPC)]]**, the metallic-dragon queen, gifted us **8 fire gems**, a **[[Ring of Fire Elemental Control|Ring of Fire Elemental Control (Item)]]** for me, and a sealed **[[Platinum Chest|Platinum Chest (Item)]]** holding an unidentified white orb (identify it via **[[Riga|Riga (NPC)]]** in Outer [[Stoneforge|Stoneforge (City)]]). Still needed: the **plane-shift**, and an **alchemist** to actually brew the fire-resistance potions — we hold the ingredients and gems but have no brewer.
+- **The plane of fire (next big step):** cross to the **elemental plane of fire** via a **plane-shift at the spire** by Pyra's crystal — a spell we lack. Everything there burns without end; only **[[Ash|Player-Log-Ash]]** and Ox can bear it, so before we go we need **fire protection for all**, a way **there and back**, and word of **what guards** the crystal. Its holder, the fire-god **[[Inferno|Gods]]** (who helped kill Pyra), will oppose us — and every earlier group that tried this **died**. *(Rockton debrief:)* Inferno thrones at the **[[City of Bronze|Bronze (City)]]**, the plane's only city, and the **spire has two ends** — our valley crystal and Bronze's heart. For the plane-shift and fire-wards, consult **[[Ian|Ian (NPC)]]**, the Empire's high wizard, and the city libraries. *(S27–28 progress:)* **[[Pyre|Pyre (NPC)]]** gifted us **8 fire gems**, a **[[Ring of Fire Elemental Control|Ring of Fire Elemental Control (Item)]]** for me, and a sealed **[[Platinum Chest|Platinum Chest (Item)]]**; **[[Riga|Riga (NPC)]]** in Outer [[Stoneforge|Stoneforge (City)]] then identified the orb and **[[Karl|Player-Log-Karl]]** claimed it (see [[Crown Jewels]]). **Big change:** we may not need a plane-shift at all — **[[Ash|Player-Log-Ash]] can lead us through a fire-plane weak point.** Still needed: an **alchemist** to brew the fire-resistance potions (we hold gems, ingredients, and an imperial fire-resistance scroll, but no brewer).
 - **Changelings in Rockton; Grum rides to war.** The Empress **[[Kris|Kris (NPC)]]** hunts **[[changeling|Fauna]]** infiltrators in the castle (our valley escort was one). **Grum** leaves to lead the army west (a wolf-lord + the **[[Corrupted Tooth]]** goblins, [[Flicka|Player-Log-Flicka]]'s people's killers); he gave **Karl** a **summoning ring** to reach him, and offered a secret **safe house** (a Weston east-coast cliff-town by airship). New Fated caution: a god can perceive Karl **through a companion's eyes** if that friend knows he's Fated.
-- **The red dragon hunts Karl.** Its third attack (at [[Pyra|Pyra (City)]]'s valley) confirmed it's after **Karl**, not me; driven off, it teleported away through a foot-ring. Its **lair and hoard** lie ~half a night off — where **[[Gator|Gator (NPC)]]**'s Lakeside guild raiders (incl. Ash) died — a target for later.
+- **[[Dark Flame|Dark Flame (NPC)]] hunts Karl.** The red-dragon assassin is named (per Pyre): a deposed former "ancient red," **permanently weakened** by losing his mantle and a near-death duel with [[Cinder|Cinder (NPC)]]'s father — which is why we drove him off. Purely evil; bows to no one we know. His **lair/hoard** lie ~half a night off (where **[[Gator|Gator (NPC)]]**'s Lakeside raiders, incl. Ash, died) — a target for later.
 - **[[Ash|Player-Log-Ash]] joined us** — a fire genasi the [[Lady|Gods]] raised and sent to guard Karl (once of Flicka's old Lakeside thieves' guild).
 - **[[David|David (NPC)]]:** a Fated swordsman contracted to kill Karl — fled by teleport; his intelligent, soul-eating blade is the real danger.
 - **Lily:** the once-healing-immune girl remade a true paladin (blue-hammer sigil, **Sword of Lords** +3); after the library she is newly resolved — **[[Tyr|Gods]] himself has spoken to her**, bidding her aid Karl.
@@ -15,19 +21,16 @@
 <details><summary>🔒 Ox's secret (the party doesn't know)</summary>
 
 - **[[Cinder|Cinder (NPC)]]** (Queen of Chromatic Dragons) and **[[Pyre|Pyre (NPC)]]** (queen of the metallic dragons) want **Ox** to claim the Scepter for all dragonkind — against Ox's oath to the [[Lady|Gods]], who means it for Karl. The oath binds Ox only to *protect* the Fated, not to forgo the Scepter himself — the crack he's still wrestling with. Undecided; tell no one. (Session 15.)
-- **(S27, in person):** [[Pyre|Pyre (NPC)]] received Ox in her lair and, telepathically, **reaffirmed the two queens' goal** — that Ox take the Scepter — asking if he was favorable; **Ox assented with a nod.** She noted **[[Cinder|Cinder (NPC)]]** had claimed to bring "a message on Ox's behalf" that Ox never sent. She also gave Ox a sealed **[[Platinum Chest|Platinum Chest (Item)]]** holding a white orb **only he can open** — player-suspected to be a **[[Crown Jewel|Crown Jewels]]** (unconfirmed; identify via [[Riga|Riga (NPC)]]).
+- **(S27, in person):** [[Pyre|Pyre (NPC)]] received Ox in her lair and, telepathically, **reaffirmed the two queens' goal** — that Ox take the Scepter — asking if he was favorable; **Ox assented with a nod.** She noted **[[Cinder|Cinder (NPC)]]** had claimed to bring "a message on Ox's behalf" that Ox never sent.
+- **(S28):** Fearing the party — chiefly **[[Flicka|Player-Log-Flicka]]** — would pull the Cinder pact from his mind (he's caught her trying), Ox had **[[Pyre|Pyre (NPC)]] cast a Wish (burned from a luck blade), the exact words "I wish this one's mind to be unbreachable"** — telepathy/mind-reading now fail against him (the party's comm-ants can't even reach him). He **owes Pyre one favor of her choice** (barring harm to Karl). Pyre and **[[Cinder|Cinder (NPC)]]** are openly allied on the Scepter question.
 </details>
 
 **Recent sessions (most recent first)**
+- **Sep 6 (S29):** we finish with **[[Riga|Riga (NPC)]]** — she'll build an undetectable single-keyed box for a **big favour** plus a **scroll of components** to gather — and step out into a **demon incursion** over Outer **[[Stoneforge|Stoneforge (City)]]**: ten winged demons and a **pit fiend** out of a black-and-white vortex. We kill the lesser demons twice (he raises them at will) before he reveals himself a **messenger**: **[[Zurg Nu|Zurg Nu (NPC)]]** seeks an **alliance**, safety guaranteed. Karl's **ring of free action** shrugs off *hold monster*; the fiend had researched him (knows he is a vampire, filed as *monster*). Thwip calls it an **errand boy** and eats the fireball. We accept, and walk through into a pocket universe — a glade, a pond, a laid table, **Zurg at the head**. Also settled: the **[[Jewel|Crown Jewels]]** works on any plane no god owns outright (the **plane of fire included**), and Riga reads three different ways to three different observers. *(Ash and Lily faded out.)*
+- **Aug 9 (S28):** the audience with **[[Pyre|Pyre (NPC)]]** concludes, then she teleports us to Outer **[[Stoneforge|Stoneforge (City)]]**. She confirms the orb is a **[[Crown Jewel|Crown Jewels]]** (given at **[[Bahamut|Gods]]**'s request), explains the **[[Scepter|The Scepter (Item)]]** (its bearer holds 5% of every god's power — a balance-point) and that the **Emperor died in [[Portal|Portal (City)]]** to an unknown killer, and names the red-dragon assassin **[[Dark Flame|Dark Flame (NPC)]]**. *(Privately, she Wish-locks my mind — see spoiler.)* In Stoneforge, past a hostile green-dragon shopkeeper, **[[Riga|Riga (NPC)]]** identifies the orb (the **Jewel of Wilderness Control**) and **[[Karl|Player-Log-Karl]]** claims it (owing Riga a favor); we buy **[[Ash|Player-Log-Ash]]** a legendary **[[Sun Sword|Sun Sword (Item)]]**. Key gain: **Ash can open a fire-plane weak point — no plane-shift required.**
 - **Aug 2 (S27):** downtime in **[[Vermilion|Vermilion (City)]]**. We rented a spy-trapped room at *Jake's Place* ([[Ash|Player-Log-Ash]] disarmed the trap-door ladder) and bought-then-refunded potion ingredients at the "Apothe-necessary" apothecary (no alchemist to brew). Sent to a lava pool at an abandoned **[[Devil's Fortress|Devil's Fortress (Location)]]**, I sensed a **magically-hidden dragon** and knew the **scroll-and-crown sigil** of **[[Pyre|Pyre (NPC)]], Queen of the Metallic Dragons** (an ancient brass, **[[Bahamut|Gods]]**'s avatar). She received us: confirmed Karl's **[[maul|Hammer of Petra's Fury (Item)]]** as Petra's city-destroyer, revealed **[[Cinder|Cinder (NPC)]]** had claimed to bear a message on my behalf I never sent, and gifted **8 fire gems**, a **[[Ring of Fire Elemental Control|Ring of Fire Elemental Control (Item)]]**, and a sealed **[[Platinum Chest|Platinum Chest (Item)]]** with a white orb only I may open (take it to **[[Riga|Riga (NPC)]]** in Outer [[Stoneforge|Stoneforge (City)]] to identify). *(Private Scepter thread — see spoiler above.)*
 - **Jul 26 (S26):** a research/shopping day, [[Rockton|Rockton (City)]] → [[Vermilion|Vermilion (City)]]. We drained Rockton's **Imperial Library** on the plane of fire, [[Inferno|Gods]], the Lady, and the primes; its head librarian is **[[Naptha|Naptha (NPC)]]**, a **great wyrm brass dragon**, who gave the Fated the way to raise **[[Pyra|Pyra (City)]]**: strike her crystal with the **[[Hammer|Hammer of Petra's Fury (Item)]]**, then the twin on the fire plane, *timed*. Fire-immunity needs **two different sources** (enchant ingredients: fire-elemental heart, salamander spleen, greater-hippo thyroid, **fire gem**). Got the public transport-ring addresses; teleported to **[[Vermilion|Vermilion (City)]]** (on [[Ost|Ost (Continent)]]) to hunt ingredients and shop — Lily's fire-resist ring, party comm-earrings, a portable hole, Thwip's animated shield, and my **Polymorph** & **Locate Creature** scrolls to scribe.
-- **Jul 19 (S25):** a town/planning session. In [[Pyra|Pyra (City)]]'s cavern we argued an hour over the single **dragon's-bane toadstool** in our loot (deadly to me) — declined a drow herbalist's **25,000pp**, kept it, and Flicka quietly **planted it on me** with a decoy left behind. Rather than endanger our drow hosts we left: **[[Pyra's Wizard|Pyra's Wizard (NPC)]]** chuted us to a **transport ring** and Karl jumped us to **[[Rockton|Rockton (City)]]** castle. There the Empress **[[Kris|Kris (NPC)]]** (mid-changeling-killing) and **Grum** briefed us: Inferno thrones at the **[[City of Bronze|Bronze (City)]]**; Pyra's **spire has two ends**; seek **[[Ian|Ian (NPC)]]** for planar travel + fire-wards. **[[Changelings|Fauna]]** infest Rockton; a god can see Karl **through a companion's eyes** if they know he's Fated. Grum gave **Karl** a **summoning ring**, offered a **safe house**, and rides west to war (a wolf-lord + the **[[Corrupted Tooth]]** goblins, who slew [[Flicka|Player-Log-Flicka]]'s tribe).
-- **Jul 5 (S24):** at Pyra's valley the **red dragon** returned a third time, chasing a fleeing fire-genasi, **[[Ash|Player-Log-Ash]]** — sole survivor of a guild raid on the dragon's own lair, raised by the Lady to guard Karl. We drove the dragon off (it named **Karl** its quarry and blinked away through a foot-ring); I sent it a taunting *Sending* (no reply) and we took its blood and quality **scales**. Karl consulted the crystal's librarian **[[Knowledge|Stone Libraries]]**: the fire-god **[[Inferno|Gods]]** holds Pyra's plane; the **elementals made the whole multiverse** (the gods none of it); it took **hundreds of gods** — Tyr among them — to fell Pyra and cripple Petra; air & water Titans run free. The way onward is a **plane-shift at the spire**, which we can neither cast nor yet survive. In camp we identified the **[[Mace of Godly Might|Mace of Godly Might (Item)]]** (a dead god's artifact that seizes its wielder's soul) and the stasis gem, the **[[The Stone of Time|The Stone of Time (Item)]]**.
-- **Jun 28 (S23):** parleyed a bulette-guardian (a drow druid) rather than fight; reached the drow **village of [[Pyra|Pyra (City)]]** and its priestess **[[Onyx|Onyx (NPC)]]**; learned the whole valley is the fallen Titan **Pyra**'s body (the stone library sits on her crystal), and that Karl's vampire maker **Valora** is an agent of Llolth. **Cliffhanger:** at the crystal, Lily crossed the ash safely but **Thwip was nearly disintegrated** attempting it — library questions still unasked.
-- **May 24:** through caverns to a chasm bridge (signs: back toward the city of **Coal**, ahead to the surface); the rod of lordly might says we teleported past the bridge to somewhere unknown; an illusory bulette — then a rumble.
-- **May 17:** identified the throne loot (**Zurg's Token** luck-coin, Lily's **Sword of Lords**, Karl's **[[Hammer of Petra's Fury|Hammer of Petra's Fury (Item)]]** — vorpal); torched Zurg Nu's web-lair and looted the great hoard (1,000pp / 30,000gp / 50,000sp + an arsenal); banked the platinum in Karl's gem; down into the Underdark to a runed 4-way crossroads and trapdoor, through to an **abandoned warforged keep**; detect-thoughts says Levi's crew took the **center tunnel**; camped.
-- **Apr 26:** Zurg Nu's diamond vault — Karl's Hammer showed the ancient gnome-wizard who husked a whole city, bound a pit-fiend in the diamond, and went into stasis (~4,000 years gone). Crossing the threshold **woke [[Zurg Nu|Zurg Nu (NPC)]]**, who granted boons (Ox: an all-**imperial** spellbook; Flicka a level; Lily made a true paladin; Thwip Ox-level intellect; Karl a **rod of resurrection**) then vanished with the pit-fiend.
-- **Apr 19:** the legendary spider dropped Karl and Thwip before we killed it; we freed the healing-immune **Lily** from its webs and recovered the corpses' loot (incl. Lily's +3 longsword).
+- **Jul 19 (S25):** a town/planning session. In [[Pyra|Pyra (City)]]'s cavern we argued an hour over the single **dragon's-bane toadstool** in our loot (deadly to me) — declined a drow herbalist's **25,000pp**, kept it, and Flicka quietly **planted it on me** with a decoy left behind. Rather than endanger our drow hosts we left: **[[Pyra's Wizard|Pyra's Wizard (NPC)]]** chuted us to a **transport ring** and Karl jumped us to **[[Rockton|Rockton (City)]]** castle. There the Empress **[[Kris|Kris (NPC)]]** (mid-changeling-killing) and **Grum** briefed us: Inferno thrones at the **[[City of Bronze|Bronze (City)]]**; Pyra's **spire has two ends**; seek **[[Ian|Ian (NPC)]]** for planar travel + fire-wards. **[[Changelings|Fauna]]** infest Rockton; a god can see Karl **through a companion's eyes** if they know he's Fated. Grum gave **Karl** a **summoning ring**, offered a **safe house**, and rides west to war (a wolf-lord + the **[[Corrupted Tooth]]** goblins, who slew [[Flicka|Player-Log-Flicka]]'s tribe). 
 
 ---
 Found Spells: 
@@ -43,27 +46,262 @@ Found Spells:
 
 | Spell                    | Level                        | Cost         | Time     |
 | ------------------------ | ---------------------------- | ------------ | -------- |
-| ~~Acid Splash~~          | Cantrip (0)                  | 0 gp         | 0 h      |
-| ~~Cleansing~~            | Cantrip (0)                  | 0 gp         | 0 h      |
-| ~~Dancing Lights~~       | Cantrip (0)                  | 0 gp         | 0 h      |
-| ~~Fire Bolt~~            | Cantrip (0)                  | 0 gp         | 0 h      |
-| ~~Mage Hand~~            | Cantrip (0)                  | 0 gp         | 0 h      |
-| Shield                   | 1st                          | 50 gp        | 2 h      |
-| Darkvision               | 2nd                          | 100 gp       | 4 h      |
-| Dragon's Breath          | 2nd                          | 100 gp       | 4 h      |
-| Knock                    | 2nd                          | 100 gp       | 4 h      |
-| Scorching Ray            | 2nd                          | 100 gp       | 4 h      |
-| Counterspell             | 3rd                          | 150 gp       | 6 h      |
+| ~~Shield~~               | ~~1st~~                      | ~~50 gp~~    | ~~2 h~~  |
+| ~~Darkvision~~           | ~~2nd~~                      | ~~100 gp~~   | ~~4 h~~  |
+| ~~Dragon's Breath~~      | ~~2nd~~                      | ~~100 gp~~   | ~~4 h~~  |
+| ~~Knock~~                | ~~2nd~~                      | ~~100 gp~~   | ~~4 h~~  |
+| ~~Scorching Ray~~        | ~~2nd~~                      | ~~100 gp~~   | ~~4 h~~  |
+| ~~Counterspell~~         | ~~3rd~~                      | ~~150 gp~~   | ~~6 h~~  |
 | Summon Lesser Demons     | 3rd                          | 150 gp       | 6 h      |
 | Blight                   | 4th                          | 200 gp       | 8 h      |
-| Dimension Door           | 4th                          | 200 gp       | 8 h      |
+| ~~Dimension Door~~       | ~~4th~~                      | ~~200 gp~~   | ~~8 h~~  |
 | Locate Creature (scroll) | 4th                          | 200 gp       | 8 h      |
 | Scrying                  | 5th                          | 250 gp       | 10 h     |
 | **Total**                | **13 leveled (+5 cantrips)** | **1,850 gp** | **74 h** |
 
 *(Cantrips are level 0 → 0 gp / 0 h and are normally gained on level-up rather than scribed, so the total is all from the 13 leveled spells. Some names — *Cleansing*, *Awaken Rope* — look homebrew (confirm level with the DM), and **Locate Creature** isn't on the wizard list at all, so scribing it needs the DM's nod under imperial magic. Per Zurg Nu's boon Ox's book is now **imperial**, so Temple may price imperial scribing differently than the default.)*
 
+**Acid-pit spellbook** (the one recovered from the gnoll acid pit, [[The Gnollish City|The Gnollish City (Location)]]; examined in Session 34, 2026-October-18): Temple said it is low level, with nothing above 3rd. I can add **four Imperial spells** from it to my book, chosen from 1st–3rd level with at least one from each level. Anything else in it duplicates what I already have. No spell names or scribing cost were given.
+
 ---
+### Session 36 (2026-November-01)
+> *(Backfilled from session audio — no written entry of my own; verify.)*
+
+* Running from [[Valora|Valora (NPC)]] with Karl shrunk in my hand. At the bend I had him throw out the mammoth and cast *Otiluke's resilient sphere* on it to bottle up the pursuit.
+* An **undead beholder** was waiting before the acid trap. I stood in the doorway as its lightning rod and caught its *cone of cold*.
+* Tallinn's pike drove it into the anti-magic field and it fell into the acid.
+* Handed Karl to Ash to cross. A **wall of force** now covered the bridge button, and *dispel magic* can't touch it.
+* Gnolls hit the back of the line. I turned back into a large copper dragon and plugged the hall.
+* Karl called on Petra and a shaft opened to the surface. I breathed acid down the tunnel (45 damage), killing the gnolls in the curved stretch, and climbed out.
+* Flew everyone to [[Cripple Creek|Cripple Creek (Location)]], about an hour, and turned back into a human.
+* Thwip's *remove curse* failed on [[Lily|Lily (NPC)]]. Karl and I need curing too before revivifying her can work.
+* Told Karl to pray to the Lady to restore her protection. Waited until I saw him walk on his own.
+
+<details><summary>🔒 Spoiler — the blood curse</summary>
+
+* I recognised the curse as **blood magic**, the kind [[Zurg Nu|Zurg Nu (NPC)]] created and mastered. It is the same thing as the Forbidden Arts we learned of from [[Riga|Riga (NPC)]].
+
+</details>
+
+* Flew as a dragon to [[Stoneforge|Stoneforge (City)]] (my human hit points are very low) and landed well out of town so no one would put a ballista bolt in me.
+* Pressed that we arrange something for the villagers before leaving. [[Tallinn|Tallinn (NPC)]] took it on.
+* Transport ring to [[Rockton|Rockton (City)]]: the arrival sigil burned us because we had not warned them. Again.
+* [[Grum|Grum (NPC)]]'s camp: a fortified overnight camp, as he is known to build, with a **40-foot storm-giant construct** in the middle.
+* [[Ian|Ian (NPC)]] took us to the Emperor.
+* **I told them about the blood magic curses:** many of us carry a blood-magic curse and cannot be healed. **Ian looked at us, said he must consult his tomes, and was gone in a flash.**
+* The Emperor will send for us when Ian has words; it may be a while, since he gets lost in those books.
+* We were quartered with another [[Fated]]. The healers could not cure Karl, me or Lily.
+* In the tent: **[[Izzy|Player-Log-Isona]]** and a badly burned halfling, **[[Levi|Player-Log-Levi-Quickfoot]]**. I could see he was struck by a blood-magic *immolation*.
+* Suggested the librarian of [[Rockton|Rockton (City)]], a great wyrm, as someone who might know this magic.
+
+### Session 35 (2026-October-25)
+> *(Backfilled from session audio — no written entry of my own; verify.)*
+* Finished the fight in the vault storeroom. I pulled the portable hole off the wall and let it drop: one less front to defend.
+* Split an upcast *Magic Missile*: two wounded gnolls dead, the rest into the third. Then *Acid Splash* (he saved) and *Infestation* (he didn't). [[Flicka|Player-Log-Flicka]] finished him.
+* [[Flicka|Player-Log-Flicka]] destroyed the shade with *Starry Wisp*.
+* **[[Lily|Lily (NPC)]] died.** The curse blocks all healing; a potion, *Spare the Dying*, prayer, *Dispel Magic* and a cure-poison potion all failed. Her body is in stasis in the amulet [[Flicka|Player-Log-Flicka]] traded to [[Karl|Player-Log-Karl]].
+* Looted the gnoll caster. No spellbook on him:
+    * Staff of fireballs (owner undecided). On D&D Beyond, Temple said to list it as a *Wand of Fireballs*; it can still be used as a staff if needed.
+    * +2 dagger
+    * Large ring of spell storing
+* The throne room: **[[Valora|Valora (NPC)]]**, [[Karl|Player-Log-Karl]]'s maker, under the emblem of **[[Shar|Shar (Diety)]]**, with an undead escort. I saw what the others couldn't, an **invisible undead tyrannosaurus**.
+* She offered an alliance for the [[Scepter|The Scepter (Item)]]: join and the others live, refuse and we join her undead.
+* She told Karl to stay and he could not move. I warned the others by comm-ant, shrank him with *Enlarge/Reduce*, and carried him out. We fled with her ordering pursuit.
+* Still cursed: me and Karl. We have no healer.
+
+### Session 34 (2026-October-18)
+> *(Backfilled from session audio — no written entry of my own; verify.)*
+* Shared out the acid-pit haul. I kept the elven chain, +2 greatsword, +3 spiked mace and the short sword of invisibility (3 charges a day, bonus action). The dwarven thrower went to [[Tallinn|Tallinn (NPC)]].
+* Took a robe from the dragon's-hoard clothing. I will not wear a pointy hat.
+* New spellbook: up to 3rd-level; I can add four Imperial spells from it to mine, at least one per level.
+* **Dart trap: [[Karl|Player-Log-Karl]], [[Lily|Lily (NPC)]] and I are cursed.** *Identify* shows only that it is Imperial and blocks all healing.
+* Side vaults:
+    * A "trapped familiar" octopus that Flicka freed. [[Lily|Lily (NPC)]] and I knew it for a devil as it left in brimstone.
+    * The [[Clarinet of Luck|Clarinet of Luck (Item)]], now Thwip's.
+    * A manual of leadership (I took it out for Thwip), a tome on the Empire's transport rings, and *Vaults, Hordes, and Secret Hiding Places for Powerful Items in a Hoard* (Infernal). I speed-read both tomes.
+* I was nearly dead on the walk and said nothing until it almost killed me.
+* Brought my werebear out in hybrid form at the back of the vault.
+* Breached the third vault through the side wall with the portable hole: the gnolls' muster point. I used *hypnotic pattern* twice and greased the floor outside the door they were forcing.
+* Flicka killed their necromancer; she rose as a **shade** sworn to kill Flicka. My Monster Manual wrote the entry in as I read it.
+* I proposed sealing it in *Otiluke's resilient sphere*; it was never cast. I finished the night with a lightning bolt and *Word of Radiance*. The shade was still up.
+* The werebear died covering the breach and vanished.
+
+### Session 33 (2026-October-04)
+> *(Backfilled from session audio — no written entry of my own; verify.)*
+* Boxed between the acid pit and a gnoll horde. The anti-magic field would drop Karl, Flicka or me (our natures are magical), so Thwip flew it.
+* Opened with my wand of fireballs on the back ranks (27 damage; many resisted or were immune).
+* Thwip hit the panel: **the field and trap are permanently off** and a transparent bridge stands.
+* Took a sniper hit and a 28-point thunder blast; down to 7 of 34 hp.
+* Failed a save and went into the acid. I'm immune; my clothes, pack, spellbook satchel and calligraphy supplies are not.
+* Gathered the pit's magic items while down there, spellbook first. Took these and left the nine plain +1 weapons (Karl wants them for [[Cripple Creek|Cripple Creek (Location)]]):
+    * Spellbook
+    * Short sword of imperial invisibility
+    * +2 greatsword
+    * +3 spiked mace (bludgeoning and piercing damage)
+    * Dwarven thrower hammer
+    * Elven chainmail
+    * Boots of elvenkind
+    * +2 longbow
+    * Tip of a +3 spear of rebounding
+    * Ring of spell storing
+    * Two rings of lesser spell storing
+    * Ring of warmth
+    * Ring of force
+* Left in the pit: six +1 daggers and three +1 longswords.
+* *Misty Step* out onto the bridge.
+* *Polymorph* on their caster failed (he saved); my *firebolt* missed and nearly hit Flicka.
+* Their caster was male and recently dead, not the woman from Karl's vision, who built the trap a thousand years ago.
+* The zombie ogre is immune to *Mind Spike* (psychic) but not to *Command*. We won.
+
+### Session 32 (2026-September-27)
+> *(Backfilled from session audio — no written entry of my own; verify.)*
+* [[Bessie|The Seeress (NPC)]] gave us a guide, **[[Micah|Micah (NPC)]]**, once a scout sergeant in the dwarvish army.
+* The gnoll lair's necromancer is raising the dead beside her living gnolls. Only the weaker undead would fall with her.
+* A talking tree gave Karl the way in: a boulder opened by gnollish yips with a gold coin left on top. It spoke so slowly I offered to cast *haste* on it.
+* I can send my werebear out as an ordinary bear and see through its eyes.
+* Arcana 27: spotted a **+2 flametongue longsword** floating behind a tree before the ambush, and said so. One arrow still found my armpit.
+* Thwip's *hypnotic pattern* locked down the gnolls; Flicka killed the captain. His sword went to my bear.
+* The gnoll we kept alive melted to a skeleton rather than answer.
+* Past an alarmed iron door (Flicka stripped the ward and shrank the door) and a pressure plate (I flew it as a dragon).
+* The guardpost: two runes making an **anti-magic field**, with a separate illusion hiding an **acid pit** full of magic gear.
+* Karl's hammer showed its making: a gnoll prince, a second son, and his spellcaster mate.
+* I'm immune to acid but have 10 Str and can't swim in this form. I also have *Dimension Door*.
+* Human form has no darkvision; the bear's eyes cover it. My permanent *enlarge/reduce* takes my dragon form down one size.
+* Gnoll undead and living gnolls came up behind us. We're trapped against the pit.
+
+### Session 31 (2026-September-20)
+> *(Backfilled from session audio — no written entry of my own; verify.)*
+* A farmer, **[[Leon|Leon (NPC)]]**, hired us over breakfast: gnolls raiding his village two days north.
+* *Mind Spike* is my go-to: once it lands I always know where the target is (permanent, one creature at a time).
+* Gave Karl **permanent haste** (Imperial). It ends if I haste anyone else, can be dispelled, and its exhaustion builds each day.
+* My familiar is a werebear; I need to re-summon it. Not in town.
+* Asked [[Lily|Lily (NPC)]] for her read on **[[Tallinn|Tallinn (NPC)]]**: not evil, not unnatural. I advised keeping a wary eye on him until we know him.
+* Went to warn **[[Riga|Riga (NPC)]]** about [[Zurg|Zurg Nu (NPC)]]. She can't read my mind.
+
+<details><summary>🔒 Spoiler — the Forbidden Arts</summary>
+
+* Thwip let Riga read his mind: "this is worse than I feared." **Zurg created the Forbidden Arts**, magic able to lay waste to continents.
+* Forbidden by all the gods, the Titans and the dragons. The dragons know them all and ignore them, but only a great wyrm knows them. I don't.
+* Riga asked us to tell no one and chose not to wipe our memories.
+
+</details>
+
+* Karl used Petra's hammer from a rooftop to see [[Stoneforge|Stoneforge (City)]]'s past; I got the shape of it afterward.
+* Rode north on Karl's mammoth to a village a third walled against the gnolls.
+* The **[[seeress|The Seeress (NPC)]]**:
+    * "You will become a great king"; I may live to be the greatest of my kind.
+    * Something in the gnolls' armory will help me immensely.
+    * She has met my queen and was of some help to dragonkind.
+    * [[Lily|Lily (NPC)]] can free a bard's soul trapped there for over a thousand years.
+* We took the job.
+
+### Session 30 (2026-September-13)
+> *(Backfilled from session audio — no written entry of my own; verify.)*
+* At [[Zurg|Zurg Nu (NPC)]]'s table in his pocket universe. Karl handed me the contract: Infernal, a binding rune in every letter.
+* It required obstructing the faiths of **[[Bahamut|Gods]]**, **Garl Glittergold** and **[[Moradin|Gods]]**.
+* With Flicka's help (Thwip's *comprehend languages*) I found both catches:
+    * On completion, every item returns to Zurg.
+    * On completion, all our souls belong to the pit fiend.
+* Caught Zurg's surface thought: "these idiots are going to be useful."
+* Zurg sealed us in a glass cylinder so he couldn't be heard; I read his lips: he'd had the fiend draft it and wants to avoid a deal he doesn't want.
+* Karl refused. Zurg punished the fiend, **[[Sidon|Sidon (NPC)]]**, with a ring until it rewrote the contract, then called all of us but [[Lily|Lily (NPC)]] liars.
+* Thwip negotiated; Zurg admitted needing "the lesser of two choices."
+* I asked about the wards on [[Portal|Portal (City)]]. Only powerful beings are barred.
+* We refused. He sent us to the rim above [[Stoneforge|Stoneforge (City)]].
+* The city's army was marching south, about 25,000 strong. *Detect magic*: no wards on Outer Stoneforge; very old, layered shielding on the mountain.
+* Met **[[Tallinn|Tallinn (NPC)]]**, a wounded mercenary sergeant, and took him in under guest-right.
+* Identified his gear: saber +1, dagger +2, chain mail +2, a broken lance with residual magic.
+* Told him we're not a cult, but kind of on a mission from God.
+* At camp I fell over and turned into a dragon.
+* Last: a long-fingered hand stroked a scrying mirror showing us walking into town.
+
+### Session 29 (2026-September-06)
+> *(Backfilled from session audio — no written entry of my own; verify.)*
+* Still in **[[Riga|Riga (NPC)]]**'s house in Outer [[Stoneforge|Stoneforge (City)]]. We recap how we got here: [[Pyre|Pyre (NPC)]] teleports us in; the scared sheriff who doesn't age; the card-cheating tiefling Flicka conned herself with; Ash's [[Sun Sword|Sun Sword (Item)]]; Thwip lightning-bolted in the green dragon's shop. Then Riga identifies the orb and Karl absorbs it.
+* **The Jewel.** The [[Jewel of Wilderness Control|Crown Jewels]] now sits inside [[Karl|Player-Log-Karl]]:
+    * In the wild there's no rough terrain for him. The land gets out of his way rather than obeying him. Wildlife answers to him and won't harm us, and we always find a good campsite.
+    * He's named the lake outside town the "Lake of Carl," since he controls it now.
+    * It works on any plane that isn't a god's own domain: the Fey Realm, the Ethereal, all four elemental planes. That includes the plane of fire. [[Inferno|Gods]] rules it, but it was [[Pyra|Titans]]'s, not his.
+* **To-do list, reviewed:**
+    * Fire immunity for the plane of fire. Ash and I are immune; the other two only resistant. A ring plus a potion gives immunity (for the potion's duration), and so does natural resistance plus a ring. We have the fire gems but still no brewer.
+    * Raising Pyra: reach her column on the plane of fire and have Karl strike it with the Hammer. Thwip wants to record the tone it makes. First we need to learn what guards the heart of Pyra.
+    * Get stronger (levels, items, abilities) before trying the plane of fire at all.
+    * Lakeside: Flicka's mother's pixie sword, and Flicka's revenge on the goblins.
+    * The [[City of Bronze|Bronze (City)]] for buying magic items, cash permitting.
+    * Our headquarters site: undetectable, reachable by a gate from the castle. Still unvisited.
+* **Riga's box.** Before we leave, I ask Riga what it would take to build a box like the one the orb came in: impossible to find, and openable only by the one person meant to open it. Ours can't be repurposed because it was made for the orb.
+    * She can make one if we gather the materials. From a wine-rack of scrolls she pulls the right one, taps it (it glows), rolls it up, ties it with a ribbon and gives it to me: the component list.
+    * She notes that as a dragon I have all the time in the world. (Unless the world ends first.)
+    * Price: a favour. A big one. Favours are becoming the going currency, and Karl already owes her one.
+    * My own thought: a box like that is the right place for the dragon's-bane toadstool.
+* **What is Riga?** Three of us see three different things:
+    * [[Flicka|Player-Log-Flicka]] sees a hag out of the corner of her eye (long bony fingers, hanging hair) and passes it along by comm-ant.
+    * Karl, through the Jewel, sees a lich. (The Jewel gives him no other special sight.)
+    * [[Lily|Lily (NPC)]], outside, only says "there's something not right about that girl." She adds that some hags are undead, and not all hags are evil.
+    * Riga built equipment for the Emperor, so she's old enough to be whatever she likes, or to be fooling all of us. Unresolved.
+* **Thwip's recording device.** Thwip asks Riga for a device to record and play back tones for his research into the structure of magic. She calls it an interesting enchanting experiment: "call upon me later." When he offers to play her some music she declines, saying he has somewhere to be shortly. Then she looks at Karl: "We've many places we must be." Ominous, in hindsight.
+    * As we leave, I suggest [[Afar|Afar (City)]]: its rock gnomes tinker with little machines all day, and one of them could probably build it. He agrees, but will have to go disguised, because Afar's gnomes hate his kind.
+    * Thwip asks whether he and I might work on something together. I say nobody wants to hear me sing. He offers to teach me percussion on enemy bones, but he means spell work. I allow that I'm not opposed to playing with the carcasses of my defeated enemies.
+* **The incursion.** Outside, a black-and-white vortex flashes open over Outer Stoneforge in daylight. Ten winged, armed, humanoid demons fly out. Then clawed hands pull the vortex wider and a pit fiend steps through. Townsfolk run for the buildings and the watch sounds its trumpets.
+    * History check 17 (I've read the Monster Manual): the big one is a pit fiend. The small ones aren't in any book I know.
+    * Karl asks if there's any chance it isn't for us. I tell him that kind of optimism earned the Donner Party its place in history. We have no teleport out, and Karl won't leave the townsfolk to it. Flicka curses and draws anyway.
+    * I warn Flicka that invisibility won't help against the pit fiend, which has truesight.
+    * Prep: I cast Mage Armor and spend my action reading up on the pit fiend. Thwip gives everyone 14 temporary HP. Lily's aura gives protection from evil within 10 ft, and she blesses four of us. Karl takes Jump.
+    * It's the old-style pit fiend (a gorilla with bat wings). It drifts down slowly, in no hurry. My initiative is 4, dead last.
+* **My turns:**
+    * Round 1: the demons dive in a tight flock, moving as one and sharing a single save. I cast Gust at a point beside them and slam the middle one into the one on its left, and both tumble out of control. That broke up the formation, so a Lightning Bolt would now hit only one. Instead I use my edited Mind Spike on the one still flying clean: failed Int save, 12 psychic, and it can't hide from me by going invisible afterward.
+    * Round 2: I spend my bonus action whispering the pit fiend's stat line to everyone over the comm-ants:
+        * AC 19. Saves +8 Dex, +13 Con, +10 Wis, with advantage against spells and magical effects.
+        * Fear aura, DC 21, within 20 ft. Truesight.
+        * At will: *detect magic* and *fireball*. 3/day: *hold monster* and *wall of fire* (spell DC 21).
+        * Bite, claw, mace and tail, with multiattack.
+        * Immune to fire and poison. Resistant to cold and to nonmagical weapons.
+        * This version has no legendary actions.
+    * Then Mind Sliver on the last demon on Thwip (Int 15 save failed); its head bursts. That clears all ten.
+* **They don't stay dead.** On its turn the pit fiend raises a clawed fist glowing black, and every dead demon gets back up. It lands 10 ft from Karl and casts *hold monster* on him. Karl's ring of free action shrugs it off, and he just grins at it. It had researched him: it knows he's a vampire, classed as a monster.
+    * Round 3: the three risen demons on me attack at disadvantage (Lily's aura) and all miss AC 26 (dragon armour plus Mage Armor). The one natural 20 is cancelled by its disadvantage roll.
+    * My turn: the imperial version of *Fire Resistance* on Karl as a bonus action, which makes him immune. That's worth doing before he talks to a creature with at-will fireball. Then Word of Radiance on the nearest demon for 6. *(The imperial casting is [[Zurg Nu|Zurg Nu (NPC)]]'s boon.)*
+    * Flicka's backstab (36) gets its attention. Her Zurg's Token fails her for the first time, after working both earlier times she used it.
+* **The messenger.** "They will not stay dead. Will you talk to me? … You can kill them as many times as you wish, but they will return. Every. Single. Time." It has come to deliver an invitation to a meeting. Safety is guaranteed, and its master seeks an alliance.
+    * Karl asks whether safety is guaranteed for him and his. Yes. I add that our transport away must be protected too, and it agrees. It has a small pocket universe ready, now or later, since it "understands it's painful when mortals take wounds."
+    * Thwip tells Karl that bringing ten demons to keep us busy means it's afraid of us, then calls it an errand boy out loud. It fireballs us: the guarantee was "safety at the location." I'm immune. Thwip takes 14, all from his temporary HP, and Flicka is up on the roof, out of range. Not worth burning a big heal on him just to impress a pit fiend.
+    * The portal moves behind the pit fiend. The demons line the path and raise their swords in salute. (The small ones are demons, the DM confirms; the pit fiend is a devil.)
+* **Inside:** a woodland glade with a small pond and a long picnic table laid with food. At its head sits [[Zurg|Zurg Nu (NPC)]], the lich we woke in the Underdark, whose pit fiend this is. Session ends.
+* **Level-up:** we reach level 8 next session (Flicka 9), which brings a feat. Zurg's boon made Thwip "as smart as Oxidontor," so if I raise my Intelligence, his may go up too.
+
+<details><summary>🔒 Spoiler — Pyre's Wish at work</summary>
+
+- Flicka's comm-ant message about Riga reaches Karl and Thwip but **not me**. It's the first time anyone has tried, and she notices it doesn't get through. The mind [[Pyre|Pyre (NPC)]]'s Wish made unbreachable (Session 28) blocks the ants too.
+- At the table, someone guessed the block came from one of [[Zurg Nu|Zurg Nu (NPC)]]'s wish-boons. Its real source stays secret. *(Whether that guess was in character: verify.)*
+</details>
+
+### Session 28 (2026-August-09)
+> *(Backfilled from session audio — no written entry of my own; verify.)*
+* **The orb.** [[Pyre|Pyre (NPC)]] confirms the white orb is **part of the Imperial [[Crown Jewels]]**, given because **[[Bahamut|Gods]]** — whose avatar she is — **knew of us (of Karl and me) and asked her to deliver it.** Bahamut is *not* aligned with the Lady, but would sooner we and the Lady hold it than most others; he keeps his own agents in the race. My permanent *identify* reads nothing off it — too powerful; when the chest opens it's as if the sun rises in the room. She **re-locks the chest** (it no longer opens to my touch) and sends us to **[[Riga|Riga (NPC)]]** to learn its use.
+* **The Scepter.** Its bearer gains **5% of the power of *each* god** tied to the nexus — more than any single god — a **balance-point** the first gods made so they'd stop warring and wrecking the world. **While there is no Emperor, every god has that 5% back**, so some may not want a successor at all. The **Emperor was killed in [[Portal|Portal (City)]], on the transport pad**: something came through, he appeared to oppose it, an **opaque orb sealed around him and he died within** — the killer unknown even to Bahamut. (Were Asmodeus or his like to take it: catastrophe.)
+* **Cosmology.** Before the gods, the nexus held only wildlife. The gods **talked the orcish god (a nature god) into making a world** so they could gather; he made people in his own image, his power growing with their worship — the others followed with peoples of their own. Gods run on **souls and worship**; a living mortal world feeds them all, so **there is no god of mass death.** Two current gods were once mortals. The **second Portal War has begun** — all kingdoms marching.
+* **Plane of fire.** A fire-immune **city of inter-planar trade, gambling, and entertainments** — stay *inside* it; the environs are deadly. And a gift: every elemental plane has a **weak point** in this world, and **[[Ash|Player-Log-Ash]] is connected to a fire-plane weak point and can lead us through — so we may not need a plane shift at all.**
+* **Dark Flame.** She names the red-dragon assassin: **[[Dark Flame|Dark Flame (NPC)]]** — purely evil, and **not** [[Cinder|Cinder (NPC)]]'s vassal (whom he serves, if anyone, is unknown). Once **THE ancient red dragon** (a mantle of power), she was **defeated by [[Cinder|Cinder (NPC)]]'s father, the red dragon king**, and spared at the brink by dragon custom; losing the mantle *and* being brought near death left her **permanently weakened** — which is why we drove her off. She holds imperial magic but hoards it for the war.
+* **Kobold counsel.** She bids me *cultivate* Thwip, not muzzle him — a clever, free kobold is a force multiplier, and I'll want quality kobolds when I raise my own lair one day.
+* **Private — the Wish laid on my mind (recorded exactly).** Invisibility does not function in Pyre's chamber, so I confirm the pixie is gone and speak alone. I tell her I fear the party — Flicka above all, whom I've caught trying to read my mind — will draw the Cinder pact from my head; and that if I'm discovered, so are she and Cinder's plans. She allows they *are* allied, but asks "what's in it for me — we are dragons." We bargain: **her protection in exchange for a favor of her choosing.** I stipulate the favor **must not require me to harm Karl**; she agrees.
+    * She closes her eyes, holds out both hands, and a **sword appears** in them. She takes it by the hilt, bids me *"step forward,"* and **taps the flat of the blade to the top of my head**, saying the exact words: **"I wish this one's mind to be unbreachable."** Powerful magic pours into me.
+    * It is a true **Wish** — but **cast from a luck blade**, so she risks none of her own magic: she long ago spent her *personal* wish killing an enemy (which is why she carries the blade), and a luck blade holds only **three wishes** before it degrades to a sword granting advantage on attacks. She spent one of those three on me.
+    * **Effect (as later observed):** my mind is not merely warded but **unbreachable** — when the party tries their telepathic comm-ants on me afterward, **nothing gets through** (their sendings simply do not arrive). This implies scrying, mind-reading, and telepathy fail against me, and likely some **resistance to psychic harm.**
+    * **Cost:** I **owe Pyre one favor of her choice** (barring harm to Karl). Her wager, stated plainly: decent odds I become the next Emperor and stand in her debt.
+* **To Stoneforge.** She teleports us straight to **Outer [[Stoneforge|Stoneforge (City)]]** — a dwarf city in the **granite plug of an extinct volcano** (its face carved as a hammer), a port, ringed by an outer city for non-dwarves.
+* **The waystation tavern — a card-sharp and a sheriff who does not age.** We come down to the little waystation on the approach road first: saloon doors, a barkeep forever polishing a glass, and four at a table over cards — three dwarf working men and one **tiefling**, nicely dressed and plainly not from here, holding his hand flat to the table and cupped, in the way of a man who has thought about who might be able to see through the backs of cards. History serves: the dwarves' hatred of tieflings is old and earned — during the war for [[Portal|Portal (City)]], the rock gnomes of [[Afar|Afar (City)]] **bred tieflings from fiends** and loosed them on the Stoneforge dwarves, and dwarves do not put a grudge down. (The same way Afar keeps its grudge against dragons. There is a great deal of grudging in this world.)
+    * The barkeep sells his gossip: a gold coin vanishes up a **sleeve-pouch** he works with a practised sleight, and another before he will talk. What he sells is worth it — the boy playing **sheriff** up here *"has been that age and looked like that since twenty, thirty years ago."* He does not age. Ten years back a **couple of halflings** came through and frightened him badly, and he has been asking travellers whether they are in a cult ever since. *(Halflings. I can guess whose.)*
+    * I look at the boy with the sight: a little natural magic about him, the ordinary background sort — no more than the tiefling at the cards carries, or Flicka. When it is put to me that he might be something longer-lived wearing a human shape, I allow it is possible **and decline to care.** He seeks no power. He is the only soul in a podunk town who will take the office. He is a danger to nobody. Let him keep his face.
+    * The tiefling **was** cheating — slipping cards from that same trick of the sleeve — and the game breaks up before we can make anything of it. The dwarves throw down their hands and go; he sits there aggrieved at *us*, having been "taking them for everything," tips a quarter of his winnings to the barkeep out of the sleeve-pouch, and is then paid a good deal more than that by **Flicka**, merely to be asked where **[[Riga|Riga (NPC)]]** lives. He does not know. He says so. She pays him. He allows that he *might* know for the same again — promising nothing, in those words — and she pays him **again**. He takes both, promises nothing, and delivers precisely that.
+    * Then he tips his head — ram's horns curling round, pierced with little bells that jangle — allows that *"it is time for me to leave as well,"* and is gone. He reappears in the road outside, says a few words, and is gone again for good. Flicka goes out after him swearing and enters him in her book — a creature ten times her size, which does not appear to enter into her calculations.
+    * I put it to her plainly: **she is blaming the tiefling, but really this is her own fault.** He never told her a single lie. He said he did not know, and she paid him; he said he *might* know and promised nothing, in those words, and she paid him again. He sold her the word *might*, twice, and delivered exactly what he promised.
+    * *"He's a card cheat, so I'm going to get him,"* she says. **She** is a card cheat. The difference, she informs me, is that she doesn't get caught. What we saw here, I tell her, was **a player getting played.** She likes that even less than the first observation.
+* **The green-dragon shop.** Hunting Riga, Thwip and I enter a magic shop ("Toni's") kept by a bored, beautiful "elf" I read at once for a **green dragon** — her wares (jewelry, rings, and five *rings of spell storing*) sit **unbound** on open shelves, and a **ring of three wishes** rides her right hand. My newly-permanent *detect thoughts* catches her surface thought — *"what could **he** want?"*, and I can tell it refers to me — she is openly contemptuous (*"I don't take commissions from **metallics**"*) and won't say where Riga is "without a purchase." As I turn to go with a parting jab, she **casts a spell at me**; I make out its words for **hold person** — which *should* seize a dragon in humanoid form such as mine.
+    * **It simply does not happen.** This is no save merely shrugged off — I have *felt* the spells I resisted before: the grip, and the throwing-off of it. This one lands **no sensation whatsoever**, as though it were never cast on me at all; I remain entirely free to act. I take it for proof of **[[Pyre|Pyre (NPC)]]'s wish** — a mind-affecting spell now finds **no way in**; my mind is *unbreachable*, so the charm never takes hold.
+    * Balked, she turns on **Thwip** instead — a wave of fear (he throws it off) and then a **lightning bolt** (21 damage; his gear still smoking as he flees). We go.
+* **The dwarf's weapon shop.** Next door, a gruff dwarf hunched over a bowl of chili (no rock-dwarf brogue, so not of the mountain proper) deals in arms — swords, spears, axes, maces, throwing weapons, and a good rack of **chained weapons** (flails, morning-stars, a spike-chain). He's unhelpful until coin appears: for **5 gold** he gives up Riga's address — a small house **a block up, third on the row.** Behind the door rests an unremarkable **sword-hilt** he prices at **10,000 gold**, taken (he says) off a man who sold it to clear his debts. Before he'll let me handle it he **snaps iron bars down over the windows and doors**; examining it, I read a hilt of **gold with a platinum inlay** (worked like Damascus steel), its platinum **runes deliberately obscured** — **not cursed**, but holding far more than my *identify* will show. It is a **[[Sun Sword|Sun Sword (Item)]]** — a sentient sunblade. We buy it for **[[Ash|Player-Log-Ash]]**, who attunes it after (it questions his conscience first, then answers to him alone).
+* **Riga.** Following the dwarf's directions to the third house on the row: an "18-year-old girl," in truth a night hag (I sense the undead beneath). She **identifies the orb as the Jewel of Wilderness Control** — a Crown Jewel she and the **Emperor's Council of High Mages** made — and **[[Karl|Player-Log-Karl]] claims it** (owing her an open-ended favor).
+
 ### Session 27 (2026-August-02)
 > *(Backfilled from session audio — no written entry of my own; verify.)*
 * Prep day in [[Vermilion|Vermilion (City)]]. I scribe scrolls during downtime (queue ~70 hrs). We take a room at Jake's Place; I *identify*/*detect magic* it — the spy trap-door there is mundane, no magic.
@@ -107,7 +345,7 @@ Found Spells:
 ### Session 24 (2026-July-05)
 > *(Backfilled from session audio — no written entry of my own; verify.)*
 * Camped at the ash circle by Pyra's crystal while Karl re-attunes the Hammer of Petra in case its useful with the stone library.
-* I sense a dragon before we hear it — the [[red dragon|Red Dragon (NPC)]] from Petra (same one; right wing  broken). It bursts from the trees chasing a man across the field.
+* I sense a dragon before we hear it — the [[red dragon|Dark Flame (NPC)]] from Petra (same one; right wing  broken). It bursts from the trees chasing a man across the field.
 * The man has the Lady's daisy on his forehead, so we run to help. Lily charges the dragon; the rest follow. I circle the ash on foot rather than risk crossing the disintegration field.
 * Dragon is a 9th-level sorcerer: heals itself with a 9th-level spell; breathes fire (the runner is immune, walks through it).
 * Combat: Lily blesses + smites; Karl rages (Kingsblade auto-crit, frenzy); Flicka sneak-attacks invisibly (Sword of Lordly Might + adamantine dagger; slasher feat gives the dragon disadvantage); Ash uses a greataxe (two attacks); I cast mind spike to burn its legendary saves.
@@ -453,7 +691,7 @@ I owe the Lady my life and my loyalty — I forswore Bahamut for her — and she
 
 ### Session 10 (2025-Nov-09)
 > *(Backfilled from session audio — Ox had no written entry for this session. Verify against your recollection.)*
-* Three floors down in an elemental house, minding the Hammer, I felt it again and named it plainly: a **[[dragon, flying overhead|Red Dragon (NPC)]]** — we sense each other, always; none of us can be surprised without magic. I masked my own aura with Nystul's trick and prayed it was only passing. It was not.
+* Three floors down in an elemental house, minding the Hammer, I felt it again and named it plainly: a **[[dragon, flying overhead|Dark Flame (NPC)]]** — we sense each other, always; none of us can be surprised without magic. I masked my own aura with Nystul's trick and prayed it was only passing. It was not.
 * Above, everything went to ruin: the [[Sea Wolves]] are **werewolves**, hundreds of them, and Flicka had woken the whole pack. So I did the thing I most avoid — I **took dragon shape** before mortal eyes, seized Karl, and flew. One wolf below breathed, *"thank god it wasn't a silver dragon."* Then the red she-dragon fell on us at the ziggurat and breathed fire down the stair; blessed and fire-hardened, I lived on a handful of hit points. We are pinned now in Petra's deep — werewolves above, a red dragon on the roof. I also marked a patch of floor down there scored with **primordial runes** — a sealed way I could not open, not even with Petra's name.
 
 ### Session 09 (2025-Nov-02)

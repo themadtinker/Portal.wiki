@@ -15,3 +15,12 @@ Also called a **gray slayer.** A **10-ft gray humanoid abomination** — red glo
 Beyond its swamp it turns up as an assassin's tool: in *Wednesday Wonders* a single one — there called a **"gray slayer"** — was **smuggled aboard the party's new airship** and discovered during the pre-flight inspection.[^ww-20260319-slayer]
 
 [^ww-20260319-slayer]: Wednesday Wonders, 2026-03-19 (S29) — assassins "had smuggled one of the weird things from the swamp onto the ship… **gray slayers**… somebody fairly powerful"; the Queen (who had inspected the airship in disguise) later warns by *sending* that every airship in port had the same tampering and their maintenance crews are missing.
+
+### Warbeast
+- A bred abomination: rhinoceros body, tiger striping, tiger head and legs with long claws. [[Stoneforge|Stoneforge (City)]] fields hundreds. The Jewel of Wilderness Control has no hold on them.[^pw-20260913-025500]
+
+### Pixies and fairies
+- Distinct and not friendly. Fairies can pass to the fey realm; pixies can no longer return.[^pw-20260920-024922]
+
+[^pw-20260913-025500]: Portal War, 2026-09-13 @ 02:55:00–02:56 — "the body of a rhinoceros, but with a tiger's head"; "long, razor-sharp claws"; "abomination, not a construct."
+[^pw-20260920-024922]: Portal War, 2026-09-20 @ 02:49:22 — "she grumpily says, pixie princess… there's this whole political battle thing between pixies and fairies… Fairies still have an attachment to the fey realm and can go back and forth roughly at will. Pixies can no longer return."; "And we don't want to."

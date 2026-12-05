@@ -51,3 +51,12 @@ The Emperor's own blade takes the form of a **dagger** (~1.5 ft, double-edged, r
 [^pw-20260208-drowblade]: Portal War, 2026-02-08 — released from the imperial storage gem: a +2 longsword that "always crits," a Kingsblade; a drow spirit questions Karl about redemption and the Empire; Flicka answers "no" to "are you a being of good?" and is thrown across the clearing; paired with elven chain +2 and a +2 golden-dragon shield.
 [^pw-20260726-kingsblade]: Portal War, 2026-07-26 @ ~03:21 — Naptha runs his hand down Karl's blade ("Damascus type… the pattern seems to go deep… the gem set in it") and, of the spirit within: "no, it's not a dragon… you knew him? oh yes, quite well… he was a good man… he spoke with me once when I first took the blade."
 [^pg-20220319-blades]: Portal Gone, 2022-03-19 — Sylvanus tells Lilja her great-grandmother was "part of the Imperial Guard that served the Emperor… invested with power," passed to cousin Dusty; the Orcish "Blade of Fury" is her ancestor's and at higher tier "allows you to rage like a barbarian"; the Gnomish "Sword of Death" killed Orcus at Portal, whose blast "killed everybody" of Dusty's group; the party's job from Vilnius is the Goblin King's Blade, then the dragon hoard's imperial spellbook.
+
+## Dwarf
+- Lost in the Portal War: the dwarven king did not return with his army.[^pw-20260920-024515]
+
+## Kobold
+- There is none; the Emperor did not deign to make one for the slaves of the dragons.[^pw-20260920-024540]
+
+[^pw-20260920-024515]: Portal War, 2026-09-20 @ 02:45:15 — "And their king was not among them… And that, kids, is how the Dwarvish Kingsblade was lost originally."
+[^pw-20260920-024540]: Portal War, 2026-09-20 @ 02:45:40 — "And there's no kobold Kingsblade?" "No. The king didn't deign, or the emperor didn't deign to make one for the slaves of the dragons."; "at the time the Chromatic Dragons were… making boots out of you for their humanoid forms."

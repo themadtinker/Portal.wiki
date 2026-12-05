@@ -9,8 +9,8 @@
     - [[Oxidontor|Player-Log-Oxidontor]] "Ox" — Chris, disguised copper-dragon wizard
     - [[Flicka|Player-Log-Flicka]] — Dave, pixie rogue
     - [[Thwip|Player-Log-Thwip]] — Larry, winged-kobold bard
-    - [[Karl|Player-Log-Karl]] — Scott, human vampire barbarian — THE Fated
-    - [[Ash|Player-Log-Ash]] — Aaron, fire genasi fighter
+    - [[Karl|Player-Log-Karl]] — human vampire barbarian — THE Fated
+    - [[Ash|Player-Log-Ash]] — fire genasi fighter
 - **NPC allies:** Flower (giant-blooded ogre cleric), Lily (paladin)
 
 ## Shared-world threads

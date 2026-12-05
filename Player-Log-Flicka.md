@@ -1,5 +1,86 @@
 ## Portal: War For Control — Flicka's Log
 
+### Session 36 (2026-11-01)
+* I got ahead of the others and found an undead beholder. I told Thwip in his head, with the language it deserved.
+* It had a shield around it that only showed where my daggers went in. I stabbed it anyway, twice over, and it felt very real.
+* I offered the Rod of Lordly Might as a brace to hold the bridge button down. A wall of force was over the button. Pixie cursing followed.
+* I gave Ash the power of flight, with tiny Karl in hand, and went straight up the shaft invisible.
+* We found Izzy in the Emperor's healing tent. She says she knows Riga and finds her kind of creepy.
+
+### Session 35 (2026-10-25)
+* Confusion on the gnoll cluster — most of them failed the save and just ran, straight into the wall of undead still pouring in behind them. Not my problem anymore.
+* Flying invisible, I came up behind the pursuing shade — the one that marked me by name last week — and put a Starry Wisp straight through it. Radiant damage, doubled. It screamed and came apart. I'll take the win and not think too hard about how close that one was sworn to be personal.
+* The storeroom's very last gnoll had already been softened up by Ox's cantrips — I came in flying, invisible, and finished him with a sneak attack from behind for 39. Not an actual smite, whatever it looked like.
+* Faerie Fire lit the whole crowd of zombies and skeletons jammed in the doorway, then I dropped out of the ceiling behind them with Thunderwave and flattened the lot.
+* Lily went down to a gnoll's blade, and nothing I tried brought her back. A healing potion did nothing. Spare the Dying counted as healing too, so that failed as well. I prayed to her god — Tyr — and heard back, plainly, that it wasn't his to give. Dispel Magic came up one short, even with my last inspiration behind it, and Karl's own Cure Poison potion did nothing because it was never poison. She died in front of us, the curse still visibly sitting on her body after.
+* I gave Karl my amulet so he could carry her in stasis instead of a bag of holding that would have left her mummified by the time we found a way to bring her back. Small thing to give. I'd give more.
+* I scouted the escape myself, flying ahead at full speed to clear the way out while everyone else caught up behind me.
+
+### Session 34 (2026-10-18)
+* A trapped devil posing as a familiar's octopus grabbed me out of a ceiling vault. I let it go once it answered me honestly and asked nicely — in hindsight, Ox and Lily both clocked it as a devil on sight, and Lily had her sword half out before I waved it off.
+* I bled a quart of gold and weapons into my own bag of holding, 500 pounds of it, mostly plus-one longswords and armor out of the first vault's racks.
+* I'm the one who put the portable hole to use breaching the third vault from the side, and who pulled it down and reopened it to let the attack through — twice, once for the thunderwave, once to let Thwip loose with the lightning.
+* I went invisible, got behind the gnolls' caster, and cut her throat with both blades before she even knew I was there. She came back up as a shade and marked me by name — **"Flicka, I am for you"** — before I'd even had a chance to feel good about the kill.
+
+### Session 33 (2026-10-04)
+* I opened with entangle and fairy fire on the approach before anyone had even finished rolling initiative — grass and vines to slow the first wave down, light to strip their invisibility and hand the whole party advantage.
+* Stayed invisible the entire fight, the way I like it. Dropped in behind two of the zombie-gnolls with the adamantine dagger and put one down outright, then did the same from the ceiling to the ogre's back — that hit alone would've gutted a lesser thing.
+* Closed it out with a second thunder wave once the last stragglers were bunched up. Nobody else needed to lift a finger after that.
+
+### Session 32 (2026-09-27)
+* Scouting was mine from the start — invisible, flying circles a mile out from the village, looking for anything watching us. Nothing. Not even the thing I'm built to smell: the funk of undead, which is not a tingle, it is a **funk**, and I would know.
+* The ambush came from a sword, not a scout — Ox caught its glow through a tree before the owner ever showed himself. I don't think any of our birds saw past that invisibility either. Lesson noted.
+* I took the leader myself: flew in behind him invisible, advantage on the attack, and opened both his carotids with the dagger before he got a third word of his own rally speech out. He dropped the sword mid-syllable. I don't feel bad about it.
+* When the one gnoll we kept alive wouldn't talk, I did the intimidating myself — knife to the eyelid, advantage because I'd already killed his captain. He still wouldn't answer, and then he simply dissolved. I've seen a lot of things die. That one I didn't expect.
+* Further in: an iron door with a ward on it. Ox caught the alarm spell on it before anyone touched the ring, and my own pixie magic took it apart clean — no spell slot needed, which is the nice part about being what I am rather than what I know.
+* The door itself was too heavy to move, so I shrank it with *reduce* and Ash lifted the bar out by hand. I'm fond of small solutions to big problems; it's rather the story of my life.
+* Past that: the anti-magic field. I tried to test it standing in a skillet someone held out for me — I'm fae to the bone, and the field dropped me the instant I crossed into it, no warning at all. They had to flip me like a pancake to wake me up. I'd like that struck from the record.
+* I tried *misty step* across to the far-side button anyway. It didn't work the way I hoped — teleporting doesn't cross distance, it just relocates you, and the spot I was aiming for was on the wrong side of the field, so I only got as far as the edge and stopped there, unhurt. We're still working out how anyone gets a hand on that button without passing out first.
+* And then we heard them coming up behind us. I went invisible to the ceiling with my daggers out before anyone else had finished the sentence.
+
+### Session 31 (2026-09-20)
+* I informed the table that **jackals and dogs are not related at all**, which is a nature thing, and I know nature. Karl didn't know pixies had such a knowledge base.
+* I called Leon a peasant. He did not enjoy being called a peasant by a pixie — apparently we rank somewhere around "annoyance" — so I told him **I am a princess of pixies.** My mother was the queen. She was killed. Which technically makes me the queen now.
+* Then I said "you're a perfectly fine peasant" out loud where **Lily** could hear it, having entirely forgotten she was there and is not a peasant, and she went despondent. I flew over and gave her a piece of honeycomb, and then rode on her shoulder the rest of the day.
+* I summoned my owl with the nature's-ally ring and flew overwatch.
+* At Riga's I remembered Zurg Nu's name.
+* I asked Riga whether she had a lich-slaying knife lying around. She said she could tell me where one *would* be, but it would interfere with our leader's quest.
+* On the road the chipmunks waved at Karl and I enjoyed that very much, because obviously they were waving at the princess. I got called a fairy princess and corrected it: **pixie** princess. Fairies can still go back to the fey realm whenever they like. Pixies can't. They look down on us for it. Fairies can kiss my ass.
+* The seeress knew me: **the rogue**, and not as nice back when I was working for the lizard man in [[Lakeside|Lakeside (City)]]. I hurt people. That's not nice. I told her I don't hurt people anymore. She said: *not yet, at least.*
+* And then the part that matters. There is something in that armory that **will help me put my mother's soul to rest and claim her sword.** And after this is done I must go to where my mother's corpse lies **as quickly as I can, or the sword will be claimed by someone else.**
+
+### Session 30 (2026-09-13)
+* I went invisible out of good manners and the lich looked right at me anyway. He gave me a little chair on his table, and I did a forward roll into it.
+* The contract was in Infernal, which I don't read, so Thwip cast *comprehend languages* on me. Right as it landed: **"I can read anything. I've got power. I feel the power."** Then I sat on Ox's shoulder whispering. I have expertise in Investigation. We found both hooks.
+* When the glass came down I told everyone telepathically that this was some pretty fucked-up shit. Lily told me my mother wouldn't approve of the language. I told her I got it from my mother.
+* My advice was simple: tell them the contract is fucked, they don't get our souls, and we keep the gear. Lily didn't like the wording that time either.
+* I tried to fix Thwip's roll with Zurg's Token, in Zurg's own house. **It didn't work,** the second time in a row it's failed me. I'm starting to think the coin is on his side.
+* When Zurg said his soul lives somewhere else, I asked "Where's that at?" You have to take the shot. He sighed and said he'd had to try.
+* Outside, Stoneforge's army was breaking camp. I got a good look and counted somewhere between 15,000 and 30,000. Ox came closer, at about 25,000.
+* There were **warbeasts** too: rhinoceros bodies with tigers' heads and claws, striped like tigers. I want one.
+* A tall soldier came limping up the road and tried very hard to ignore me. I healed him anyway with a second-level *healing word*; he was down to six hit points. He said my kind usually wants something shiny for that. I wanted nothing, and he apologised.
+* He fights goblins. The ones that broke his company were the **Gut Eaters**. I asked if he'd seen — I fumbled it at first, "Festering Tooth" or something — no, **Corrupted Tooth**, that was it. He hasn't seen them but will keep an eye out. **I will have my revenge.**
+* I rode down into town invisible on Carl's shoulder.
+
+### Session 29 (2026-09-06)
+* I looked at **[[Riga|Riga (NPC)]]** sideways — the way you look at a thing that does not want looking at — and saw the **hag** underneath. Long bony fingers, hanging hair. I passed it to Carl telepathically, and then to Thwip and Ox: *she might be a hag,* and I do not mean it unkindly.
+* I would not make a deal with a hag myself. I do not know how one makes deals with hags, so I kept that to myself and let the others bargain.
+* Then: a vortex, demons, and a very good day.
+* **Invisible** first, as a matter of simple manners. Then thirty feet up over the street with both blades out. A three-inch pixie drawing a sword is hilarious right up until it stops being hilarious.
+* **Alert** gave me the initiative outright at twenty-eight. I held, waited for one to come past, and put the **adamantine** through its eye socket at maximum damage — adamantine does that — then the **Goblin Scourge** across its belly as it rolled.
+* Thirty-six on a single strike, from behind, into the back of the neck and up through the brain. Another off Thwip after. The Scourge keeps burning for five turns and I have to track every one of them. I always have to track.
+* The **pit fiend** I took from behind while it was busy being important at Carl — thirty-six more, and a trip it shrugged off. Then **Misty Step** away and back behind the chimney, panting. It whipped its head round and found nothing there. It is so good to be a pixie.
+
+### Session 28 (2026-08-09)
+* **Top of the Book of Resentments, in ink, underlined: the tiefling.** Ram's horns with little bells in them, palming cards out of his sleeve, taking a table of dwarves for everything they had. I broke up his game — that part I'd do again. Then he sat there aggrieved at *me*, as though I'd picked his pocket, and I asked him where **[[Riga|Riga (NPC)]]** was.
+    * He didn't know. He said as much, more or less, and I paid him anyway. Then he allowed he *might* know, promising **nothing** — and I paid him **again**. And he took it, and he tipped his head so the bells jangled, and said it was time for him to be leaving as well, and stepped out into the road and *dimension-doored* clean away.
+    * So: a card-sharp cheated a pixie out of coin, twice, in the open, using nothing but the word *might*. I flew out after him swearing I'd have that platinum back out of him. He was already gone.
+    * **Ox** had the gall to point out that this was **my own fault** — that the tiefling never told me one lie, that he sold me the word *might* twice and delivered precisely that. Then he called it *"a player getting played."* Thank you, Ox. Very helpful. Enormously helpful.
+    * It is not my own fault. He is a card cheat. *I* am a card cheat — the difference being **I don't get caught.** He is going in the book and he is going in near the front. (Ox is not going in the book. Ox is going on a *different* list.)
+* The rest of the day's entries, in fairness: a **green-dragon shopkeeper** who called me "slave" and bolted Thwip; and four more shops with **pixie-zappers** over the door. The list grows. Level twenty is coming for all of them.
+* Best thing all day: **[[Riga|Riga (NPC)]]** keeps a grudge-book *too.* Instant friendship. You want a true friend, find one who hates the way you do.
+* The dragon-queen wouldn't let me go invisible in her hall and shooed me out for the "private" talk with Ox. There's a secret being kept from me. I'll have it eventually — I always do.
+
 ### Session 27 (2026-08-02)
 * I got *zapped.* Rode in on Ox's shoulder minding my own business and a **pixie-zapper** I never saw laid me flat — no save, the meanies — and a gold kobold came at me with a **dustpan** like I was crumbs. Thwip scooped me up before I got swept into the bin. I'm keeping a list of every shop that's got one.
 * Best line of the day was mine: when the dragon-queen asked after our "exciting adventures," I blurted out the red dragon that nearly ate us. If you want the whole world to know a secret, tell it to Flicka. It's a gift.
@@ -62,7 +143,7 @@
 * I, the designated agent of chaos, was somehow the voice of reason this session — I tried to warn the boys not to bang on the wall while a red dragon climbed the stairs. Nobody listens to the pixie. We got out anyway, thanks to a rock-witch named **[[Oslo|Oslo (NPC)]]** with a whole extra face in her tummy, who whisked us through the earth to a swamp called — reassuringly — the *[[Morass of Extinction|Morass of Extinction (Location)]]*. I had rotten nightmares along the way and won't be sleeping in Karl's hood again. And now there's a scarred man with a black-iron sword that would kill me just by *touching* me, here to murder Karl. Lovely place. Watch my ass, indeed.
 
 ### Session 10 (2025-11-09)
-* So it turns out you shouldn't stab the pirate in the neck if the pirate is a *werewolf* and has two hundred and thirty-nine friends. My bad. In fairness my silver daggers were the only things in this outfit that could actually hurt them. I flew invisibly through a monsoon full of were-things, then cast Fly on a very large, very flatulent ogre and hauled him into the sky. We all made it to Petra's roof one step ahead of a [[red dragon|Red Dragon (NPC)]] the size of a barn. I shouted "this isn't over yet" back at her — no, wait, that was *her*. Anyway: alive. Filthy, singed, and alive.
+* So it turns out you shouldn't stab the pirate in the neck if the pirate is a *werewolf* and has two hundred and thirty-nine friends. My bad. In fairness my silver daggers were the only things in this outfit that could actually hurt them. I flew invisibly through a monsoon full of were-things, then cast Fly on a very large, very flatulent ogre and hauled him into the sky. We all made it to Petra's roof one step ahead of a [[red dragon|Dark Flame (NPC)]] the size of a barn. I shouted "this isn't over yet" back at her — no, wait, that was *her*. Anyway: alive. Filthy, singed, and alive.
 
 ### Session 09 (2025-11-02)
 * Pirates! With treasure, probably — I may have invented that part, but it *makes sense*. I scouted rooftops invisibly while the boys fretted about the hundreds of "[[Sea Wolves]]." I prayed to the Lady for a steer and got told, plainly, that she guides Karl, not me. Rude but fair — I am, by her own reckoning, an agent of chaos. Then Thwip went and boarded a ship on his own and dropped off the face of the world. Told him.

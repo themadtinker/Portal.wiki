@@ -5,7 +5,7 @@ Approximately 300 miles from city of [[Driftwood|Driftwood (City)]]. Air travel 
 
 The city is built in terraces stair-stepping up a hill, with a harbor to the south between two great stone spires — a smaller stone splits the entrance into a **Y**, and **chain barriers** raise and lower to bar enemy fleets — and a gate centered on each of its four sides in the great white wall. An ancient imperial road of hard white stone runs north from it, through the **Great Forest** (which Rockton claims to the **Great Plains** beyond). Outside the city lies **the Crips**, a burial hill where undead walk at night.[^pw-20250817-rockton-geo]
 
-[^pw-20250817-rockton-geo]: Portal War, 2025-08-03 @ ~01:01–01:06, 2025-08-17 @ ~00:49–00:50, and 2025-08-24 @ ~00:02–00:04 — Rockton "has stair-step tiers going up the hill"; a harbor "between two huge spires of stone" with a smaller stone that "splits it into a Y" and "chain barriers that they can raise and lower"; "the great white wall... gates in the middle of it on each of the four sides"; an "imperial road made out of a very hard and durable white stone"; "the Great Forest between Rockton and the Great Plains"; and "the Crips... the hill where the dead are buried."
+[^pw-20250817-rockton-geo]: Portal War, 2025-08-03 @ ~01:01–01:06, 2025-08-17 @ ~00:49–00:50, and 2025-08-24 @ ~00:02–00:04 — Rockton "has stair-step tiers going up the hill"; a harbor "between two huge spires of stone" with a smaller stone that "splits it kind of into a Y" and "chain barriers that they can raise and lower"; "the great white wall... gates in the middle of it on each of the four sides"; an "imperial road that's made out of a very hard and durable white stone."; "the Great Forest between Rockton and the Great Plains"; and "the Crips... the hill where the dead are buried."
 ##  History
 Tyr is a major component of the city, and the Temple of Tyr is a central organization for the city
 
@@ -23,7 +23,7 @@ The city's central **Temple of Tyr** is **hallowed against undead** — [[Karl|P
 
 [^pw-20260301-scimitarians]: Portal War, 2026-03-01 @ ~02:26–02:33 — "a big-ass army forming up outside… Rockton has allied metallic dragons"; "flags of various Afarian troops, the rock gnomes"; "green and gray colored flags… reptilian looking eyes… dark robes… large scimitars… turbans with face [veils]… those are the Scimitarians."
 [^pw-20260301-nodes]: Portal War, 2026-03-01 @ ~01:22–01:23 — "Rock[ton]… is one of the more powerful ones and it has four ley lines… all of the major city states are based on powerful nodes."
-[^pw-20260719-rockton]: Portal War, 2026-07-19 @ ~02:52–03:07, ~02:33 — "my castle is protected by the greatest wizards of three great cities"; the arrival hall "various sigils and wards… a mage comes in and waves his hands and all the wards go off"; Kris on changelings "the third one this month"; "a small town… on the cliffs of the east coast of Weston… there is even an airship line that goes there"; "Ian is the high wizard for the empire."
+[^pw-20260719-rockton]: Portal War, 2026-07-19 @ ~02:52–03:07, ~02:33 — "my castle is protected by the greatest wizards of three great cities"; the arrival hall "various sigils and wards… a mage comes in, and he waves his hands, and all the wards and sigils go off."; Kris on changelings "the third one this month"; "a small town… on the cliffs of the east coast of Weston… there is even an airship line that goes there"; "Ian is the high wizard for the empire."
 [^pw-20260301-temple]: Portal War, 2026-03-01 @ ~03:16–03:24, ~03:68–03:70 — Karl bounces off the entry ("hallowed against undead"); "as soon as you enter your invisibility disappears… any spells you have cast"; "the lady is part of Tyr's pantheon… she is in good standing"; a hospital floor "for things that aren't easily cured by magic."
 
 [^pw-20250706-grum]: Portal War, 2025-07-06 @ ~00:34 — "lord grum, the leader of Rock[ton]," of Tyr's pantheon, who asked the Lady for dangerous but trustworthy redeemed agents.
@@ -36,3 +36,15 @@ Rockton has several arcane dealers of varying honesty: **"Crazy Pete's" Knick Na
 
 ##  Rumors
 The city sewer system is particularly dangerous. Various dangers lurk there, including massive swarms of rats, capable of devouring entire parties.
+
+## Wards (2026-09-13)
+- Rockton is covered in layers upon layers of wards.[^pw-20260913-025948]
+
+[^pw-20260913-025948]: Portal War, 2026-09-13 @ 02:59:48 — "Rockton is covered with layers and layers upon wards"; "that mountain is covered with layers and layers of very ancient shielding and protection spells."
+
+## Portal War (2026-11-01)
+- The transport ring beneath the castle is trapped with a fire sigil for unannounced arrivals.[^pw-20261101-025514]
+- Under [[Grum|Grum (NPC)]], armies build a fortified camp each evening; the forts left behind sometimes become towns.[^pw-20261101-030056]
+
+[^pw-20261101-025514]: Portal War, 2026-11-01 @ 02:55:14 — "that was the sigil on the floor when you guys stepped out that went off"
+[^pw-20261101-030056]: Portal War, 2026-11-01 @ 03:00:56 — "they march all day, and then right before the sun sets, they build an overnight camp"
