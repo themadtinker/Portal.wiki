@@ -1,6 +1,6 @@
 # Corrupted Tooth
 
-A **goblin tribe** that marches under a banner bearing a **rotted / corrupted fang (tooth)** — a tall vertical war-standard. They **murdered the entire tribe and the mother of [[Flicka|Player-Log-Flicka]]** (Dave's pixie), and now ride with the **wolf-led host** that **[[Emperor Grum|Grum (NPC)]]** is marching west to meet in the coming Portal war. Flicka spoke of them with a personal grudge ("let's kill the goblins"), and is said to carry a recurring **"goblin dream"** the DM has not yet unfolded.[^pw-20260719-corruptedtooth]
+A **goblin tribe** that marches under a banner bearing a **rotted / corrupted fang (tooth)** — a tall vertical war-standard. They **murdered the entire tribe and the mother of [[Flicka|Player-Log-Flicka]]**, and now ride with the **wolf-led host** that **[[Emperor Grum|Grum (NPC)]]** is marching west to meet in the coming Portal war. Flicka spoke of them with a personal grudge ("let's kill the goblins"), and is said to carry a recurring **"goblin dream"** the DM has not yet unfolded.[^pw-20260719-corruptedtooth]
 
 Unlike dragons or the undead, **goblins have no special "bane"** — they are mortal creatures with no built-in vulnerability, though a **[[goblin scourge|Kingsblades]]**-type weapon can be forged to target them.[^pw-20260719-goblinbane]
 

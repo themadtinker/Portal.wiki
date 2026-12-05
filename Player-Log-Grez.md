@@ -1,6 +1,6 @@
 # Grez
 
-> Grez — an **orc paladin of [[Grumsh|Gods]]** and member of the [[Deathseekers]] guild (adventuring group **#1515 "Riiiight"**). He runs with the gnome artificer [[Wreybar|Player-Log-Wreybar-Glittergem]] and the half-elf ranger [[Lilja|Player-Log-Lilja-Cribben]], alongside the fighter Reggie, the ooze-monk [[Squishy Tom|Squishy Tom (NPC)]], and the goblin guide [[Sneez|Sneez (NPC)]]. *(Portal Gone campaign — the shared world. Brian's character.)*
+> Grez — an **orc paladin of [[Grumsh|Gods]]** and member of the [[Deathseekers]] guild (adventuring group **#1515 "Riiiight"**). He runs with the gnome artificer [[Wreybar|Player-Log-Wreybar-Glittergem]] and the half-elf ranger [[Lilja|Player-Log-Lilja-Cribben]], alongside the fighter Reggie, the ooze-monk [[Squishy Tom|Squishy Tom (NPC)]], and the goblin guide [[Sneez|Sneez (NPC)]]. *(Portal Gone campaign — the shared world.)*
 
 ### Session 31 (2023-03-11)
 > *(Drawn from the session recording — verify. This is the last recorded session of the campaign.)*
