@@ -95,3 +95,10 @@ There was an unresolved table argument over whether these are **demons or devils
 [^pw-20261018-002539]: Portal War, 2026-10-18 @ 00:25:39 — "it adds plus D6 to whatever your punch is"; "6 D6"; "they're not a finesse weapon."
 [^pw-20261018-013421]: Portal War, 2026-10-18 @ 01:34:21–01:36 — "I don't know if it's eidetic"; "The feat is called Keen Mind"; "if once you read something, you've got it forever stored in your head."
 [^pw-20261025-011802]: Portal War, 2026-10-25 @ 01:18:02 — "that's a subclass that I made, yeah, heartseeker class... it's like having a vorpal sword, but it's... with any weapon you have."
+
+### Rulings — Portal War (2026-12)
+- Magic items fully recharge at dawn the next day; no rolls, unless the item says otherwise.[^pw-20261206-012158]
+- *Legend Lore*: "famous" is not limited to the caster's own knowledge; more knowledge supplied about the target gives better results.[^pw-20261206-012707]
+
+[^pw-20261206-012158]: Portal War, 2026-12-06 @ 01:21:58 — "it just charges at dawn the following day and fully recharges."
+[^pw-20261206-012707]: Portal War, 2026-12-06 @ 01:27:07 — "the fame doesn't mean just famous to you personally."

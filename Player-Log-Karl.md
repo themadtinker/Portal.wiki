@@ -1,5 +1,14 @@
 ## Portal: War For Control — Karl's Log
 
+### Session 37 (2026-12-06)
+* We are still in the Emperor's camp. The curse means no long rest for me, Ox or Lily, and Lily is dead, her body in the crystal.
+* I cannot get a hit point back. It is blood magic, and I subsist on blood, and it does not help.
+* I asked who knows what of blood magic. All I knew was how it came into the world: through Zurg.
+* We began to wonder whether Zurg had manipulated us into all this, and the vampire had been part of the setup. A trap, and we walked in.
+* I offered Thwip everything I saw of Zurg to feed the spell, and said Valora could be tried the next day.
+* Ian handed the Emperor's orders to me, and I read them. I am made **Count of Rockton**, with the land within 50 miles of a hill where we are to raise a village; the others are knighted and all our past crimes are wiped.
+* At the hill I used Petra's hammer to see how it came to be there.
+
 ### Session 36 (2026-11-01)
 * I could not move, but I could still act. I threw out the mammoth behind us at the bend and Ox sealed it in a sphere to plug the tunnel.
 * Ox handed me to Ash like a doll. When Ash was near death I put seventy points of healing into him from the Staff of Resurrection. That costs a day before I can raise anyone.

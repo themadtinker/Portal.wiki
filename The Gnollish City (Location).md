@@ -2,9 +2,8 @@
 
 Ruins of a long-dead gnollish city some twenty miles from [[Cripple Creek|Cripple Creek (Location)]], reoccupied by a gnollish necromancer drawing tribes into an army of living and undead.[^pw-20260920-030636] [[Bessie|The Seeress (NPC)]] believes it is being raised to join Set.[^pw-20260927-0056]
 
-## The armory and the trapped soul
+## The armory
 - An armory from before the Portal War lies in the hill capping the city.[^pw-20260920-030921]
-- A bard has hung in the dungeon for over a thousand years, starved because the gnolls could not raise him undead.[^pw-20260920-031225]
 
 ## The guardpost (2026-09-27 to 10-04)
 - Entered through a boulder opened by password and a gold toll. Built by a gnoll prince, a second son, and his spellcaster mate.[^pw-20260927-034131]
@@ -25,7 +24,6 @@ Ruins of a long-dead gnollish city some twenty miles from [[Cripple Creek|Crippl
 [^pw-20260920-030636]: Portal War, 2026-09-20 @ 03:06:36–03:11 — "It is in the ruins of a gnollish city that lies some twenty miles from here. That was once lost and dead, but has been returned by a gnollish necromancer and his tribe."; "he is drawing more gnolls to his side. He is attempting to build an army."; "Powerful that he unsealed the bindings on the tomb that is the city and raised the dead with it."; "he has brought in other tribes of gnolls, so there are living and there are undead."; "There are no farmers."
 [^pw-20260927-0056]: Portal War, 2026-09-27 @ ~00:56 — "I believe she's building an army to join with Set"; "Zurg absolutely did not want to join with Set, but he has to."
 [^pw-20260920-030921]: Portal War, 2026-09-20 @ 03:09:21–03:09 — "Resides within the hill that caps their city. There is an armory. An ancient armory. From the time of that city. Which was back before the Portal War. And within it are great items… they were left there lest the gnolls lose them in the Portal War."; "They have not located the armory… They do not search for it. They're only living in the common spaces now."
-[^pw-20260920-031225]: Portal War, 2026-09-20 @ 03:12:25–03:16 — "There is a soul trapped there in their dungeon. His bones hang to a wall that needs to be freed."; "he was captured by the gnolls… his magic was powerful enough that they could not turn him undead, so they trapped him there and starved him to death."; "Before the portal war."; "to the gnolls, it is just another skeleton in their lair."; "it's been over a thousand years since he's been there."; @ ~03:14 — "This great being that's soul is trapped there was of your profession, young kobold."
 [^pw-20260927-034131]: Portal War, 2026-09-27 @ 03:41:31–03:43 — "the gnolls arrived here. And an old prince arrived with his followers... he was not the first born"; "his mate, who was a necrosaur."
 [^pw-20260927-032208]: Portal War, 2026-09-27 @ 03:22:08–03:23 — "he slips a little... starts swinging his arms and he's falling backwards"; "plus eight for my hand-to-hand attack... you grab the front of his shirt."
 [^pw-20260927-035534]: Portal War, 2026-09-27 @ 03:55:34–03:55 — "there is a short sword of invisibility that is imperial invisibility... whoever wields that sword is invisible while they wield the sword."

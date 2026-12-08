@@ -1,6 +1,6 @@
 # Zurg Nu (NPC)
 
-An ancient **gnomish arch-wizard turned lich** — "**Zurg**" means *King* in the old tongue; "**Nu**" is a name he went by. The party inadvertently woke him at the end of a runed corridor deep in the Underdark that warded against disturbing him.[^pw-20260426-zurgnu]
+An ancient **gnomish arch-wizard turned lich** — "**Zurg**" means *King* in the old tongue; "**Nu**" is a name he went by. The party inadvertently woke him at the end of a runed corridor deep in the Underdark that warded against disturbing him.[^pw-20260426-zurgnu] He created [[Blood Magic]], the Forbidden Arts.
 
 **His history (Karl's Hammer past-vision):** in an age past he ruled a volcano-city (marked by a 50-ft statue of a gnomish predecessor holding a **lightning-bolt staff**; its living population were goblins) and had **orc, dwarf, goblin, and elf slaves** raise a great **ziggurat**. He then cast a single spell that **killed every living thing to husks and empowered himself**, **tore a fiend from the abyss and bound it in a boulder-sized diamond**, and lay down on an **obsidian throne** in stasis — becoming a lich over some 3,000+ years.[^pw-20260426-zurgnu]
 
@@ -67,3 +67,28 @@ The party accepted. The vortex reopened behind the fiend, the demons **lined the
 [^pw-20260920-021137]: Portal War, 2026-09-20 @ 02:11:37 — "Old enough that things like fiends learn from him. He keeps his word. He is honest. As far as that goes. Pray he does not give you his word of something harmful to you that he intends to do."
 [^pw-20260920-021055]: Portal War, 2026-09-20 @ 02:10:55 — "While not capable of killing him, you are quite formidable. And I would be willing to guess that he is hoarding his power for what is to come."
 [^pw-20260920-020830]: Portal War, 2026-09-20 @ 02:08:30 — "So do we need to go kill this third guy?" "Oh dear, you wouldn't be able to do that… Not at your current ability."
+
+## What Legend Lore showed — Portal War (2026-12-06)
+
+<details><summary>🔒 Spoiler — Zurg's history</summary>
+
+- Born as a child **off the planet of Portal**. His people were conquered by beings seen as dragons, elves and orcs, and he and his family were moved to this world when their god agreed to go. The **proto-gnomes** were among the first peoples brought here, on the site of today's [[Afar|Afar (City)]].[^pw-20261206-013720][^pw-20261206-012756]
+- He learned arcane magic from the dragons, who trained mortals to hand off lesser tasks, then hit the limit the dragons and gods imposed, and turned to **necromancy**.[^pw-20261206-013810][^pw-20261206-013928]
+- Found that a sacrificed being's **soul stays in the caster's possession** and feeds the power. Wizards who tried to stop him were killed and their possessions went to him.[^pw-20261206-013928]
+- Built a refuge on an uninhabited island of **behemoths (dinosaurs)** and sent raiding parties to the continent to bring back captives to sacrifice.[^pw-20261206-014000]
+- An **ancient metallic dragon** came to stop him; the battle left Zurg near death, but he took the dragon's soul, which raised him several tiers of power. After that no one challenged him.[^pw-20261206-014000][^pw-20261206-014200]
+- He had foreseen that one **not alive** would free him. He had put himself in stasis, guarded by his pit fiend [[Sidon|Sidon (NPC)]], until the party came.[^pw-20261206-014426][^pw-20261206-020020]
+- Took on **five apprentices**: a human woman, a dwarf, an orc, an elf and a halfling. The dwarf and elf are dead, the orc rumoured dead; the human woman ([[Valora|Valora (NPC)]]) and the halfling survive. The halfling quit seeking power and is the most under the radar.[^pw-20261206-014729][^pw-20261206-014916][^pw-20261206-015354]
+</details>
+
+[^pw-20261206-013720]: Portal War, 2026-12-06 @ 01:37:20 — "he's not on the planet of Portal."
+[^pw-20261206-012756]: Portal War, 2026-12-06 @ 01:27:56 — "it's on where the city of Agbar is today."
+[^pw-20261206-013810]: Portal War, 2026-12-06 @ 01:38:10 — "learns about the arcane magic ways of the dragons."
+[^pw-20261206-013928]: Portal War, 2026-12-06 @ 01:39:28 — "when you sacrifice them, their soul goes on existing in your possession."
+[^pw-20261206-014000]: Portal War, 2026-12-06 @ 01:40:00 — "he builds a refuge on a uninhabited island"
+[^pw-20261206-014200]: Portal War, 2026-12-06 @ 01:42:00 — "he adds that soul of an ancient dragon"
+[^pw-20261206-014426]: Portal War, 2026-12-06 @ 01:44:26 — "one would come that was not alive and bring him back into this world"
+[^pw-20261206-020020]: Portal War, 2026-12-06 @ 02:00:20 — "you see him put himself into the stasis"
+[^pw-20261206-014729]: Portal War, 2026-12-06 @ 01:47:29 — "he took on five apprentices"
+[^pw-20261206-014916]: Portal War, 2026-12-06 @ 01:49:16 — "there's an unsuspecting little halfling."
+[^pw-20261206-015354]: Portal War, 2026-12-06 @ 01:53:54 — "That's a survival strategy."

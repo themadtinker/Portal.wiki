@@ -1,5 +1,9 @@
 ## Portal: War For Control — Ash's Log
 
+### Session 37 (2026-12-06)
+* In the camp, the DM asked me what I thought of the curse and the research. I had no thought on it.
+* The rest of the day I stayed out of the talk.
+
 ### Session 36 (2026-11-01)
 * I met the beholder with the sun sword and carved an X where its great eye used to be.
 * Ox put little Karl in my hand. I kept him safe and flew him out.

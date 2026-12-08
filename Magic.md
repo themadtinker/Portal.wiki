@@ -46,11 +46,7 @@ Small **land-spirits of earth, wind, fire, and water** live everywhere and can b
 - The dragons know them and ignore them, though only great wyrms know them; the world's most powerful beings do.[^pw-20260920-021501][^pw-20260920-022155]
 - Their creator is [[Zurg Nu|Zurg Nu (NPC)]].[^pw-20260920-020946]
 - [[Riga|Riga (NPC)]] asked the party to tell no one.[^pw-20260920-022220] She noted that [[Emperor Grum|Grum (NPC)]], avatar of [[Tyr|Gods]] and a demigod, likely knows already.[^pw-20260920-022237]
-- The Forbidden Arts are **blood magic**. [[Zurg Nu|Zurg Nu (NPC)]] created it and is its master, though not its only practitioner.[^pw-20261101-021442][^pw-20261101-021511]
-- Casting takes a living creature's life, burning up its blood and life force.[^pw-20261101-021442]
-- The **blood curse** on the gnolls' darts, blades and arrows blocks all healing; *remove curse* does not lift it.[^pw-20261101-021346]
-- [[Levi|Player-Log-Levi-Quickfoot]]'s wounds are from a blood-magic *immolation*: not a curse, but they will not heal.[^pw-20261101-033303]
-- Thwip's unproven theory: a chemical remedy might draw out the alteration.[^pw-20261101-033521]
+- The Forbidden Arts are **blood magic**; see [[Blood Magic]].[^pw-20261101-021442][^pw-20261101-021511]
 </details>
 
 [^pw-20260920-021424]: Portal War, 2026-09-20 @ 02:14:24 — "Who forbade them?" "All of the gods… The Titans… And the dragons."
@@ -63,6 +59,3 @@ Small **land-spirits of earth, wind, fire, and water** live everywhere and can b
 [^pw-20260920-022237]: Portal War, 2026-09-20 @ 02:22:37 — "I might beg your forgiveness if we were to share it with one of our patrons"; "He is the avatar of Tyr. He may know it already. He himself is a demigod. As avatar… He chooses just to remain a normal mortal being in appearance."
 [^pw-20261101-021442]: Portal War, 2026-11-01 @ 02:14:42 — "This is blood magic like [Zurg Nu]."
 [^pw-20261101-021511]: Portal War, 2026-11-01 @ 02:15:11 — "So is this the same as the forbidden magic that we had learned about?"
-[^pw-20261101-021346]: Portal War, 2026-11-01 @ 02:13:46 — "He lays her out on the table. You remove curse?"
-[^pw-20261101-033303]: Portal War, 2026-11-01 @ 03:33:03 — "He was hit by a fire attack that is of blood magic."
-[^pw-20261101-033521]: Portal War, 2026-11-01 @ 03:35:21 — "blood magic alters the system of the one that interacts with it"

@@ -50,3 +50,8 @@ The Fated are not unique to Portal War. In the **SuperSaturdays** campaign (~10 
 [^pw-20260913-022252]: Portal War, 2026-09-13 @ 02:22:52 — "if any of them falls to anything other than a god, to have them resurrected"; "when fated do battle, it has great effect upon the world."
 [^pw-20260920-030159]: Portal War, 2026-09-20 @ 03:01:59–03:02 — "people cannot perceive you or gods and some powerful beings cannot perceive you. Do you know why that is?" "Yes, because you are a fated one." "Then you know what I am." "Yes, because I too am fated."; @ ~03:20 — "It was only through my own power that I found out who and what I was."; "gods cannot see us… Very powerful beings can, yes. But not gods."
 [^pw-20260920-030400]: Portal War, 2026-09-20 @ 03:04:00 — "I cannot see your group's future. You have many, many, many paths that all cross from you… When you arrive here, they still spread out before you. Like a great delta of a river."; @ ~03:15 — "I have a lot harder time seeing into the past. I can see into the immediate past, but I cannot see past a few months."
+
+### Portal War (2026-12)
+- [[Valora|Valora (NPC)]] is a Fated; her quest was to secure and then claim the Scepter, killing the one she delivered it to with [[Blood Magic]].[^pw-20261206-020900]
+
+[^pw-20261206-020900]: Portal War, 2026-12-06 @ 02:09:00 — "she was born a fated."

@@ -7,22 +7,37 @@
 
 ### Quick Summary
 
-> _🧭 Memory-jogger — auto-maintained (updated 2026-12-05, through Session 36). Detailed entries below, newest first._
+> _🧭 Memory-jogger — auto-maintained (updated 2026-12-07, through Session 37). Detailed entries below, newest first._
 
 **Open threads**
-- **⚠ RIGHT NOW (end of S36):** resting in [[Grum|Grum (NPC)]]'s marching camp with [[Izzy|Player-Log-Isona]] and a badly burned [[Levi|Player-Log-Levi-Quickfoot]]. The Emperor will send for us when [[Ian|Ian (NPC)]] has words. [[Valora|Valora (NPC)]] is behind us; the Lady broke her hold on Karl.
-- **The blood curse:** Karl and I still can't be healed, and neither the Lady nor Grum's healers could lift it. [[Lily|Lily (NPC)]] is dead and cursed, her body in stasis; she can't be revived until it's lifted. Leads: [[Ian|Ian (NPC)]]'s tomes, the [[Rockton|Rockton (City)]] librarian.
-- **[[Zurg Nu|Zurg Nu (NPC)]]:** we refused his contract (S30). He has threatened to ally with **[[Set|Gods]]** instead.
-- **[[Cripple Creek|Cripple Creek (Location)]]:** evacuated toward [[Stoneforge|Stoneforge (City)]]; [[Tallinn|Tallinn (NPC)]] is seeing to the villagers and gathering his troop.
-- **Loose ends:** two unshared tomes (transport rings; hoard hiding places); staff of fireballs unassigned; four Imperial spells to pick from the acid-pit spellbook; Flicka must reach her mother's body quickly.
-- **Riga's warded box.** She will craft an undetectable, single-keyed container for **a favour — a big one** — and gave me a **scroll of components to gather**. This is the *second* open favour owed her (Karl owes the first). Her nature is now *less* settled, not more: hag (Flicka), lich (Karl, via the Jewel), "not right" (Lily).
-- **The charge:** keep the [[Scepter|The Scepter (Item)]] from the wrong hands. The Fated's road to it runs *through freeing the [[Titans]]* — resurrect **Pyra (fire) first**, then **Petra**, then **[[Karl|Player-Log-Karl]]** (or one Karl trusts) claims the Scepter. → [[Portal War — Main Quest]]
-- **The plane of fire (next big step):** cross to the **elemental plane of fire** via a **plane-shift at the spire** by Pyra's crystal — a spell we lack. Everything there burns without end; only **[[Ash|Player-Log-Ash]]** and Ox can bear it, so before we go we need **fire protection for all**, a way **there and back**, and word of **what guards** the crystal. Its holder, the fire-god **[[Inferno|Gods]]** (who helped kill Pyra), will oppose us — and every earlier group that tried this **died**. *(Rockton debrief:)* Inferno thrones at the **[[City of Bronze|Bronze (City)]]**, the plane's only city, and the **spire has two ends** — our valley crystal and Bronze's heart. For the plane-shift and fire-wards, consult **[[Ian|Ian (NPC)]]**, the Empire's high wizard, and the city libraries. *(S27–28 progress:)* **[[Pyre|Pyre (NPC)]]** gifted us **8 fire gems**, a **[[Ring of Fire Elemental Control|Ring of Fire Elemental Control (Item)]]** for me, and a sealed **[[Platinum Chest|Platinum Chest (Item)]]**; **[[Riga|Riga (NPC)]]** in Outer [[Stoneforge|Stoneforge (City)]] then identified the orb and **[[Karl|Player-Log-Karl]]** claimed it (see [[Crown Jewels]]). **Big change:** we may not need a plane-shift at all — **[[Ash|Player-Log-Ash]] can lead us through a fire-plane weak point.** Still needed: an **alchemist** to brew the fire-resistance potions (we hold gems, ingredients, and an imperial fire-resistance scroll, but no brewer).
-- **Changelings in Rockton; Grum rides to war.** The Empress **[[Kris|Kris (NPC)]]** hunts **[[changeling|Fauna]]** infiltrators in the castle (our valley escort was one). **Grum** leaves to lead the army west (a wolf-lord + the **[[Corrupted Tooth]]** goblins, [[Flicka|Player-Log-Flicka]]'s people's killers); he gave **Karl** a **summoning ring** to reach him, and offered a secret **safe house** (a Weston east-coast cliff-town by airship). New Fated caution: a god can perceive Karl **through a companion's eyes** if that friend knows he's Fated.
-- **[[Dark Flame|Dark Flame (NPC)]] hunts Karl.** The red-dragon assassin is named (per Pyre): a deposed former "ancient red," **permanently weakened** by losing his mantle and a near-death duel with [[Cinder|Cinder (NPC)]]'s father — which is why we drove him off. Purely evil; bows to no one we know. His **lair/hoard** lie ~half a night off (where **[[Gator|Gator (NPC)]]**'s Lakeside raiders, incl. Ash, died) — a target for later.
-- **[[Ash|Player-Log-Ash]] joined us** — a fire genasi the [[Lady|Gods]] raised and sent to guard Karl (once of Flicka's old Lakeside thieves' guild).
-- **[[David|David (NPC)]]:** a Fated swordsman contracted to kill Karl — fled by teleport; his intelligent, soul-eating blade is the real danger.
-- **Lily:** the once-healing-immune girl remade a true paladin (blue-hammer sigil, **Sword of Lords** +3); after the library she is newly resolved — **[[Tyr|Gods]] himself has spoken to her**, bidding her aid Karl.
+
+**⚠ Right now (end of S37)**
+- At the **black-iron hill**, land [[Grum|Grum (NPC)]] granted [[Karl|Player-Log-Karl]] as Count of Rockton. We build an outpost with 120 settlers and wait for [[Ian|Ian (NPC)]]'s cure. The hill drains arcane magic but not [[Blood Magic]]; black iron kills fey on touch. → [[The Black Iron Hill|The Black Iron Hill (Location)]]
+
+**The curse**
+- Karl and I can't be healed; [[Lily|Lily (NPC)]] is dead, her body in the crystal. Only blood magic touches blood magic.
+- Ian has historians on it; the best library is at "Viridian". → [[Blood Magic]]
+- I'm level 9 (new HP stack on my 7).
+
+**The main charge**
+- Keep the [[Scepter|The Scepter (Item)]] from the wrong hands. The Fated's road: free the [[Titans]] (**Pyra** first, then **Petra**), then Karl, or one he trusts, claims it. → [[Portal War — Main Quest]]
+- **Plane of fire:** Pyra's crystal is guarded by [[Inferno|Gods]], and earlier groups died trying.
+  - Needed: fire protection for all, a way there and back, an **alchemist** for the potions (we hold gems, ingredients and a scroll).
+  - Possible shortcut: [[Ash|Player-Log-Ash]] leads us through a weak point, so no plane-shift.
+  - Gifts from [[Pyre|Pyre (NPC)]]: 8 fire gems, a [[Ring of Fire Elemental Control|Ring of Fire Elemental Control (Item)]] for me, the [[Platinum Chest|Platinum Chest (Item)]] (orb claimed by Karl; [[Crown Jewels]]).
+- **[[Zurg Nu|Zurg Nu (NPC)]]:** we refused his contract (S30); he threatens to ally with [[Set|Gods]].
+- **[[Riga|Riga (NPC)]]'s warded box:** a big favour, plus a scroll of components to gather. Karl owes her a first favour. Her nature is unsettled: hag, lich, or "not right".
+
+**Enemies and dangers**
+- **[[Dark Flame|Dark Flame (NPC)]]** (weakened ex-ancient red) hunts Karl; his lair is half a night away.
+- **[[David|David (NPC)]]:** Fated swordsman; his soul-eating blade is the real danger.
+- **Changelings** in Rockton ([[Kris|Kris (NPC)]] hunts them). A god can see Karl through a companion's eyes if that friend knows he's Fated.
+
+**Loose ends**
+- Two unshared tomes (transport rings; hoard hiding places).
+- Staff of fireballs is now Flicka's; she must reach her mother's body quickly.
+- [[Cripple Creek|Cripple Creek (Location)]] evacuated toward [[Stoneforge|Stoneforge (City)]]; [[Tallinn|Tallinn (NPC)]] is seeing to the villagers.
+- Grum's summoning ring (Karl) and the offered safe house, a Weston cliff-town.
 
 <details><summary>🔒 Ox's secret (the party doesn't know)</summary>
 
@@ -32,42 +47,89 @@
 </details>
 
 **Recent sessions (most recent first)**
-- **Sep 6 (S29):** we finish with **[[Riga|Riga (NPC)]]** — she'll build an undetectable single-keyed box for a **big favour** plus a **scroll of components** to gather — and step out into a **demon incursion** over Outer **[[Stoneforge|Stoneforge (City)]]**: ten winged demons and a **pit fiend** out of a black-and-white vortex. We kill the lesser demons twice (he raises them at will) before he reveals himself a **messenger**: **[[Zurg Nu|Zurg Nu (NPC)]]** seeks an **alliance**, safety guaranteed. Karl's **ring of free action** shrugs off *hold monster*; the fiend had researched him (knows he is a vampire, filed as *monster*). Thwip calls it an **errand boy** and eats the fireball. We accept, and walk through into a pocket universe — a glade, a pond, a laid table, **Zurg at the head**. Also settled: the **[[Jewel|Crown Jewels]]** works on any plane no god owns outright (the **plane of fire included**), and Riga reads three different ways to three different observers. *(Ash and Lily faded out.)*
-- **Aug 9 (S28):** the audience with **[[Pyre|Pyre (NPC)]]** concludes, then she teleports us to Outer **[[Stoneforge|Stoneforge (City)]]**. She confirms the orb is a **[[Crown Jewel|Crown Jewels]]** (given at **[[Bahamut|Gods]]**'s request), explains the **[[Scepter|The Scepter (Item)]]** (its bearer holds 5% of every god's power — a balance-point) and that the **Emperor died in [[Portal|Portal (City)]]** to an unknown killer, and names the red-dragon assassin **[[Dark Flame|Dark Flame (NPC)]]**. *(Privately, she Wish-locks my mind — see spoiler.)* In Stoneforge, past a hostile green-dragon shopkeeper, **[[Riga|Riga (NPC)]]** identifies the orb (the **Jewel of Wilderness Control**) and **[[Karl|Player-Log-Karl]]** claims it (owing Riga a favor); we buy **[[Ash|Player-Log-Ash]]** a legendary **[[Sun Sword|Sun Sword (Item)]]**. Key gain: **Ash can open a fire-plane weak point — no plane-shift required.**
-- **Aug 2 (S27):** downtime in **[[Vermilion|Vermilion (City)]]**. We rented a spy-trapped room at *Jake's Place* ([[Ash|Player-Log-Ash]] disarmed the trap-door ladder) and bought-then-refunded potion ingredients at the "Apothe-necessary" apothecary (no alchemist to brew). Sent to a lava pool at an abandoned **[[Devil's Fortress|Devil's Fortress (Location)]]**, I sensed a **magically-hidden dragon** and knew the **scroll-and-crown sigil** of **[[Pyre|Pyre (NPC)]], Queen of the Metallic Dragons** (an ancient brass, **[[Bahamut|Gods]]**'s avatar). She received us: confirmed Karl's **[[maul|Hammer of Petra's Fury (Item)]]** as Petra's city-destroyer, revealed **[[Cinder|Cinder (NPC)]]** had claimed to bear a message on my behalf I never sent, and gifted **8 fire gems**, a **[[Ring of Fire Elemental Control|Ring of Fire Elemental Control (Item)]]**, and a sealed **[[Platinum Chest|Platinum Chest (Item)]]** with a white orb only I may open (take it to **[[Riga|Riga (NPC)]]** in Outer [[Stoneforge|Stoneforge (City)]] to identify). *(Private Scepter thread — see spoiler above.)*
-- **Jul 26 (S26):** a research/shopping day, [[Rockton|Rockton (City)]] → [[Vermilion|Vermilion (City)]]. We drained Rockton's **Imperial Library** on the plane of fire, [[Inferno|Gods]], the Lady, and the primes; its head librarian is **[[Naptha|Naptha (NPC)]]**, a **great wyrm brass dragon**, who gave the Fated the way to raise **[[Pyra|Pyra (City)]]**: strike her crystal with the **[[Hammer|Hammer of Petra's Fury (Item)]]**, then the twin on the fire plane, *timed*. Fire-immunity needs **two different sources** (enchant ingredients: fire-elemental heart, salamander spleen, greater-hippo thyroid, **fire gem**). Got the public transport-ring addresses; teleported to **[[Vermilion|Vermilion (City)]]** (on [[Ost|Ost (Continent)]]) to hunt ingredients and shop — Lily's fire-resist ring, party comm-earrings, a portable hole, Thwip's animated shield, and my **Polymorph** & **Locate Creature** scrolls to scribe.
-- **Jul 19 (S25):** a town/planning session. In [[Pyra|Pyra (City)]]'s cavern we argued an hour over the single **dragon's-bane toadstool** in our loot (deadly to me) — declined a drow herbalist's **25,000pp**, kept it, and Flicka quietly **planted it on me** with a decoy left behind. Rather than endanger our drow hosts we left: **[[Pyra's Wizard|Pyra's Wizard (NPC)]]** chuted us to a **transport ring** and Karl jumped us to **[[Rockton|Rockton (City)]]** castle. There the Empress **[[Kris|Kris (NPC)]]** (mid-changeling-killing) and **Grum** briefed us: Inferno thrones at the **[[City of Bronze|Bronze (City)]]**; Pyra's **spire has two ends**; seek **[[Ian|Ian (NPC)]]** for planar travel + fire-wards. **[[Changelings|Fauna]]** infest Rockton; a god can see Karl **through a companion's eyes** if they know he's Fated. Grum gave **Karl** a **summoning ring**, offered a **safe house**, and rides west to war (a wolf-lord + the **[[Corrupted Tooth]]** goblins, who slew [[Flicka|Player-Log-Flicka]]'s tribe). 
+- **Dec 6 (S37):** in Grum's camp, Legend Lore on [[Zurg Nu|Zurg Nu (NPC)]] told us where [[Blood Magic]] came from and who his five apprentices were; [[Valora|Valora (NPC)]] is one, a Fated who set the trap. Ian took our recap. Grum's orders made Karl Count of Rockton and the rest of us knights; we marched to a hill of black iron that suppresses arcane magic. I levelled to 9.
+- **Nov 1 (S36):** fleeing [[Valora|Valora (NPC)]] with Karl shrunk in my hand, we met an undead beholder before the acid trap, plugged the tunnel behind us, and broke out through a shaft Karl opened with Petra's help. I recognised the **blood curse** on Karl, Lily and me; Thwip's *remove curse* failed on Lily. We flew to [[Cripple Creek|Cripple Creek (Location)]], then took a transport ring to [[Rockton|Rockton (City)]] and [[Grum|Grum (NPC)]]'s camp, where I told Ian about the curses.
 
 ---
 Found Spells: 
-* Cantrips: Acid splash, ~~Cats spring~~ (pick a replacement, chose Message), Cleansing (dne, prestidigitate instead), Dancing lights, Fire Bolt, Mage hand.
-* 1st: Awaken rope, ~~Detect Magic, Magic Missile~~ (scribed), Shield. 
-* 2nd:  Dark vision, Dragons breath, Knock, Scorching ray, 
-* 3rd: Counter spell, Summon lesser demon
-* 4th: Blight, Dimension door
-* 5th: Scrying
-* Scrolls to scribe (bought 2026-07-26, Vermilion): **Polymorph** (4th), **Locate Creature** (4th — *not on the wizard list*; scribing it needs a DM/imperial-magic ruling).
 
-**Scribing cost** (standard rate: 50 gp & 2 hrs per spell level; excludes the already-scribed *Detect Magic* / *Magic Missile* and the struck *Cat's Spring*):
+**Scribing cost** (standard rate: 50 gp & 2 hrs per spell level; lists only spells still to scribe; 
 
-| Spell                    | Level                        | Cost         | Time     |
-| ------------------------ | ---------------------------- | ------------ | -------- |
-| ~~Shield~~               | ~~1st~~                      | ~~50 gp~~    | ~~2 h~~  |
-| ~~Darkvision~~           | ~~2nd~~                      | ~~100 gp~~   | ~~4 h~~  |
-| ~~Dragon's Breath~~      | ~~2nd~~                      | ~~100 gp~~   | ~~4 h~~  |
-| ~~Knock~~                | ~~2nd~~                      | ~~100 gp~~   | ~~4 h~~  |
-| ~~Scorching Ray~~        | ~~2nd~~                      | ~~100 gp~~   | ~~4 h~~  |
-| ~~Counterspell~~         | ~~3rd~~                      | ~~150 gp~~   | ~~6 h~~  |
-| Summon Lesser Demons     | 3rd                          | 150 gp       | 6 h      |
-| Blight                   | 4th                          | 200 gp       | 8 h      |
-| ~~Dimension Door~~       | ~~4th~~                      | ~~200 gp~~   | ~~8 h~~  |
-| Locate Creature (scroll) | 4th                          | 200 gp       | 8 h      |
-| Scrying                  | 5th                          | 250 gp       | 10 h     |
-| **Total**                | **13 leveled (+5 cantrips)** | **1,850 gp** | **74 h** |
+| Spell                    | Level         | Cost         | Time     |
+| ------------------------ | ------------- | ------------ | -------- |
+| **Total**                | **0 leveled** | **0 gp**     | **0 h**  |
 
-*(Cantrips are level 0 → 0 gp / 0 h and are normally gained on level-up rather than scribed, so the total is all from the 13 leveled spells. Some names — *Cleansing*, *Awaken Rope* — look homebrew (confirm level with the DM), and **Locate Creature** isn't on the wizard list at all, so scribing it needs the DM's nod under imperial magic. Per Zurg Nu's boon Ox's book is now **imperial**, so Temple may price imperial scribing differently than the default.)*
+*(Cantrips are level 0 → 0 gp / 0 h and are normally gained on level-up rather than scribed, so the total is all from the 8 leveled spells still to scribe. 
 
-**Acid-pit spellbook** (the one recovered from the gnoll acid pit, [[The Gnollish City|The Gnollish City (Location)]]; examined in Session 34, 2026-October-18): Temple said it is low level, with nothing above 3rd. I can add **four Imperial spells** from it to my book, chosen from 1st–3rd level with at least one from each level. Anything else in it duplicates what I already have. No spell names or scribing cost were given.
+---
+
+### Session 37 (2026-December-06)
+> *(Backfilled from session audio — no written entry of my own; verify.)*
+
+**The camp**
+* Still in [[Grum|Grum (NPC)]]'s marching camp with the blood curse on Karl, [[Lily|Lily (NPC)]] and me. Lily is dead, her body in the crystal, and she cannot be raised until the curse is lifted. We can rest for our spells but not for hit points. I am at **7 hit points**.
+* [[Thwip|Player-Log-Thwip]] says he can cast *Greater Restoration*, and he asked whether casting it could teach us how the curse works. It cannot. Blood magic does not run on ley lines or on a god's power but on blood and on the souls of the killed, so arcane and divine magic cannot undo it; it takes something of blood magic to touch blood magic. Dragons made arcane magic, and this is not that.
+* The curse on us was not cast by a great caster. Low-level gnolls were armed with it, which means the enemy can arm small creatures with something devastating. Levi, in the same camp, has carried the same curse for about a year.
+* Ian left the moment we said "blood magic", so his people may never have tried anything related to it. I pointed that out.
+* Thwip gave everyone, Levi included, temporary hit points in case disaster found us in a war zone.
+* The **staff of fireballs** has an owner at last. [[Flicka|Player-Log-Flicka]], an arcane trickster, can attune a wand, so she took it.
+
+**Downtime**
+* The army would not move for two days. I refreshed my permanent spells (*enlarge/reduce*), got my **werebear** back, and set about the spells I still have to scribe.
+* The DM's rule: magic items recharge fully at dawn, no rolls. The one I had run down to a single charge is full again.
+* I managed to clear out my backlog of spells to scribe into my spellbook.
+
+**Legend Lore on Zurg**
+* Thwip offered *Legend Lore* on [[Zurg Nu|Zurg Nu (NPC)]]. I argued he qualifies as famous: he ruled from a ziggurat with throngs worshipping him as he killed them with blood magic. The DM agreed that fame is not just what the caster knows.
+* Karl told Thwip everything he had seen of Zurg first, since the spell gives better results the more is known. Thwip cast *Rary's Telepathic Bond* as a ritual to link up to eight of us for an hour, so what follows I saw through the bond, with the DM narrating.
+* We had talked of waiting for [[Ian|Ian (NPC)]], the "Mr. Big Wizard". I objected to the title: as a dragon wizard I am much taller than he is.
+* Zurg was a child, and not on the world of Portal. His people were big and barbarian-looking. Beings I took for dragons, elves and orcs conquered their world; their god agreed to go and the family was moved here, one of the first of the proto-gnomes, on the site of today's [[Afar|Afar (City)]] (the DM said "Agbar").
+* The dragons trained mortals in arcane magic to hand off lesser tasks. Zurg outgrew that, hit the limits the dragons and gods set, and turned to necromancy.
+* He found that a sacrificed being's soul stays in the caster's possession and feeds his power: the more he killed, the greater he grew. Wizards who tried to stop him were killed and their possessions went to him. He built a refuge on an uninhabited island of behemoths (dinosaurs) and sent raiders to the continent for captives to sacrifice.
+* An ancient **metallic** dragon came to end him. The fight left Zurg near death and the dragon dead, and Zurg took the dragon's soul, which raised him several tiers. After that no one challenged him, and the gods grew worried.
+* Blood magic has no spell slots: while he has the power he can cast again and again. The power is a lake of souls kept inside him, not in any place; spending draws it down and only more souls refill it. At his height he needs no components or gestures, only will.
+* He had foreseen that one not alive would bring him back at the right time, and he means to become a god; only Asmodeus could challenge him. He put himself in stasis, guarded by his pit fiend [[Sidon|Sidon (NPC)]], until a band of heroes freed him.
+* He took on **five apprentices**: a human woman, a dwarf, an orc, an elf and a halfling. The human woman and the elf are female; the other three are male. They were the only other significant blood-magic users and very hard to kill, and they sat out the Portal War to compete for the Scepter themselves. I saw the dwarf die; the elf is dead; the orc is rumoured dead; the human woman ([[Valora|Valora (NPC)]]) and the halfling live.
+* The halfling stopped seeking power once he had enough, though he sacrificed children. A survival strategy: he is the most under the radar. I took particular note of his features, and someone said he looked like Sméagol before he turned into Gollum.
+* Names have great power in blood magic. To get the most from a victim you need their name, and a name is an entry point to a true name.
+
+**Valora**
+* The DM ran the next day's casting on Valora straight through. She grew up near Rockton in its heyday, about 400 years before the first Portal War, and the wizards' guild found her. She studied necromancy first to bring her dead mother back, then followed Zurg, then broke from him. She had a gift for foresight and found the same thing Zurg had.
+* She sat out the Portal War, turned herself into a vampire by blood magic, and has no sire: a vampire lord. She roamed looking for the likeliest to win the Scepter. Two others she steered died before Karl; his fate is not yet known.
+* She was **born Fated**. Her quest is to get someone to the Scepter, kill them with blood magic and take it. She used her sight to manipulate what Bessie saw and set the trap for us.
+* The curse she put on the gnolls' weapons holds one use each. The gnolls spent them on us; Karl, Lily and I were the ones who were cursed.
+* We asked whether the vision showed anything of the bard the seeress had told us hangs in the gnolls' dungeon. The DM said that happened long before Valora: the gnoll fortress was founded before the Portal Wars, when the gnome were a civilized race, on the island that is now Afar.
+* We know where this magic came from; we still have no way to counter it. Ian needs all of this.
+
+**What I want next**
+* To find a crystal ball or similar focus, worth 1,000 gp, to scry for the halfling.
+* To go to Rockton's library: [[Riga|Riga (NPC)]] told us only ancient dragons or great wyrms know this magic, and the only one I know is there ([[Naptha|Naptha (NPC)]]). Asked about the metallic dragons' city: the DM said [[Pyre|Pyre (NPC)]] rules them and values knowledge over gold, and that they have a transport ring, not a public one. We might negotiate a way there.
+
+**The march and the orders**
+* The army broke camp. We rode in a fine carriage with springs and six horses. Flicka flew about on her owl. The storm-giant construct marched at the front of an army of some 30,000, with airships overhead. Dwarf engineers widened a dirt road as we went, and we camped each twilight.
+* I levelled up, to level 9 (+4 HP). The DM ruled the new hit points stack on my 7, and that the blood-magic effect carries across my forms: if I die in human form I go to my fully healthy dragon form, and cannot return to human until the human form can be healed.
+* Four days on, a new camp and two days' rest. On the second, Ian came back with Grum's written orders. In the tent, only us, **Karl** read them: he is made **Count of Rockton**, the rest of us knighted, with royal standing and the right to protest straight to the Emperor; all past crimes are expunged, Lily's included. We are to take a caravan of settlers to a hill, build an outpost, and wait there for Ian with a cure. The land is everything within 50 miles of the hill.
+* We gave Ian everything we had. He wrote it down, said several researchers are on it, mostly historians, and that the library at "Viridian" (ruled for a few thousand years by a devil) holds the most. He promised Lily's return and a cure, with no date, and that we would hear first. I asked how his people go about the research.
+* Ian told Flicka that her **Zurg's Token** is a blood-magic beacon: it tells whoever made it where she is, even in a bag of holding. She took it off, and we tied it to a migrating goose.
+* Ian opened a portal to Rockton, where a caravan of **120** was waiting: dwarf masons, a blacksmith and apprentices, a cleric of Tyr, farmers and herdsmen with livestock, twenty guards under a lieutenant, a paladin and two rangers. Grum often sends former adventurers to hold lands the Empire claims but cannot defend. Six weeks later we arrived.
+
+**The hill**
+* A road, the one the army cut, runs to the hill. My permanent *detect magic* showed **three ley lines** bending down into it. Flicka, using *speak with animals*, learned from a crow named Brandon, the spirit of a dead monk, that magic things stay clear of the hill.
+* The hill rises about 500 feet and is some 300 yards across, with a bare crown, a cliff on the far side and a chevron ridge as if something struck it. Grum's one necessary order is a tower and a fortress on top.
+* Karl, Flicka, Thwip and I went in. At the edge you feel exactly where it begins. Spells already running end, magic items are suppressed (even legendary ones), and it is not an anti-magic field like the acid pit: Flicka and I were drained, not knocked out. Outside the boundary it all works again. It is draining arcane energy, which is why nothing grows on top.
+* I stepped out of it and cast *Healing Word* on myself (my Magic Initiate (Cleric) feat) to see whether the drain also took the blood magic. It did not.
+* Divine magic still works inside. I asked for someone to stand in the field, preferably not Karl since he cannot heal; Thwip volunteered and pricked his finger so he could be healed, and both spells cast worked (my *Word of Radiance* and, I think, Flicka's *Healing Word*). Blood magic is untouched, so the field did not lift the curse.
+* Karl used Petra's hammer outside the field and described what he saw as he saw it, so I did not see it myself. A boulder was drawn out of the dark of space by a wizard at Portal in the first Portal War, and he was disintegrated before it fell. It plowed into Weston here, and was buried over a thousand years. Wizards later dug at the top. The leader of the elves was an **Eladrin**, a Feywild elf and so a fey. He stepped onto black stone at the bottom of their pit and was vaporized, his clothes and possessions left behind; at first it looked as if he had sunk into the stone. The wizards with him who touched it were unharmed. Then ages of nothing, until the army marched by and Grum rode up and pointed at it.
+* The elves chiselled at it and called it **black iron**. Goblins are the only ones who work it. Black iron kills fey instantly: one that touches it is vaporized, as the Eladrin leader in Karl's vision was. Merely being near it is uncomfortable for them and drains their magic. Anyone standing in the field loses their magic, and gets it back the moment they step out.
+* I proposed breaking up the black iron by non-magical means and setting the pieces into the walls of the hold, with non-magical guards, so the settlement carries its own protection.
+
+**Open questions**
+* Could a caster fuel blood magic with their *own* blood or soul, or must the souls be taken from others?
+* Could a living dragon cast it at all? [[Riga|Riga (NPC)]] said no mortal would survive it; I am not a mortal in the usual sense, but I am not a great wyrm either.
+* Zurg's greatest leap came from the soul of an ancient *metallic* dragon. I am a metallic dragon. What does that make me to anyone who practises it?
+* The black-iron hill drains my arcane magic but leaves blood magic alone. Is that a place to study it, or a place to be hunted in?
+* Can anyone but a blood-magic user ease the curse on Karl, Lily and me, or only someone who has learned it?
+* How did Ian know that the Zurg amulet was a blood magic beacon? Is there some detect blood magic spell he knows?
 
 ---
 

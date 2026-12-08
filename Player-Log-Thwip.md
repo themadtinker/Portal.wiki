@@ -1,5 +1,14 @@
 ## Portal: War For Control — Thwip's Log
 
+### Session 37 (2026-12-06)
+* I claim I can cast *Greater Restoration*. I asked whether casting it could be used to study how the curse works. Not arcane; it takes something of blood magic to touch blood magic.
+* I will give everyone temporary hit points, Levi included, so a disaster does not finish them.
+* I can cast **Legend Lore** and said so. I argued for Zurg: a kobold's senses might spot what wizards missed.
+* I proposed a *Rary's Telepathic Bond*, cast as a ritual, to link up to eight of us for an hour so everyone sees what I see.
+* The vision of Zurg: see Zurg Nu below. We asked about the bard the seeress had told us hangs in the gnolls' dungeon; the DM said that was long before Valora's time.
+* I cast a first-level healing spell into Flicka's ring when asked.
+* I have not attuned the **Clarinet of Luck** yet. It has three wishes.
+
 ### Session 36 (2026-11-01)
 * I swapped places in the order so I could put *Protection from Evil* on Ash with my harmonica, then gave the dead beholder a *guiding bolt*. Its shield drank it.
 * A gnoll blade found me. I held off the curse.

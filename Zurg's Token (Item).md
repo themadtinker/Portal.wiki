@@ -8,3 +8,9 @@ A coin — the armrest of [[Zurg Nu|Zurg Nu (NPC)]]'s obsidian throne — that *
 
 [^pw-20260913-0155]: Portal War, 2026-09-13 @ ~01:55 — (low-confidence, paraphrased) Flicka invokes Zurg's Token for Thwip's re-roll inside the pocket dimension, and it does not work.
 [^pw-20260913-034744]: Portal War, 2026-09-13 @ 03:47:44 — "there's this long fingered large hand that reaches down and strokes the mirror and watches you."
+
+## Portal War (2026-12-06)
+- **Confirmed a beacon.** [[Ian|Ian (NPC)]] found it is a [[Blood Magic]] item: it lets whoever made it know the wearer's location, even in an extradimensional space, and can teleport the wearer back to where it was found. [[Flicka|Player-Log-Flicka]] removed it, and the party tied it to a migrating goose.[^pw-20261206-023556][^pw-20261206-023944]
+
+[^pw-20261206-023556]: Portal War, 2026-12-06 @ 02:35:56 — "this is an item of blood magic."
+[^pw-20261206-023944]: Portal War, 2026-12-06 @ 02:39:44 — "I'll tie it around its leg"

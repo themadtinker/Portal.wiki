@@ -1,5 +1,14 @@
 ## Portal: War For Control — Flicka's Log
 
+### Session 37 (2026-12-06)
+* I pointed out that a *wish* can be divine or arcane. What do I know, I'm a pixie.
+* Nobody was using the **staff of fireballs**. As an arcane trickster I can attune a wand, so I took it and attuned it, and de-attuned something to make room.
+* I put a lesser ring of spell storing on and had Thwip put a healing spell in it, so I can bring someone back if they go down.
+* Grum's wizard told me my **Zurg's Token** is a beacon, an item of blood magic, which lets Zurg know where I am even inside a bag of holding. I took it off at once. We tied it to a migrating goose.
+* I am now Flicka, Knight of Rockton.
+* At the hill I rode my owl and used *speak with animals* on a crow, **Brandon**, the spirit of a dead monk. His murder stays well clear of the hill. I left them feed and shiny things on the carriage roof.
+* On the hill, the spell on my owl vanished and my Rod of Lordly Might would not light inside the boundary. Outside, it works.
+
 ### Session 36 (2026-11-01)
 * I got ahead of the others and found an undead beholder. I told Thwip in his head, with the language it deserved.
 * It had a shield around it that only showed where my daggers went in. I stabbed it anyway, twice over, and it felt very real.

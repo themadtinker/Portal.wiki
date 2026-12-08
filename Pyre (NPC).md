@@ -14,3 +14,9 @@ She received the party graciously (even asking after Ox's mother), praised **[[O
 
 [^pw-20260301-pyre]: Portal War, 2026-03-01 @ ~01:58, ~03:55–03:57 — "Your queen. The queen of the metallics, Pyre,… and I agree… that you are the best one"; "the metallics don't fight a duel to the death… they debate… Pyre is a master debater."
 [^pw-20260802-pyre]: Portal War, 2026-08-02 @ ~02:41–03:17 — sigil "a scroll with a crown above it… the ancient brass dragon, queen of the metallic dragons"; the lair halls "now are huge… dragon sized… gigantic tapestries… shelves full of scrolls"; "a pale human woman with long blonde hair… small in size"; "I am a worshiper of Bahamut. I am Bahamut's avatar on this world"; "you're definitely a vampire and a fated… due to my vision being enhanced by my magic… I knew you were fated because Cinder told me"; "this speaks highly of you, Occidentor, that you allow your kobolds to speak so openly."
+
+## Portal War (2026-12-06)
+- The DM, answering a question about the metallic dragons' city, said Pyre **values knowledge over gold**; her people keep a vast library and a transport ring, though not a public one.[^pw-20261206-021640][^pw-20261206-021740]
+
+[^pw-20261206-021640]: Portal War, 2026-12-06 @ 02:16:40 — "values knowledge over gold"
+[^pw-20261206-021740]: Portal War, 2026-12-06 @ 02:17:40 — "Not a public one, but they have one, yes."

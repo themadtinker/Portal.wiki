@@ -9,3 +9,12 @@ The **High Wizard of [[Emperor Grum|Grum (NPC)]]'s Empire** — its foremost mag
 
 [^pw-20261101-031337]: Portal War, 2026-11-01 @ 03:13:37 — "obviously many of us have been cursed by blood curse black blood magic or we cannot heal"
 [^pw-20261101-031414]: Portal War, 2026-11-01 @ 03:14:14 — "i must consider insult my tomes"
+
+## Portal War (2026-12-06)
+- Returned to Grum's camp on the second day of the army's rest with the Emperor's orders. Took down the party's recap, said several researchers are on the blood-magic curse (mostly historians), and promised to bring [[Lily|Lily (NPC)]] back and find a cure, with no date given.[^pw-20261206-023214]
+- The Empire's library at "Viridian", for a few thousand years ruled by a devil, holds the most on [[Blood Magic]]. The city is not yet equated with [[Vermilion|Vermilion (City)]].[^pw-20261206-023849]
+- Identified [[Zurg's Token|Zurg's Token (Item)]] as a blood-magic beacon.[^pw-20261206-023556]
+
+[^pw-20261206-023214]: Portal War, 2026-12-06 @ 02:32:14 — "we will bring the lady Lily back to life."
+[^pw-20261206-023849]: Portal War, 2026-12-06 @ 02:38:49 — "the one in Viridian has the most on blood magic"
+[^pw-20261206-023556]: Portal War, 2026-12-06 @ 02:35:56 — "this is an item of blood magic."
